@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "木之根"
+script = ExtResource("relic")
+id = "wood_root"
+display_name = "木之根"
+description = "木方块生成权重 ×2.5，木系感染生成权重 +20，木方块的生长额外增加 2 点伤害。"
+rarity = "common"
+is_legacy = true
+parameters = {"trigger": "pool", "condition": {"element": 1}, "target": "self", "effect": "weight", "amount": 2.5, "limit": 0, "pool_mods": [{"element": 1, "property": "infection", "amount": 20.0}], "enhancement_effects": [{"property": "growth", "element": 1, "params_add": {"damage_bonus": 2}}]}

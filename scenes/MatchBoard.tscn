@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/match_board.gd" id="script"]
+[ext_resource type="Resource" path="res://assets/art_v1/art_library.tres" id="art"]
+
+[sub_resource type="StyleBoxEmpty" id="transparent"]
+
+[node name="MatchBoard" type="PanelContainer" unique_id=1207974519]
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_styles/panel = SubResource("transparent")
+script = ExtResource("script")
+art_library = ExtResource("art")
+
+[node name="Surface" type="Control" parent="."]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Tray" type="TextureRect" parent="Surface"]
+layout_mode = 1
+anchors_preset = 15
+anchor_left = -0.054
+anchor_top = -0.054
+anchor_right = 1.054
+anchor_bottom = 1.054
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Interior" type="Control" parent="Surface"]
+layout_mode = 1
+anchor_left = 0.033
+anchor_top = 0.037
+anchor_right = 0.967
+anchor_bottom = 0.971
+mouse_filter = 2
+clip_contents = true
+
+[node name="Grid" type="GridContainer" parent="Surface/Interior" unique_id=1617312446]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 10

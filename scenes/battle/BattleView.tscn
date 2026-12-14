@@ -1,0 +1,258 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/Journal.tscn" id="modal"]
+[ext_resource type="Script" path="res://scripts/ui/battle/battle_view.gd" id="view"]
+[ext_resource type="PackedScene" path="res://scenes/battle/BattleBackground.tscn" id="backdrop"]
+[ext_resource type="PackedScene" path="res://scenes/battle/Enemy.tscn" id="enemy"]
+[ext_resource type="PackedScene" path="res://scenes/MatchBoard.tscn" id="board"]
+[ext_resource type="PackedScene" path="res://scenes/battle/BattleLeftRail.tscn" id="left"]
+[ext_resource type="PackedScene" path="res://scenes/battle/BattleRightRail.tscn" id="right"]
+[ext_resource type="PackedScene" path="res://scenes/battle/PartnerStatus.tscn" id="partner"]
+[ext_resource type="PackedScene" path="res://scenes/battle/BattleEffects.tscn" id="effects"]
+[ext_resource type="Theme" path="res://scenes/GameTheme.tres" id="theme"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/ui/chapter_plaque.png" id="plaque"]
+
+[ext_resource type="PackedScene" path="res://scenes/battle/DualBattle.tscn" id="dual"]
+
+[sub_resource type="StyleBoxTexture" id="chapter_wood"]
+texture = ExtResource("plaque")
+texture_margin_left = 19.0
+texture_margin_right = 19.0
+texture_margin_top = 12.0
+texture_margin_bottom = 12.0
+content_margin_left = 20.0
+content_margin_top = 7.0
+content_margin_right = 20.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="ghost"]
+content_margin_left = 8.0
+content_margin_top = 2.0
+content_margin_right = 8.0
+content_margin_bottom = 2.0
+bg_color = Color(0.94, 0.84, 0.65, 0.83)
+border_width_bottom = 1
+border_color = Color(0.67, 0.57, 0.34, 0.55)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_left = 5
+corner_radius_bottom_right = 5
+
+[sub_resource type="StyleBoxFlat" id="ghost_hover"]
+content_margin_left = 8.0
+content_margin_top = 2.0
+content_margin_right = 8.0
+content_margin_bottom = 2.0
+bg_color = Color(0.99, 0.90, 0.62, 0.96)
+border_width_bottom = 1
+border_color = Color(0.96, 0.8, 0.47, 0.9)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_left = 5
+corner_radius_bottom_right = 5
+
+
+[node name="BattleView" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("theme")
+script = ExtResource("view")
+board_a_color = Color(0.24, 0.37, 0.23, 1)
+board_b_color = Color(0.43, 0.29, 0.52, 1)
+
+[node name="Background" parent="." instance=ExtResource("backdrop")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Enemy" parent="." instance=ExtResource("enemy")]
+layout_mode = 0
+offset_left = 405.0
+offset_top = 22.0
+offset_right = 955.0
+offset_bottom = 255.0
+
+[node name="BoardArea" type="Control" parent="."]
+layout_mode = 0
+offset_left = 425.0
+offset_top = 264.0
+offset_right = 935.0
+offset_bottom = 774.0
+mouse_filter = 2
+
+[node name="Boards" type="Control" parent="BoardArea"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BoardA" parent="BoardArea/Boards" instance=ExtResource("board")]
+layout_mode = 0
+offset_right = 510.0
+offset_bottom = 510.0
+
+[node name="BoardB" parent="BoardArea/Boards" instance=ExtResource("board")]
+visible = false
+layout_mode = 0
+offset_right = 510.0
+offset_bottom = 510.0
+
+[node name="LeftRail" parent="." instance=ExtResource("left")]
+layout_mode = 0
+offset_left = 240.0
+offset_top = 287.0
+offset_right = 392.0
+offset_bottom = 580.0
+
+[node name="RightRail" parent="." instance=ExtResource("right")]
+layout_mode = 0
+offset_left = 968.0
+offset_top = 344.0
+offset_right = 1116.0
+offset_bottom = 600.0
+
+[node name="Partner" parent="." instance=ExtResource("partner")]
+layout_mode = 0
+offset_left = 1066.0
+offset_top = 22.0
+offset_right = 1324.0
+offset_bottom = 106.0
+
+[node name="Progress" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 24.0
+offset_right = 310.0
+offset_bottom = 114.0
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="Chapter" type="Label" parent="Progress"]
+custom_minimum_size = Vector2(174, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_styles/normal = SubResource("chapter_wood")
+theme_override_colors/font_color = Color(0.98, 0.86, 0.62, 1)
+theme_override_colors/font_shadow_color = Color(0.035, 0.085, 0.072, 0.9)
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 33
+text = "远征 · 1-1"
+horizontal_alignment = 1
+
+[node name="Focus" type="Label" parent="Progress"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.54, 0.89, 0.8, 1)
+theme_override_colors/font_outline_color = Color(1, 0.91, 0.74, 0.88)
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 14
+text = "棋盘 A"
+
+[node name="Actions" type="HBoxContainer" parent="Progress"]
+layout_mode = 2
+theme_override_constants/separation = 9
+
+[node name="Leave" type="Button" parent="Progress/Actions"]
+custom_minimum_size = Vector2(58, 30)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.34, 0.23, 0.14, 1)
+theme_override_colors/font_hover_color = Color(0.46, 0.28, 0.12, 1)
+theme_override_font_sizes/font_size = 13
+text = "主菜单"
+
+[node name="Observe" type="CheckButton" parent="Progress/Actions"]
+visible = false
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.34, 0.23, 0.14, 1)
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("ghost")
+theme_override_styles/hover = SubResource("ghost_hover")
+text = "查看双盘"
+
+[node name="Caption" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 385.0
+offset_top = 790.0
+offset_right = 975.0
+offset_bottom = 838.0
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="Notice" type="Label" parent="Caption"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.36, 0.22, 0.13, 1)
+theme_override_colors/font_outline_color = Color(1, 0.91, 0.74, 0.91)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 16
+text = "滑动相邻方块"
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="Feed" type="Label" parent="Caption"]
+visible = false
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.39, 0.26, 0.14, 1)
+theme_override_colors/font_outline_color = Color(1, 0.91, 0.74, 0.91)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 13
+horizontal_alignment = 1
+text_overrun_behavior = 3
+
+[node name="LabStats" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 238.0
+offset_top = 720.0
+offset_right = 408.0
+offset_bottom = 830.0
+theme_override_colors/font_color = Color(0.36, 0.22, 0.13, 1)
+theme_override_colors/font_outline_color = Color(1, 0.91, 0.74, 0.91)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 3
+
+[node name="Dual" parent="." instance=ExtResource("dual")]
+visible = false
+
+[node name="ViewMode" type="Button" parent="."]
+visible = false
+text = "专注视角  V"
+mouse_default_cursor_shape = 2
+theme_type_variation = &"Primary"
+theme_override_font_sizes/font_size = 18
+custom_minimum_size = Vector2(163, 42)
+
+[node name="Effects" parent="." instance=ExtResource("effects")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Journal" type="Button" parent="Progress/Actions"]
+text = "记录"
+mouse_default_cursor_shape = 2
+
+[node name="TipTimer" type="Timer" parent="."]
+wait_time = 2.1
+one_shot = true
+
+[node name="Journal" parent="." instance=ExtResource("modal")]
+preferred_size = Vector2(666,560)
+

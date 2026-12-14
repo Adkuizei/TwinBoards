@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="TwinLabPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/lab_preset.gd" id="preset"]
+[ext_resource type="Script" path="res://scripts/data/lab_side.gd" id="side"]
+
+[sub_resource type="Resource" id="SideFire"]
+resource_name = "火双生与跨盘接力"
+script = ExtResource("side")
+relics = Array[String](["twin_stamp", "paired_oars", "mirror_shard_chime"])
+imprints = Array[String](["fire_twin", "fire_twin"])
+items = Array[String](["prism", "bell"])
+enemy = 1
+hp = 2000
+skills = Array[String](["vine"])
+
+[sub_resource type="Resource" id="SideWater"]
+resource_name = "水爆破与回响"
+script = ExtResource("side")
+relics = Array[String](["blast_stamp", "chain_echo", "water_echo"])
+imprints = Array[String](["water_bomb", "water_bomb"])
+items = Array[String](["hammer", "dye"])
+enemy = 3
+hp = 2000
+skills = Array[String](["freeze"])
+boss = "delay"
+
+[resource]
+resource_name = "双生 × 爆破"
+script = ExtResource("preset")
+seed = 6201
+steps = 8
+side_a = SubResource("SideFire")
+side_b = SubResource("SideWater")

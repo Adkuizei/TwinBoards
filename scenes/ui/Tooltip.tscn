@@ -1,0 +1,11 @@
+[gd_scene format=3]
+[node name="ItemTip" type="PanelContainer"]
+mouse_filter = 2
+theme_type_variation = &"Inset"
+
+[node name="Copy" type="Label" parent="."]
+layout_mode = 2
+mouse_filter = 2
+custom_minimum_size = Vector2(310, 0)
+theme_override_font_sizes/font_size = 17
+autowrap_mode = 3

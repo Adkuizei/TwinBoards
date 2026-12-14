@@ -1,0 +1,12 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/encounter_definition.gd" id="encounter"]
+
+[resource]
+resource_name = "3-1 遭遇"
+script = ExtResource("encounter")
+id = "encounter_09"
+hp = 750
+steps = 8
+reward = 3
+skills = Array[String](["curse", "seal", "dye"])

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "rain_gauge"
+display_name = "积雨量杯"
+description = "从第 2 波起，每次结算前 4 枚自然消除的水方块各增加 4 点基础伤害。"
+rarity = "common"
+parameters = {
+"tags": ["水", "连锁"]
+}
+rules = Array[Dictionary]([
+{
+"on": "tile",
+"op": "tile_add",
+"amount": 4,
+"when": {"element": 2, "natural": true, "wave_min": 2},
+"limit": 4,
+"limit_scope": "turn"
+}
+])

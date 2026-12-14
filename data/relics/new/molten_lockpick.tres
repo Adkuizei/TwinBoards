@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "molten_lockpick"
+display_name = "熔隙钥"
+description = "每次结算首次自然火四连及以上后，削去队友对应位置附近最多两处障碍各 1 层。"
+rarity = "rare"
+parameters = {
+"tags": ["火", "跨盘", "障碍"]
+}
+rules = Array[Dictionary]([
+{
+"on": "wave",
+"op": "obstacle_hit",
+"amount": 1,
+"when": {"run_min": 4, "element": 3},
+"select": "neighbors",
+"count": 2,
+"limit": 1,
+"limit_scope": "turn",
+"radius": 1,
+"target": "ally"
+}
+])

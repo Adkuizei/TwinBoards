@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/battle/enemy.gd" id="script"]
+[ext_resource type="PackedScene" path="res://scenes/battle/EnemyAvatar.tscn" id="avatar"]
+[ext_resource type="PackedScene" path="res://scenes/battle/EnemyStatus.tscn" id="status"]
+
+[node name="Enemy" type="VBoxContainer"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+script = ExtResource("script")
+
+[node name="Status" parent="." instance=ExtResource("status")]
+layout_mode = 2
+
+[node name="Avatar" parent="." instance=ExtResource("avatar")]
+layout_mode = 2
+size_flags_vertical = 3
+fit_visible_height = true
+
+[editable path="Avatar"]
+[editable path="Status"]

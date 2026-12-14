@@ -1,0 +1,3228 @@
+{
+  "version": "art-v1-2026-12-06",
+  "project": "双生棋盘 / Twin Boards",
+  "source": "本次对话确认的最终 ImageGen 原图，未修改像素。",
+  "coordinate_convention": "region_px and visible_bbox_px are [x,y,width,height] in source PNG pixels, right/bottom exclusive; visible_bbox is measured for alpha>32 and must not be used to trim animation/overlay frames.",
+  "mapping_policy": "只有 NEW_RELICS 的 50 件 resource_id 来自项目清单，其余 asset_key 均为图像键，不可用作新玩法 ID。先校验实际 Resource 后建立映射。",
+  "sheets": [
+    {
+      "file": "art/elements.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "d8a57553173e235bb838c42385054814b171ed0e5f647555e1f82f750dc64a3a",
+      "category": "element",
+      "grid": [
+        3,
+        2
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "元素枚举按现有数据对应，不改逻辑 ID。",
+      "entries": [
+        {
+          "asset_key": "metal",
+          "display_name": "金",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            94,
+            97,
+            367,
+            375
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "wood",
+          "display_name": "木",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            591,
+            109,
+            348,
+            348
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "water",
+          "display_name": "水",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            1099,
+            102,
+            313,
+            373
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "fire",
+          "display_name": "火",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            99,
+            577,
+            363,
+            385
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "earth",
+          "display_name": "土",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            512,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            566,
+            611,
+            401,
+            326
+          ],
+          "preserve_frame_canvas": true
+        }
+      ]
+    },
+    {
+      "file": "art/enhancement_badges.png",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "sha256": "f90e7bf07b8fc2bc3b2f1ac0f5243a593da714c882e3ff830044e2907a77a2a0",
+      "category": "enhancement",
+      "grid": [
+        4,
+        2
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "作为右下角独立徽章；不重新着色。",
+      "entries": [
+        {
+          "asset_key": "sharpness",
+          "display_name": "锋锐",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            444,
+            444
+          ],
+          "visible_bbox_px": [
+            56,
+            65,
+            332,
+            345
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "growth",
+          "display_name": "生长",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            444,
+            0,
+            443,
+            444
+          ],
+          "visible_bbox_px": [
+            500,
+            66,
+            331,
+            344
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "blast",
+          "display_name": "爆破",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            887,
+            0,
+            443,
+            444
+          ],
+          "visible_bbox_px": [
+            943,
+            66,
+            332,
+            344
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "twin",
+          "display_name": "双生",
+          "row": 1,
+          "column": 4,
+          "region_px": [
+            1330,
+            0,
+            444,
+            444
+          ],
+          "visible_bbox_px": [
+            1387,
+            66,
+            332,
+            344
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "mirror",
+          "display_name": "镜像",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            444,
+            444,
+            443
+          ],
+          "visible_bbox_px": [
+            56,
+            510,
+            332,
+            344
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "golden",
+          "display_name": "黄金",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            444,
+            444,
+            443,
+            443
+          ],
+          "visible_bbox_px": [
+            500,
+            510,
+            331,
+            344
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "echo",
+          "display_name": "回响",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            887,
+            444,
+            443,
+            443
+          ],
+          "visible_bbox_px": [
+            943,
+            510,
+            332,
+            344
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "infection",
+          "display_name": "感染",
+          "row": 2,
+          "column": 4,
+          "region_px": [
+            1330,
+            444,
+            444,
+            443
+          ],
+          "visible_bbox_px": [
+            1387,
+            510,
+            331,
+            344
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/obstacle_overlays.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "58f688d2afa7c29ae06e1f26709406c5eb31f05c774e606af4ead5f033206fac",
+      "category": "obstacle",
+      "grid": [
+        3,
+        2
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "保持真实内部透明度。根据逻辑叠盖；岩石/迷雾保持遮挡。",
+      "entries": [
+        {
+          "asset_key": "ice",
+          "display_name": "冰冻",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            74,
+            48,
+            415,
+            427
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "rock",
+          "display_name": "岩石",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            560,
+            73,
+            406,
+            395
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "vine",
+          "display_name": "藤蔓",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            1043,
+            70,
+            418,
+            399
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "curse",
+          "display_name": "诅咒",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            61,
+            541,
+            434,
+            413
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "seal",
+          "display_name": "封印",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            512,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            549,
+            541,
+            419,
+            406
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "fog",
+          "display_name": "迷雾",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            1024,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            1035,
+            542,
+            434,
+            409
+          ],
+          "preserve_frame_canvas": true
+        }
+      ]
+    },
+    {
+      "file": "art/board_wood.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "5976ac0c2d35bf47e61a74a2739cfd3ff1e17b121f4548f184e69115bd017dbb",
+      "category": "ui",
+      "notes": "棋盘托盘，无预制网格；可视内槽大致 [102,116,1050,1040]，实装以视觉检查及方格不可裁为准。",
+      "entries": [
+        {
+          "asset_key": "board_wood",
+          "region_px": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        }
+      ]
+    },
+    {
+      "file": "art/cream_ui.png",
+      "width": 1261,
+      "height": 1247,
+      "mode": "RGBA",
+      "sha256": "6f6c168b4ffa4351010d873d2cc548feb04f8c43e2a7008ffec522c706468466",
+      "category": "ui",
+      "grid": [
+        3,
+        3
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "按实际轮廓裁切并九宫格伸缩，HP 轨道与填充为独立纹理。",
+      "entries": [
+        {
+          "asset_key": "counter",
+          "display_name": "计数牌",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            420,
+            416
+          ],
+          "visible_bbox_px": [
+            46,
+            150,
+            358,
+            155
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "slot_normal",
+          "display_name": "普通槽位",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            420,
+            0,
+            421,
+            416
+          ],
+          "visible_bbox_px": [
+            509,
+            96,
+            243,
+            257
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "slot_selected",
+          "display_name": "选中槽位",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            841,
+            0,
+            420,
+            416
+          ],
+          "visible_bbox_px": [
+            892,
+            95,
+            253,
+            260
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "cell_inset",
+          "display_name": "棋格底槽",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            416,
+            420,
+            413
+          ],
+          "visible_bbox_px": [
+            113,
+            511,
+            230,
+            231
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "hp_track",
+          "display_name": "血条底",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            420,
+            416,
+            421,
+            413
+          ],
+          "visible_bbox_px": [
+            448,
+            571,
+            365,
+            90
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "hp_fill",
+          "display_name": "血条填充",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            841,
+            416,
+            420,
+            413
+          ],
+          "visible_bbox_px": [
+            856,
+            580,
+            356,
+            71
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "chapter_plaque",
+          "display_name": "章节木牌",
+          "row": 3,
+          "column": 1,
+          "region_px": [
+            0,
+            829,
+            420,
+            418
+          ],
+          "visible_bbox_px": [
+            51,
+            946,
+            353,
+            127
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "tooltip",
+          "display_name": "提示面板",
+          "row": 3,
+          "column": 2,
+          "region_px": [
+            420,
+            829,
+            420,
+            418
+          ],
+          "visible_bbox_px": [
+            452,
+            889,
+            356,
+            243
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "relic_panel",
+          "display_name": "遗物面板",
+          "row": 3,
+          "column": 3,
+          "region_px": [
+            840,
+            829,
+            421,
+            418
+          ],
+          "visible_bbox_px": [
+            841,
+            830,
+            370,
+            352
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/monsters.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "506f75f65e228be472ef26bc05be61f8c804f514bb68737d10406c14ba206f38",
+      "category": "enemy",
+      "grid": [
+        3,
+        2
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "最终简化版。名称是美术别名，以实际守关者 ID/元素映射。",
+      "entries": [
+        {
+          "asset_key": "metal",
+          "display_name": "金鳞兽",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            79,
+            127,
+            401,
+            349
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "wood",
+          "display_name": "木芽灵",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            603,
+            104,
+            305,
+            370
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "water",
+          "display_name": "冰尾狐",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            1033,
+            105,
+            438,
+            376
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "fire",
+          "display_name": "焰尾兽",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            62,
+            561,
+            406,
+            386
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "earth",
+          "display_name": "磐石灵",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            512,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            559,
+            576,
+            408,
+            368
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/bosses.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "f8bde99f609d788cec1f408c18069304f251ac602571de913676c0268af578fe",
+      "category": "boss",
+      "grid": [
+        3,
+        2
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "最终简化版。按章或现有 Boss 模式映射，仅改变表现，不固定规则与属性。",
+      "entries": [
+        {
+          "asset_key": "chapter_01",
+          "display_name": "金钟玄龟",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            74,
+            68,
+            392,
+            401
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "chapter_02",
+          "display_name": "森林灵鹿",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            577,
+            60,
+            359,
+            410
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "chapter_03",
+          "display_name": "冰冠雪鸮",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            1070,
+            104,
+            376,
+            366
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "chapter_04",
+          "display_name": "赤焰幼龙",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            53,
+            546,
+            435,
+            412
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "chapter_05",
+          "display_name": "磐山巨猪",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            512,
+            512,
+            507,
+            512
+          ],
+          "visible_bbox_px": [
+            557,
+            576,
+            407,
+            378
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "chapter_06",
+          "display_name": "日月双生兔",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            1019,
+            512,
+            517,
+            512
+          ],
+          "visible_bbox_px": [
+            1020,
+            553,
+            474,
+            397
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/consumables.png",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "sha256": "43eeb7137767db4583a66ad57fc31171fd39bcc44598b4cb3435ac1d65315a12",
+      "category": "consumable",
+      "grid": [
+        4,
+        2
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "名称为图标语义，不一定与现有八件消耗品 ID 一一对应；检查 data/consumables.tres 后匹配，未匹配可复用现有合适图标，绝不创建/改动道具效果。",
+      "entries": [
+        {
+          "asset_key": "hammer",
+          "display_name": "木锤",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            444,
+            444
+          ],
+          "visible_bbox_px": [
+            94,
+            82,
+            288,
+            318
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "dye",
+          "display_name": "染料",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            444,
+            0,
+            443,
+            444
+          ],
+          "visible_bbox_px": [
+            511,
+            70,
+            306,
+            339
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "compass",
+          "display_name": "罗盘",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            887,
+            0,
+            443,
+            444
+          ],
+          "visible_bbox_px": [
+            950,
+            42,
+            316,
+            382
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "prism",
+          "display_name": "棱镜",
+          "row": 1,
+          "column": 4,
+          "region_px": [
+            1330,
+            0,
+            444,
+            444
+          ],
+          "visible_bbox_px": [
+            1399,
+            96,
+            312,
+            275
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "bell",
+          "display_name": "共鸣之钟",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            444,
+            444,
+            443
+          ],
+          "visible_bbox_px": [
+            87,
+            502,
+            267,
+            348
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "shuffle_die",
+          "display_name": "重排骰子",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            444,
+            444,
+            443,
+            443
+          ],
+          "visible_bbox_px": [
+            511,
+            517,
+            308,
+            317
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "hourglass",
+          "display_name": "沙漏",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            887,
+            444,
+            443,
+            443
+          ],
+          "visible_bbox_px": [
+            974,
+            501,
+            267,
+            349
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "cleansing_crystal",
+          "display_name": "净化晶石",
+          "row": 2,
+          "column": 4,
+          "region_px": [
+            1330,
+            444,
+            444,
+            443
+          ],
+          "visible_bbox_px": [
+            1395,
+            527,
+            310,
+            302
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/relics_original.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "66ec5a4f3756e6403a0f48a434404e6a40389d3fa9a1487d5bc91e4cf10adacd",
+      "category": "relic",
+      "grid": [
+        4,
+        4
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "旧遗物 asset_key 为图像键，并非已确认工程 ID；按现有中文名称匹配真实 ID。",
+      "entries": [
+        {
+          "asset_key": "gold_seal",
+          "display_name": "金纹刻印",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            314,
+            314
+          ],
+          "visible_bbox_px": [
+            78,
+            56,
+            195,
+            242
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "three_talents",
+          "display_name": "三才",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            314,
+            0,
+            313,
+            314
+          ],
+          "visible_bbox_px": [
+            368,
+            83,
+            207,
+            180
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "four_images",
+          "display_name": "四象",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            627,
+            0,
+            313,
+            314
+          ],
+          "visible_bbox_px": [
+            681,
+            71,
+            205,
+            213
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "chain_echo",
+          "display_name": "连锁回声",
+          "row": 1,
+          "column": 4,
+          "region_px": [
+            940,
+            0,
+            314,
+            314
+          ],
+          "visible_bbox_px": [
+            969,
+            68,
+            208,
+            208
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "twin_suns",
+          "display_name": "双生太阳",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            314,
+            314,
+            313
+          ],
+          "visible_bbox_px": [
+            44,
+            351,
+            257,
+            244
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "twin_stars",
+          "display_name": "双星",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            314,
+            314,
+            313,
+            313
+          ],
+          "visible_bbox_px": [
+            362,
+            374,
+            221,
+            192
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "adversity_moon",
+          "display_name": "逆境之月",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            627,
+            314,
+            313,
+            313
+          ],
+          "visible_bbox_px": [
+            677,
+            336,
+            206,
+            258
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "fire_water_bridge",
+          "display_name": "火水桥",
+          "row": 2,
+          "column": 4,
+          "region_px": [
+            940,
+            314,
+            314,
+            313
+          ],
+          "visible_bbox_px": [
+            948,
+            378,
+            258,
+            204
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "water_echo",
+          "display_name": "水之回音",
+          "row": 3,
+          "column": 1,
+          "region_px": [
+            0,
+            627,
+            314,
+            313
+          ],
+          "visible_bbox_px": [
+            57,
+            656,
+            224,
+            246
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "twin_seal",
+          "display_name": "双生刻印",
+          "row": 3,
+          "column": 2,
+          "region_px": [
+            314,
+            627,
+            313,
+            313
+          ],
+          "visible_bbox_px": [
+            371,
+            656,
+            200,
+            255
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "blast_seal",
+          "display_name": "爆破刻印",
+          "row": 3,
+          "column": 3,
+          "region_px": [
+            627,
+            627,
+            313,
+            313
+          ],
+          "visible_bbox_px": [
+            674,
+            656,
+            205,
+            255
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "wood_root",
+          "display_name": "木之根",
+          "row": 3,
+          "column": 4,
+          "region_px": [
+            940,
+            627,
+            314,
+            313
+          ],
+          "visible_bbox_px": [
+            976,
+            653,
+            214,
+            247
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "golden_seed",
+          "display_name": "黄金种子",
+          "row": 4,
+          "column": 1,
+          "region_px": [
+            0,
+            940,
+            314,
+            314
+          ],
+          "visible_bbox_px": [
+            82,
+            963,
+            172,
+            248
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "five_element_aid",
+          "display_name": "五行援助",
+          "row": 4,
+          "column": 2,
+          "region_px": [
+            314,
+            940,
+            313,
+            314
+          ],
+          "visible_bbox_px": [
+            352,
+            977,
+            237,
+            220
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/relics_a.png",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGBA",
+      "sha256": "a0316865099374d48fe49c42b928c17c650970487c39ee00dcd467833c22c697",
+      "category": "relic",
+      "grid": [
+        4,
+        3
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "按真实 resource_id 匹配。",
+      "entries": [
+        {
+          "resource_id": "amber_bead",
+          "display_name": "琥珀缀珠",
+          "rarity": "普通",
+          "description": "每次结算首次消除带强化的木方块时，额外获得 1 金币。",
+          "asset_key": "amber_bead",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            84,
+            85,
+            252,
+            253
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "ash_bellows",
+          "display_name": "灰烬风箱",
+          "rarity": "普通",
+          "description": "每次结算中，前 4 枚被强制消除的火方块各增加 5 点基础伤害。",
+          "asset_key": "ash_bellows",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            362,
+            0,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            394,
+            72,
+            272,
+            269
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "blue_glass_eye",
+          "display_name": "蓝玻瞳",
+          "rarity": "普通",
+          "description": "水系镜像生成权重 +10。水镜像发动时将队友对应格染成土。",
+          "asset_key": "blue_glass_eye",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            724,
+            0,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            763,
+            96,
+            272,
+            228
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "borrowed_saw",
+          "display_name": "借锯",
+          "rarity": "普通",
+          "description": "双方同波消除且队友移除至少 5 枚方块时，本盘消除处附近最多 2 枚方块的基础伤害各 +2。每次结算一次。",
+          "asset_key": "borrowed_saw",
+          "row": 1,
+          "column": 4,
+          "region_px": [
+            1086,
+            0,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            1088,
+            106,
+            315,
+            213
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "brass_demarcation",
+          "display_name": "黄铜界钉",
+          "rarity": "史诗",
+          "description": "新生成金方块的基础伤害 +1。每局前 3 次进入首领战，如背包有空槽，获得一枚空间罗盘。",
+          "asset_key": "brass_demarcation",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            362,
+            362,
+            361
+          ],
+          "visible_bbox_px": [
+            124,
+            402,
+            153,
+            272
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "brass_tuning_fork",
+          "display_name": "铜音叉",
+          "rarity": "普通",
+          "description": "金系回响生成权重 +14。金回响方块比平常多结算一次自身基础伤害。",
+          "asset_key": "brass_tuning_fork",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            362,
+            362,
+            362,
+            361
+          ],
+          "visible_bbox_px": [
+            470,
+            403,
+            145,
+            270
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "campfire_ladle",
+          "display_name": "同火长勺",
+          "rarity": "普通",
+          "description": "自身自然消除火方块、队友同波至少移除 4 枚时，给队友增加 12 点遗物基础伤害。每次结算一次。",
+          "asset_key": "campfire_ladle",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            724,
+            362,
+            362,
+            361
+          ],
+          "visible_bbox_px": [
+            738,
+            402,
+            289,
+            273
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "chip_pouch",
+          "display_name": "矿屑袋",
+          "rarity": "普通",
+          "description": "每破坏一处本盘障碍额外获得 1 金币。每战最多获得 3 金币。",
+          "asset_key": "chip_pouch",
+          "row": 2,
+          "column": 4,
+          "region_px": [
+            1086,
+            362,
+            362,
+            361
+          ],
+          "visible_bbox_px": [
+            1108,
+            402,
+            274,
+            279
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "counterbeat_ratchet",
+          "display_name": "错拍棘轮",
+          "rarity": "史诗",
+          "description": "第 3 波起，前 4 枚回响方块的基础伤害乘以 1.25。木系回响生成权重 +12。",
+          "asset_key": "counterbeat_ratchet",
+          "row": 3,
+          "column": 1,
+          "region_px": [
+            0,
+            723,
+            362,
+            363
+          ],
+          "visible_bbox_px": [
+            65,
+            738,
+            261,
+            261
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "distillation_wheel",
+          "display_name": "万象积轮",
+          "rarity": "传说",
+          "description": "消除克制守关者的方块时，永久增加该元素 1 点生成基础伤害。每局至多累积 5 次。",
+          "asset_key": "distillation_wheel",
+          "row": 3,
+          "column": 2,
+          "region_px": [
+            362,
+            723,
+            362,
+            363
+          ],
+          "visible_bbox_px": [
+            407,
+            736,
+            262,
+            262
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "earth_tide_rubbing",
+          "display_name": "土潮拓印",
+          "rarity": "稀有",
+          "description": "土方块生成权重乘以 1.4。每次结算首次自然土五连及以上时，自己的加算倍率另加 0.55。",
+          "asset_key": "earth_tide_rubbing",
+          "row": 3,
+          "column": 3,
+          "region_px": [
+            724,
+            723,
+            346,
+            363
+          ],
+          "visible_bbox_px": [
+            735,
+            744,
+            275,
+            251
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "ferric_balance",
+          "display_name": "磁石秤",
+          "rarity": "普通",
+          "description": "每次结算前 3 枚克制当前守关者的锋锐方块，基础伤害乘以 1.2。",
+          "asset_key": "ferric_balance",
+          "row": 3,
+          "column": 4,
+          "region_px": [
+            1070,
+            723,
+            378,
+            363
+          ],
+          "visible_bbox_px": [
+            1072,
+            724,
+            334,
+            276
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/relics_b.png",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGBA",
+      "sha256": "ed958661d6e6628ca2c8351ca9f769abd682093bbb10800223df63c5d4b6dee1",
+      "category": "relic",
+      "grid": [
+        4,
+        3
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "按真实 resource_id 匹配。",
+      "entries": [
+        {
+          "resource_id": "fire_tariff_seal",
+          "display_name": "税火封蜡",
+          "rarity": "史诗",
+          "description": "火生成权重 ×1.35，水生成权重 ×0.8。获胜结算时金币至少 12，额外获得 3 金币。",
+          "asset_key": "fire_tariff_seal",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            79,
+            65,
+            254,
+            288
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "frost_suture",
+          "display_name": "霜缝针",
+          "rarity": "稀有",
+          "description": "面对冰冻技能时，每次结算首次移除至少 4 枚本盘方块，额外削去本盘一处冰冻 1 层。",
+          "asset_key": "frost_suture",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            362,
+            0,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            427,
+            68,
+            254,
+            279
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "frozen_quay_manifest",
+          "display_name": "冻港交割单",
+          "rarity": "史诗",
+          "description": "每战首次使用破碎之锤后，返还 2 金币；如背包有空槽，另获一枚元素种子。",
+          "asset_key": "frozen_quay_manifest",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            724,
+            0,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            738,
+            68,
+            299,
+            283
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "gilded_resonator",
+          "display_name": "黄金引熔槽",
+          "rarity": "史诗",
+          "description": "黄金方块额外获得 2 金币，但黄金方块的基础伤害乘以 0.75。金系黄金生成权重 +10。",
+          "asset_key": "gilded_resonator",
+          "row": 1,
+          "column": 4,
+          "region_px": [
+            1086,
+            0,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            1113,
+            77,
+            272,
+            273
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "gilt_coinscale",
+          "display_name": "镀金鹰秤",
+          "rarity": "稀有",
+          "description": "每次结算首次消除克制当前守关者的黄金方块时，额外获得 2 金币。",
+          "asset_key": "gilt_coinscale",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            362,
+            373,
+            362
+          ],
+          "visible_bbox_px": [
+            48,
+            393,
+            325,
+            298
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "glaze_compass",
+          "display_name": "陶釉罗盘",
+          "rarity": "普通",
+          "description": "每次结算首次自然土三连后，本盘对应格染成本盘守关者的克制元素。",
+          "asset_key": "glaze_compass",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            373,
+            362,
+            351,
+            362
+          ],
+          "visible_bbox_px": [
+            419,
+            386,
+            269,
+            309
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "growth_ruler",
+          "display_name": "生长标尺",
+          "rarity": "稀有",
+          "description": "土系生长生成权重 +18。土生长的强化范围扩大到上下左右走不超过 2 格。",
+          "asset_key": "growth_ruler",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            724,
+            362,
+            360,
+            362
+          ],
+          "visible_bbox_px": [
+            822,
+            387,
+            170,
+            305
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "harmony_weights",
+          "display_name": "并肩砝码",
+          "rarity": "稀有",
+          "description": "结算时若双方均造成伤害，队友本次伤害乘以 1.12。",
+          "asset_key": "harmony_weights",
+          "row": 2,
+          "column": 4,
+          "region_px": [
+            1084,
+            362,
+            364,
+            362
+          ],
+          "visible_bbox_px": [
+            1085,
+            443,
+            319,
+            211
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "indigo_reservoir",
+          "display_name": "蓝染蓄水瓶",
+          "rarity": "稀有",
+          "description": "每次结算至少达到第 3 波时，永久增加自身 5 点水系镜像生成权重。每局最多发放 5 次。",
+          "asset_key": "indigo_reservoir",
+          "row": 3,
+          "column": 1,
+          "region_px": [
+            0,
+            724,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            64,
+            734,
+            278,
+            305
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "kiln_for_two",
+          "display_name": "共战窑炉",
+          "rarity": "传说",
+          "description": "本盘生长额外增加 2 点伤害。每次结算中，当本盘首次受到队友染色时，为本盘至多 2 枚普通方块赋予生长。",
+          "asset_key": "kiln_for_two",
+          "row": 3,
+          "column": 2,
+          "region_px": [
+            362,
+            724,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            387,
+            734,
+            317,
+            301
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "last_light_token",
+          "display_name": "余火路筹",
+          "rarity": "普通",
+          "description": "若获胜时可用共享步数不超过 2，结算额外获得 2 金币。",
+          "asset_key": "last_light_token",
+          "row": 3,
+          "column": 3,
+          "region_px": [
+            724,
+            724,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            746,
+            739,
+            290,
+            296
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "lead_apron",
+          "display_name": "铅皮围裙",
+          "rarity": "普通",
+          "description": "每次结算首次击中却未破坏本盘岩石时，额外造成 12 点遗物基础伤害。",
+          "asset_key": "lead_apron",
+          "row": 3,
+          "column": 4,
+          "region_px": [
+            1086,
+            724,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            1087,
+            734,
+            309,
+            301
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/relics_c.png",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGBA",
+      "sha256": "fe639d0e568b8b162a038189475e07060dc93fb65f44f8052c9fbd43281413b5",
+      "category": "relic",
+      "grid": [
+        4,
+        3
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "按真实 resource_id 匹配。",
+      "entries": [
+        {
+          "resource_id": "lowlight_lens",
+          "display_name": "暗光镜片",
+          "rarity": "稀有",
+          "description": "面对迷雾技能时，每次结算首次移除至少 3 枚本盘方块，清除本盘最多 2 处迷雾，加算倍率 +0.2。",
+          "asset_key": "lowlight_lens",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            362,
+            363
+          ],
+          "visible_bbox_px": [
+            100,
+            71,
+            226,
+            289
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "market_corridor_pass",
+          "display_name": "街巷换筹",
+          "rarity": "稀有",
+          "description": "每间商店前 2 次刷新各少付 1 金币。",
+          "asset_key": "market_corridor_pass",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            362,
+            0,
+            362,
+            363
+          ],
+          "visible_bbox_px": [
+            414,
+            113,
+            283,
+            223
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "mirror_shard_chime",
+          "display_name": "镜屑风铃",
+          "rarity": "稀有",
+          "description": "每次结算中，本盘第一次染色影响队友时，自己的加算倍率 +0.35。",
+          "asset_key": "mirror_shard_chime",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            724,
+            0,
+            362,
+            363
+          ],
+          "visible_bbox_px": [
+            783,
+            73,
+            228,
+            290
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "molten_lockpick",
+          "display_name": "熔隙钥",
+          "rarity": "稀有",
+          "description": "每次结算首次自然火四连及以上后，削去队友对应位置附近最多两处障碍各 1 层。",
+          "asset_key": "molten_lockpick",
+          "row": 1,
+          "column": 4,
+          "region_px": [
+            1086,
+            0,
+            362,
+            363
+          ],
+          "visible_bbox_px": [
+            1102,
+            88,
+            279,
+            264
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "mountain_rain_rope",
+          "display_name": "山雨结绳",
+          "rarity": "史诗",
+          "description": "若本次结算双方均造成伤害，自己的伤害 ×1.22；否则自己的伤害 ×0.8。",
+          "asset_key": "mountain_rain_rope",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            363,
+            362,
+            361
+          ],
+          "visible_bbox_px": [
+            83,
+            397,
+            253,
+            302
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "mycelial_disk",
+          "display_name": "菌丝唱盘",
+          "rarity": "史诗",
+          "description": "木系感染生成权重 +20。单枚木感染最多感染 2 格，单次结算传播上限 3 次。",
+          "asset_key": "mycelial_disk",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            362,
+            363,
+            362,
+            361
+          ],
+          "visible_bbox_px": [
+            415,
+            413,
+            262,
+            269
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "night_road_iou",
+          "display_name": "夜路借据",
+          "rarity": "稀有",
+          "description": "首领战开始时，若拥有至少 2 金币，花费 2 金币获得 1 步共享追加步数。",
+          "asset_key": "night_road_iou",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            724,
+            363,
+            362,
+            361
+          ],
+          "visible_bbox_px": [
+            748,
+            405,
+            274,
+            283
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "paired_oars",
+          "display_name": "双桨轮",
+          "rarity": "传说",
+          "description": "每次结算首次跨盘强制消除时，把队友盘随机至多两枚方块染成其克制元素；首次跨盘染色时，自己的遗物基础伤害 +18。",
+          "asset_key": "paired_oars",
+          "row": 2,
+          "column": 4,
+          "region_px": [
+            1086,
+            363,
+            362,
+            361
+          ],
+          "visible_bbox_px": [
+            1101,
+            405,
+            285,
+            290
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "pegboard_of_two",
+          "display_name": "双孔榫板",
+          "rarity": "稀有",
+          "description": "队友的跨盘强制消除效果首次指向本盘时，作用处附近最多 2 枚本盘方块的基础伤害各 +4。",
+          "asset_key": "pegboard_of_two",
+          "row": 3,
+          "column": 1,
+          "region_px": [
+            0,
+            724,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            63,
+            795,
+            297,
+            170
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "pocket_ledger",
+          "display_name": "袖珍账簿",
+          "rarity": "稀有",
+          "description": "购买消耗品后返还 1 金币。每间商店最多返还 2 金币。",
+          "asset_key": "pocket_ledger",
+          "row": 3,
+          "column": 2,
+          "region_px": [
+            362,
+            724,
+            362,
+            362
+          ],
+          "visible_bbox_px": [
+            426,
+            736,
+            247,
+            266
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "rain_gauge",
+          "display_name": "积雨量杯",
+          "rarity": "普通",
+          "description": "从第 2 波起，每次结算前 4 枚自然消除的水方块各增加 4 点基础伤害。",
+          "asset_key": "rain_gauge",
+          "row": 3,
+          "column": 3,
+          "region_px": [
+            724,
+            724,
+            360,
+            362
+          ],
+          "visible_bbox_px": [
+            758,
+            752,
+            265,
+            245
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "return_path_policy",
+          "display_name": "归途保契",
+          "rarity": "传说",
+          "description": "用尽共享步数仍获胜时，额外获得 3 金币。每局前两次这样的胜利若有道具空槽，再获一口共鸣之钟。",
+          "asset_key": "return_path_policy",
+          "row": 3,
+          "column": 4,
+          "region_px": [
+            1084,
+            724,
+            364,
+            362
+          ],
+          "visible_bbox_px": [
+            1086,
+            761,
+            298,
+            233
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/relics_d.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "67e57bfea8361cba7dbba0f1ca87fb78c7f39d4c9ff1f5279c711c293e8bf864",
+      "category": "relic",
+      "grid": [
+        4,
+        4
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "按真实 resource_id 匹配。",
+      "entries": [
+        {
+          "resource_id": "riverbed_marker",
+          "display_name": "河床锚标",
+          "rarity": "稀有",
+          "description": "每次结算前 2 枚克制守关者的强化水方块，各增加 9 点基础伤害，随后为自身对应普通方块赋予锋锐。",
+          "asset_key": "riverbed_marker",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            314,
+            316
+          ],
+          "visible_bbox_px": [
+            52,
+            56,
+            232,
+            260
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "salt_furnace_scales",
+          "display_name": "盐炉秤",
+          "rarity": "普通",
+          "description": "水方块基础伤害 +3，火方块基础伤害 −2。只影响之后生成的方块。",
+          "asset_key": "salt_furnace_scales",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            314,
+            0,
+            313,
+            316
+          ],
+          "visible_bbox_px": [
+            333,
+            58,
+            277,
+            247
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "sealed_emerald_inlay",
+          "display_name": "翡翠解印匣",
+          "rarity": "史诗",
+          "description": "每次结算首次消除克制守关者的方块时，解除队友至多一处封印；若本盘同波移除至少 6 枚，再给队友 16 点遗物基础伤害。",
+          "asset_key": "sealed_emerald_inlay",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            627,
+            0,
+            313,
+            316
+          ],
+          "visible_bbox_px": [
+            652,
+            103,
+            263,
+            201
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "secondhand_drawer",
+          "display_name": "旧货抽屉",
+          "rarity": "普通",
+          "description": "每间商店第一次出售遗物时，除通常的退款外，再获得 1 金币。",
+          "asset_key": "secondhand_drawer",
+          "row": 1,
+          "column": 4,
+          "region_px": [
+            940,
+            0,
+            314,
+            316
+          ],
+          "visible_bbox_px": [
+            963,
+            88,
+            253,
+            199
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "shared_miner_lamp",
+          "display_name": "共栖矿灯",
+          "rarity": "史诗",
+          "description": "破坏本盘障碍时，队友对应位置附近最多两枚方块的基础伤害各 +5。每次结算至多两次。",
+          "asset_key": "shared_miner_lamp",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            316,
+            314,
+            311
+          ],
+          "visible_bbox_px": [
+            87,
+            345,
+            169,
+            263
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "skybreak_screen",
+          "display_name": "裂幕护航旗",
+          "rarity": "传说",
+          "description": "首领战中，每次结算首次在本盘移除至少 4 枚方块时，解除队友至多 2 处封印；首次移除至少 7 枚时，再削去队友至多两处障碍各 1 层。",
+          "asset_key": "skybreak_screen",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            314,
+            316,
+            313,
+            311
+          ],
+          "visible_bbox_px": [
+            361,
+            358,
+            243,
+            248
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "spare_hammer_receipt",
+          "display_name": "备锤提单",
+          "rarity": "史诗",
+          "description": "每局前 2 次进入商店时，如背包有空槽，获得一把破碎之锤。满槽时该次发放跳过。",
+          "asset_key": "spare_hammer_receipt",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            627,
+            316,
+            313,
+            311
+          ],
+          "visible_bbox_px": [
+            649,
+            380,
+            258,
+            213
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "thawing_mallet",
+          "display_name": "融冰木槌",
+          "rarity": "普通",
+          "description": "每次结算首次打破本盘冰冻后，增加该位置方块 5 点基础伤害。",
+          "asset_key": "thawing_mallet",
+          "row": 2,
+          "column": 4,
+          "region_px": [
+            940,
+            316,
+            314,
+            311
+          ],
+          "visible_bbox_px": [
+            982,
+            351,
+            223,
+            261
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "thunder_net",
+          "display_name": "落雷经网",
+          "rarity": "史诗",
+          "description": "每次结算首次自然五连及以上后，强制消除队友对应位置附近最多两枚方块。",
+          "asset_key": "thunder_net",
+          "row": 3,
+          "column": 1,
+          "region_px": [
+            0,
+            627,
+            314,
+            313
+          ],
+          "visible_bbox_px": [
+            46,
+            641,
+            239,
+            278
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "tideforged_lodestone",
+          "display_name": "收潮引力盘",
+          "rarity": "传说",
+          "description": "每战首次使用镜像棱镜后，增加 1 步共享追加步数；每战前两次使用空间罗盘各返还 2 金币。",
+          "asset_key": "tideforged_lodestone",
+          "row": 3,
+          "column": 2,
+          "region_px": [
+            314,
+            627,
+            313,
+            313
+          ],
+          "visible_bbox_px": [
+            356,
+            641,
+            228,
+            274
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "transplanted_palm",
+          "display_name": "移花掌",
+          "rarity": "史诗",
+          "description": "每次结算第一次跨盘染色后，在队友盘上选最多 2 枚普通方块赋予生长。",
+          "asset_key": "transplanted_palm",
+          "row": 3,
+          "column": 3,
+          "region_px": [
+            627,
+            627,
+            313,
+            313
+          ],
+          "visible_bbox_px": [
+            647,
+            680,
+            262,
+            206
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "unpolished_charm",
+          "display_name": "素刃扣",
+          "rarity": "普通",
+          "description": "首波消除的前 5 枚普通方块各增加 2 点基础伤害。",
+          "asset_key": "unpolished_charm",
+          "row": 3,
+          "column": 4,
+          "region_px": [
+            940,
+            627,
+            314,
+            313
+          ],
+          "visible_bbox_px": [
+            986,
+            643,
+            198,
+            266
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "windtower_handshake",
+          "display_name": "对塔风绳",
+          "rarity": "稀有",
+          "description": "双方同波有同坐标消除时，为队友对应一枚普通方块赋予回响。每次结算一次。",
+          "asset_key": "windtower_handshake",
+          "row": 4,
+          "column": 1,
+          "region_px": [
+            0,
+            940,
+            314,
+            314
+          ],
+          "visible_bbox_px": [
+            35,
+            978,
+            264,
+            216
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "resource_id": "woodgrain_graft",
+          "display_name": "木纹接穗",
+          "rarity": "稀有",
+          "description": "每次结算首次自然木四连及以上后，为队友对应一枚普通方块赋予生长。",
+          "asset_key": "woodgrain_graft",
+          "row": 4,
+          "column": 2,
+          "region_px": [
+            314,
+            940,
+            313,
+            314
+          ],
+          "visible_bbox_px": [
+            380,
+            966,
+            203,
+            249
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/chapter_01_background.png",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "sha256": "9801d7be3112514a54f6fe4130b66bf95d3efbef7866731289764ccc24b1f7cd",
+      "category": "background",
+      "notes": "独立横屏背景；通过章配置映射。名称仅美术别名。",
+      "entries": [
+        {
+          "asset_key": "chapter_01_background",
+          "region_px": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "chapter": 1,
+          "display_name": "金铃之森"
+        }
+      ]
+    },
+    {
+      "file": "art/chapter_02_background.png",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "sha256": "c6c277e59454af663028af401441d26a698ceb3f32354de19f565e12cfa1f381",
+      "category": "background",
+      "notes": "独立横屏背景；通过章配置映射。名称仅美术别名。",
+      "entries": [
+        {
+          "asset_key": "chapter_02_background",
+          "region_px": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "chapter": 2,
+          "display_name": "青芽密林"
+        }
+      ]
+    },
+    {
+      "file": "art/chapter_03_background.png",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "sha256": "15a9d5b4f1019bcb104d73ba2162b4a49d647801dbcd80f4e292c12acf7c987e",
+      "category": "background",
+      "notes": "独立横屏背景；通过章配置映射。名称仅美术别名。",
+      "entries": [
+        {
+          "asset_key": "chapter_03_background",
+          "region_px": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "chapter": 3,
+          "display_name": "霜雪冰湖"
+        }
+      ]
+    },
+    {
+      "file": "art/chapter_04_background.png",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "sha256": "e2dcb3a1c1d158690d3b62e3a3712cdc4b24444d5f8ed87dfb93fb214133edc6",
+      "category": "background",
+      "notes": "独立横屏背景；通过章配置映射。名称仅美术别名。",
+      "entries": [
+        {
+          "asset_key": "chapter_04_background",
+          "region_px": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "chapter": 4,
+          "display_name": "赤焰山谷"
+        }
+      ]
+    },
+    {
+      "file": "art/chapter_05_background.png",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "sha256": "84d05e6eb96a321b11adce71fbcc93ba4908168fe14157cae19be8fa3c6cbd44",
+      "category": "background",
+      "notes": "独立横屏背景；通过章配置映射。名称仅美术别名。",
+      "entries": [
+        {
+          "asset_key": "chapter_05_background",
+          "region_px": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "chapter": 5,
+          "display_name": "磐石遗迹"
+        }
+      ]
+    },
+    {
+      "file": "art/chapter_06_background.png",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "sha256": "503bca8163481fb75454b9204db980c1f0b28963e098b70786c90ce2a10f41f5",
+      "category": "background",
+      "notes": "独立横屏背景；通过章配置映射。名称仅美术别名。",
+      "entries": [
+        {
+          "asset_key": "chapter_06_background",
+          "region_px": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "chapter": 6,
+          "display_name": "日月原野"
+        }
+      ]
+    },
+    {
+      "file": "art/fx_element_attacks.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "d3790a59a2d6d6fea1e77def4cf0c27567723bebaf942e2eef1449098f51c276",
+      "category": "fx",
+      "grid": [
+        3,
+        2
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "五行飞行轨迹初始方向右上约 -45°；Tween 旋转至实际飞行方向。最后一枚为受击闪光。",
+      "entries": [
+        {
+          "asset_key": "metal",
+          "display_name": "金",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            92,
+            110,
+            350,
+            341
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "wood",
+          "display_name": "木",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            575,
+            100,
+            351,
+            341
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "water",
+          "display_name": "水",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            1070,
+            100,
+            381,
+            342
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "fire",
+          "display_name": "火",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            91,
+            575,
+            371,
+            380
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "earth",
+          "display_name": "土",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            512,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            572,
+            586,
+            376,
+            369
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "impact",
+          "display_name": "通用受击",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            1024,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            1104,
+            609,
+            319,
+            311
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/fx_enhancement.png",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "sha256": "11767f32a71b6eb1219e1e455e9fe88a25b702e585dd9e0c547e3eccbe76bfb2",
+      "category": "fx",
+      "grid": [
+        4,
+        2
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "八种独立的静态效果贴图，并非连续帧；程序动画及粒子使用。",
+      "entries": [
+        {
+          "asset_key": "sharpness",
+          "display_name": "锋锐",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            444,
+            444
+          ],
+          "visible_bbox_px": [
+            122,
+            138,
+            255,
+            219
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "growth",
+          "display_name": "生长",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            444,
+            0,
+            443,
+            444
+          ],
+          "visible_bbox_px": [
+            518,
+            93,
+            286,
+            273
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "blast",
+          "display_name": "爆破",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            887,
+            0,
+            443,
+            444
+          ],
+          "visible_bbox_px": [
+            948,
+            87,
+            305,
+            297
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "twin",
+          "display_name": "双生",
+          "row": 1,
+          "column": 4,
+          "region_px": [
+            1330,
+            0,
+            444,
+            444
+          ],
+          "visible_bbox_px": [
+            1396,
+            115,
+            272,
+            238
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "mirror",
+          "display_name": "镜像",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            444,
+            444,
+            443
+          ],
+          "visible_bbox_px": [
+            126,
+            530,
+            237,
+            257
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "golden",
+          "display_name": "黄金",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            444,
+            444,
+            443,
+            443
+          ],
+          "visible_bbox_px": [
+            518,
+            537,
+            290,
+            249
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "echo",
+          "display_name": "回响",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            887,
+            444,
+            443,
+            443
+          ],
+          "visible_bbox_px": [
+            995,
+            532,
+            234,
+            264
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "infection",
+          "display_name": "感染",
+          "row": 2,
+          "column": 4,
+          "region_px": [
+            1330,
+            444,
+            444,
+            443
+          ],
+          "visible_bbox_px": [
+            1417,
+            527,
+            227,
+            250
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/fx_obstacle_break.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "81b7a282c3d78278f6bb79322a5c1eed3134328dd7f71520766343f883f32f03",
+      "category": "fx",
+      "grid": [
+        3,
+        2
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "六种独立破障贴图，程序缩放、扩散、淡出。",
+      "entries": [
+        {
+          "asset_key": "ice",
+          "display_name": "冰冻",
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            96,
+            105,
+            344,
+            331
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "rock",
+          "display_name": "岩石",
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            576,
+            107,
+            345,
+            332
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "vine",
+          "display_name": "藤蔓",
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            1076,
+            115,
+            353,
+            324
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "curse",
+          "display_name": "诅咒",
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            83,
+            593,
+            376,
+            342
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "seal",
+          "display_name": "封印",
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            512,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            559,
+            604,
+            381,
+            332
+          ],
+          "preserve_frame_canvas": false
+        },
+        {
+          "asset_key": "fog",
+          "display_name": "迷雾",
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            1024,
+            512,
+            512,
+            512
+          ],
+          "visible_bbox_px": [
+            1043,
+            593,
+            426,
+            349
+          ],
+          "preserve_frame_canvas": false
+        }
+      ]
+    },
+    {
+      "file": "art/fx_blast_8frames.png",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "sha256": "bdf549ef88b9946a9ba9738c72eeee8b0921edb2023f9f1b65577becf91e1ca7",
+      "category": "animation",
+      "grid": [
+        4,
+        2
+      ],
+      "read_order": "row-major, left to right then top to bottom",
+      "notes": "唯一已生成的逐帧序列：8 帧 / 24 FPS / 非循环。帧区域存在 1px 尺寸差；保留画布和几何中心，统一补齐 444×444，绝不按可见范围裁剪。",
+      "entries": [
+        {
+          "asset_key": "blast_frame_01",
+          "frame_index": 0,
+          "row": 1,
+          "column": 1,
+          "region_px": [
+            0,
+            0,
+            444,
+            444
+          ],
+          "visible_bbox_px": [
+            187,
+            187,
+            72,
+            68
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "blast_frame_02",
+          "frame_index": 1,
+          "row": 1,
+          "column": 2,
+          "region_px": [
+            444,
+            0,
+            443,
+            444
+          ],
+          "visible_bbox_px": [
+            588,
+            138,
+            159,
+            165
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "blast_frame_03",
+          "frame_index": 2,
+          "row": 1,
+          "column": 3,
+          "region_px": [
+            887,
+            0,
+            443,
+            444
+          ],
+          "visible_bbox_px": [
+            995,
+            104,
+            234,
+            243
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "blast_frame_04",
+          "frame_index": 3,
+          "row": 1,
+          "column": 4,
+          "region_px": [
+            1330,
+            0,
+            444,
+            444
+          ],
+          "visible_bbox_px": [
+            1390,
+            60,
+            332,
+            324
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "blast_frame_05",
+          "frame_index": 4,
+          "row": 2,
+          "column": 1,
+          "region_px": [
+            0,
+            444,
+            444,
+            443
+          ],
+          "visible_bbox_px": [
+            63,
+            508,
+            313,
+            310
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "blast_frame_06",
+          "frame_index": 5,
+          "row": 2,
+          "column": 2,
+          "region_px": [
+            444,
+            444,
+            443,
+            443
+          ],
+          "visible_bbox_px": [
+            527,
+            533,
+            288,
+            250
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "blast_frame_07",
+          "frame_index": 6,
+          "row": 2,
+          "column": 3,
+          "region_px": [
+            887,
+            444,
+            443,
+            443
+          ],
+          "visible_bbox_px": [
+            986,
+            553,
+            254,
+            221
+          ],
+          "preserve_frame_canvas": true
+        },
+        {
+          "asset_key": "blast_frame_08",
+          "frame_index": 7,
+          "row": 2,
+          "column": 4,
+          "region_px": [
+            1330,
+            444,
+            444,
+            443
+          ],
+          "visible_bbox_px": [
+            1435,
+            576,
+            197,
+            178
+          ],
+          "preserve_frame_canvas": true
+        }
+      ]
+    },
+    {
+      "file": "reference/battle_concept.png",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "sha256": "ea6123a22dd9a53b11326560c4439a11e25b2bc9b9b3dbaecb1e11259282df51",
+      "category": "reference",
+      "notes": "仅用于风格与布局参考；概念图格数不能作为规则。不得当作运行时战斗背景。",
+      "entries": [
+        {
+          "asset_key": "battle_concept",
+          "region_px": [
+            0,
+            0,
+            1672,
+            941
+          ]
+        }
+      ]
+    }
+  ]
+}

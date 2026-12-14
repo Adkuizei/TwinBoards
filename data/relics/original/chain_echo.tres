@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "连锁回声"
+script = ExtResource("relic")
+id = "chain_echo"
+display_name = "连锁回声"
+description = "自身后续每波使加算倍率 +0.25，土系回响生成权重 +20，回响方块再多结算一次自身基础伤害。"
+rarity = "rare"
+is_legacy = true
+parameters = {"trigger": "wave", "condition": {"own_wave_min": 2}, "target": "self", "effect": "add", "amount": 0.25, "limit": 0, "pool_mods": [{"element": 4, "property": "echo", "amount": 20.0}], "enhancement_effects": [{"property": "echo", "params_add": {"repeats": 1}}]}

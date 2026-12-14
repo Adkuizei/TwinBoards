@@ -1,0 +1,74 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/catalog.gd" id="table"]
+
+[ext_resource type="Script" path="res://scripts/data/catalog_entry.gd" id="entry"]
+
+[sub_resource type="Resource" id="1"]
+resource_name = "五行壁垒"
+script = ExtResource("entry")
+id = "element_wall"
+display_name = "五行壁垒"
+description = "%s元素伤害 ×%.2f。"
+parameters = {"factor": 0.5, "element": -1}
+
+[sub_resource type="Resource" id="2"]
+resource_name = "迟滞领域"
+script = ExtResource("entry")
+id = "delay"
+display_name = "迟滞领域"
+description = "首波伤害 ×%.2f，后续波次 ×%.2f。"
+parameters = {"first_factor": 0.75, "later_factor": 1.25}
+
+[sub_resource type="Resource" id="3"]
+resource_name = "共鸣试炼"
+script = ExtResource("entry")
+id = "resonance"
+display_name = "共鸣试炼"
+description = "只有一侧造成伤害时，伤害 ×%.2f。"
+parameters = {"factor": 0.75}
+
+[sub_resource type="Resource" id="4"]
+resource_name = "混沌屏障"
+script = ExtResource("entry")
+id = "chaos"
+display_name = "混沌屏障"
+description = "本步只有一种元素造成伤害的一侧，伤害 ×%.2f。"
+parameters = {"factor": 0.75}
+
+[sub_resource type="Resource" id="5"]
+resource_name = "强化禁制"
+script = ExtResource("entry")
+id = "enhanced_ban"
+display_name = "强化禁制"
+description = "强化方块的基础伤害 ×%.2f。"
+parameters = {"factor": 0.7}
+
+[sub_resource type="Resource" id="6"]
+resource_name = "原始禁制"
+script = ExtResource("entry")
+id = "basic_ban"
+display_name = "原始禁制"
+description = "普通方块的基础伤害 ×%.2f。"
+parameters = {"factor": 0.7}
+
+[sub_resource type="Resource" id="7"]
+resource_name = "适应护甲"
+script = ExtResource("entry")
+id = "adaptive"
+display_name = "适应护甲"
+description = "上一交换的主要伤害元素，下一交换的伤害 ×%.2f。"
+parameters = {"factor": 0.7}
+
+[sub_resource type="Resource" id="8"]
+resource_name = "时间压缩"
+script = ExtResource("entry")
+id = "compression"
+display_name = "时间压缩"
+description = "本战的基础共享步数减少 %d 步。"
+parameters = {"steps": 2}
+
+[resource]
+resource_name = "Boss 规则"
+script = ExtResource("table")
+entries = Array[ExtResource("entry")]([SubResource("1"), SubResource("2"), SubResource("3"), SubResource("4"), SubResource("5"), SubResource("6"), SubResource("7"), SubResource("8")])

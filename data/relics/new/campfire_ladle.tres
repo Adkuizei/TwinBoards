@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "campfire_ladle"
+display_name = "同火长勺"
+description = "自身自然消除火方块、队友同波至少移除 4 枚时，给队友增加 12 点遗物基础伤害。每次结算一次。"
+rarity = "common"
+parameters = {
+"tags": ["火", "协作", "伤害"]
+}
+rules = Array[Dictionary]([
+{
+"on": "wave",
+"op": "base",
+"amount": 12,
+"when": {"run_min": 3, "element": 3, "ally_min": 4},
+"limit": 1,
+"limit_scope": "turn",
+"target": "ally"
+}
+])

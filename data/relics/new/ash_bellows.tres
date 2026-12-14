@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "ash_bellows"
+display_name = "灰烬风箱"
+description = "每次结算中，前 4 枚被强制消除的火方块各增加 5 点基础伤害。"
+rarity = "common"
+parameters = {
+"tags": ["火", "强制消除"]
+}
+rules = Array[Dictionary]([
+{
+"on": "tile",
+"op": "tile_add",
+"amount": 5,
+"when": {"element": 3, "forced": true},
+"limit": 4,
+"limit_scope": "turn"
+}
+])

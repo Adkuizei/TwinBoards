@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "spare_hammer_receipt"
+display_name = "备锤提单"
+description = "每局前 2 次进入商店时，如背包有空槽，获得一把破碎之锤。满槽时该次发放跳过。"
+rarity = "epic"
+parameters = {
+"tags": ["商店", "消耗品"]
+}
+rules = Array[Dictionary]([
+{
+"on": "shop_open",
+"op": "award_item",
+"amount": 1,
+"when": {},
+"limit": 2,
+"limit_scope": "run",
+"item": "hammer"
+}
+])

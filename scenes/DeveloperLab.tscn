@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/Main.tscn" id="main"]
+[ext_resource type="Script" path="res://scripts/ui/developer_lab_entry.gd" id="entry"]
+
+[node name="DeveloperLab" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("entry")
+
+[node name="Main" parent="." instance=ExtResource("main")]
+layout_mode = 1

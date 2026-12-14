@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="TwinLabPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/lab_preset.gd" id="preset"]
+[ext_resource type="Script" path="res://scripts/data/lab_side.gd" id="side"]
+
+[sub_resource type="Resource" id="A"]
+script = ExtResource("side")
+relics = Array[String](["gold_seed", "gilded_resonator", "gilt_coinscale", "tideforged_lodestone", "night_road_iou"])
+imprints = Array[String](["metal_gold", "metal_gold", "metal_gold", "metal_gold", "metal_gold", "metal_gold"])
+items = Array[String](["prism", "compass"])
+enemy = 1
+hp = 3500
+skills = Array[String](["dye"])
+boss = "adaptive"
+
+[sub_resource type="Resource" id="B"]
+script = ExtResource("side")
+relics = Array[String](["blast_stamp", "chip_pouch", "molten_lockpick", "thawing_mallet", "spare_hammer_receipt"])
+imprints = Array[String](["water_bomb", "water_bomb", "water_bomb", "water_bomb", "water_bomb", "water_bomb"])
+items = Array[String](["hammer"])
+enemy = 3
+hp = 3500
+skills = Array[String](["freeze", "rock"])
+boss = "element_wall"
+
+[resource]
+resource_name = "金币道具 × 障碍爆破"
+script = ExtResource("preset")
+seed = 91077
+steps = 8
+side_a = SubResource("A")
+side_b = SubResource("B")

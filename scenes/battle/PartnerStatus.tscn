@@ -1,0 +1,106 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/battle/partner_status.gd" id="script"]
+[ext_resource type="PackedScene" path="res://scenes/battle/EnemyAvatar.tscn" id="art"]
+[ext_resource type="Theme" path="res://scenes/GameTheme.tres" id="theme"]
+
+[ext_resource type="PackedScene" path="res://scenes/battle/HealthMeter.tscn" id="meter"]
+
+[sub_resource type="StyleBoxFlat" id="glaze"]
+content_margin_left = 9.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 7.0
+bg_color = Color(0.98, 0.902, 0.735, 1)
+border_color = Color(0.52, 0.35, 0.23, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxEmpty" id="invisible"]
+
+[sub_resource type="StyleBoxFlat" id="halo"]
+bg_color = Color(0.75, 0.9, 0.67, 0.065)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.76, 0.54, 0.25, 0.7)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[node name="PartnerStatus" type="PanelContainer"]
+layout_mode = 2
+mouse_filter = 1
+theme = ExtResource("theme")
+theme_override_styles/panel = SubResource("glaze")
+script = ExtResource("script")
+
+[node name="Body" type="Control" parent="."]
+mouse_filter = 2
+
+[node name="Portrait" parent="Body" instance=ExtResource("art")]
+offset_left = -31.0
+offset_top = -40.0
+offset_right = 101.0
+offset_bottom = 74.0
+animate_idle = false
+show_shadow = false
+
+[node name="Info" type="Control" parent="Body"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 110.0
+offset_right = -8.0
+mouse_filter = 2
+
+[node name="Title" type="Label" parent="Body/Info"]
+visible = false
+
+[node name="Life" parent="Body/Info" instance=ExtResource("meter")]
+anchor_right = 1.0
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -17.0
+offset_bottom = 17.0
+mouse_filter = 2
+thickness = 2
+margin = 3
+
+[node name="Values" type="Control" parent="Body/Info"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="HP" type="Label" parent="Body/Info/Values"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_outline_color = Color(1, 0.94, 0.8, 0.76)
+theme_override_constants/outline_size = 3
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="State" type="Label" parent="Body/Info/Values"]
+visible = false
+
+[node name="Hint" type="Label" parent="Body"]
+visible = false
+
+[node name="Switch" type="Button" parent="."]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("invisible")
+theme_override_styles/disabled = SubResource("invisible")
+theme_override_styles/hover = SubResource("halo")
+theme_override_styles/pressed = SubResource("halo")
+theme_override_styles/focus = SubResource("halo")
+accessibility_name = "切换队友视图"

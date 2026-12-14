@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "双生刻印"
+script = ExtResource("relic")
+id = "twin_stamp"
+display_name = "双生刻印"
+description = "每步首次自然消除后，赋予自身对应首格双生性质。"
+rarity = "rare"
+is_legacy = true
+parameters = {"trigger": "wave", "condition": {"run_min": 3}, "target": "self", "effect": "stamp", "amount": "twin", "limit": 1}

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "双星"
+script = ExtResource("relic")
+id = "twin_star"
+display_name = "双星"
+description = "双方同一波消除同坐标时，自己的遗物基础伤害 +20。每步至多三次。"
+rarity = "rare"
+is_legacy = true
+parameters = {"trigger": "wave", "condition": {"overlap": true}, "target": "self", "effect": "base", "amount": 20, "limit": 3}

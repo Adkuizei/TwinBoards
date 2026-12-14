@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "thunder_net"
+display_name = "落雷经网"
+description = "每次结算首次自然五连及以上后，强制消除队友对应位置附近最多两枚方块。"
+rarity = "epic"
+parameters = {
+"tags": ["自然五连", "跨盘", "强制消除"]
+}
+rules = Array[Dictionary]([
+{
+"on": "wave",
+"op": "force",
+"amount": 0,
+"when": {"run_min": 5},
+"select": "neighbors",
+"count": 2,
+"limit": 1,
+"limit_scope": "turn",
+"radius": 1,
+"target": "ally"
+}
+])

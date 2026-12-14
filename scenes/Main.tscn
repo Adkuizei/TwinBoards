@@ -1,0 +1,581 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/relic_slot.gd" id="4_tnno5"]
+[ext_resource type="Script" path="res://scripts/ui/route_choice.gd" id="6_g5tro"]
+[ext_resource type="Script" path="res://scripts/ui/result_screen.gd" id="14_crak8"]
+[ext_resource type="PackedScene" path="res://scenes/BuildLab.tscn" id="build_lab"]
+[ext_resource type="PackedScene" path="res://scenes/battle/BattleView.tscn" id="battle_view"]
+[ext_resource type="PackedScene" path="res://scenes/battle/BattleBackground.tscn" id="menu_landscape"]
+[ext_resource type="Resource" path="res://data/rc2/lean.tres" id="configuration"]
+[ext_resource type="Script" path="res://scripts/core/lan_session.gd" id="network"]
+[ext_resource type="PackedScene" path="res://scenes/RelicSlot.tscn" id="relic"]
+[ext_resource type="PackedScene" path="res://scenes/ResultScreen.tscn" id="result"]
+[ext_resource type="PackedScene" path="res://scenes/RouteChoice.tscn" id="route"]
+[ext_resource type="Script" path="res://scripts/ui/main.gd" id="script"]
+[ext_resource type="Script" path="res://scripts/core/game_session.gd" id="session"]
+[ext_resource type="PackedScene" path="res://scenes/ShopScreen.tscn" id="shop"]
+[ext_resource type="Theme" path="res://scenes/GameTheme.tres" id="theme"]
+
+[ext_resource type="PackedScene" path="res://scenes/FieldGuide.tscn" id="guide"]
+
+[sub_resource type="Gradient" id="base_color"]
+colors = PackedColorArray(0.28,0.12,0.04,0.5,0.3,0.17,0.05,0)
+
+[sub_resource type="GradientTexture2D" id="foot"]
+gradient = SubResource("base_color")
+width = 230
+height = 42
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="Main" type="Control" unique_id=769303438]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("theme")
+script = ExtResource("script")
+
+[node name="Backdrop" parent="." unique_id=1798856184 instance=ExtResource("menu_landscape")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+scene_wash = Color(0.98, 0.89, 0.71, 0.34)
+
+[node name="Shell" type="VBoxContainer" parent="." unique_id=1242598822]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="Top" type="PanelContainer" parent="Shell" unique_id=9343301]
+custom_minimum_size = Vector2(0, 53)
+layout_mode = 2
+theme_type_variation = &"Header"
+
+[node name="Row" type="HBoxContainer" parent="Shell/Top" unique_id=14231756]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="Shell/Top/Row" unique_id=1810541275]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "双生棋盘"
+
+[node name="Divider" type="VSeparator" parent="Shell/Top/Row" unique_id=558182823]
+layout_mode = 2
+
+[node name="Stage" type="Label" parent="Shell/Top/Row" unique_id=1340660518]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"Caption"
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(0.42, 0.29, 0.17, 1)
+text = "双人合作三消"
+
+[node name="Observe" type="CheckButton" parent="Shell/Top/Row" unique_id=367043270]
+visible = false
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 15
+text = "双方双盘观察"
+
+[node name="Home" type="Button" parent="Shell/Top/Row" unique_id=1126083922]
+visible = false
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 14
+text = "主菜单"
+
+[node name="Space" type="MarginContainer" parent="Shell" unique_id=1116990130]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 9
+
+[node name="Menu" type="CenterContainer" parent="Shell/Space" unique_id=1469504047]
+layout_mode = 2
+
+[node name="Fire" type="TextureRect" parent="Shell/Space/Menu"]
+custom_minimum_size = Vector2(323, 318)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+flip_h = true
+
+[node name="Ground" type="TextureRect" parent="Shell/Space/Menu/Fire"]
+show_behind_parent = true
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -54.0
+offset_bottom = 12.0
+mouse_filter = 2
+texture = SubResource("foot")
+expand_mode = 1
+
+[node name="Fox" type="TextureRect" parent="Shell/Space/Menu"]
+custom_minimum_size = Vector2(323, 318)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+flip_h = true
+
+[node name="Ground" type="TextureRect" parent="Shell/Space/Menu/Fox"]
+show_behind_parent = true
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -54.0
+offset_bottom = 12.0
+mouse_filter = 2
+texture = SubResource("foot")
+expand_mode = 1
+
+[node name="Stack" type="VBoxContainer" parent="Shell/Space/Menu" unique_id=1502996453]
+custom_minimum_size = Vector2(578, 0)
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Title" type="Label" parent="Shell/Space/Menu/Stack" unique_id=31816410]
+layout_mode = 2
+theme_override_font_sizes/font_size = 81
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/shadow_outline_size = 11
+theme_override_colors/font_shadow_color = Color(0.38,0.21,0.12,0.48)
+theme_override_colors/font_outline_color = Color(0.98, 0.91, 0.76, 0.95)
+theme_override_constants/outline_size = 16
+theme_override_colors/font_color = Color(0.30, 0.185, 0.105, 1)
+text = "双生棋盘"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Shell/Space/Menu/Stack" unique_id=555378194]
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+theme_override_colors/font_outline_color = Color(0.98, 0.91, 0.76, 0.9)
+theme_override_constants/outline_size = 5
+theme_override_colors/font_color = Color(0.38, 0.25, 0.15, 1)
+text = "一次滑动，两张棋盘"
+horizontal_alignment = 1
+
+[node name="Elements" type="HBoxContainer" parent="Shell/Space/Menu/Stack" unique_id=2138106881]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 10
+
+[node name="Element0" type="Button" parent="Shell/Space/Menu/Stack/Elements" unique_id=1016112151 instance=ExtResource("relic")]
+custom_minimum_size = Vector2(58, 58)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 12
+theme_override_constants/icon_max_width = 23
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_tnno5")
+
+[node name="Element1" type="Button" parent="Shell/Space/Menu/Stack/Elements" unique_id=660968594 instance=ExtResource("relic")]
+custom_minimum_size = Vector2(58, 58)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 12
+theme_override_constants/icon_max_width = 23
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_tnno5")
+
+[node name="Element2" type="Button" parent="Shell/Space/Menu/Stack/Elements" unique_id=50989034 instance=ExtResource("relic")]
+custom_minimum_size = Vector2(58, 58)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 12
+theme_override_constants/icon_max_width = 23
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_tnno5")
+
+[node name="Element3" type="Button" parent="Shell/Space/Menu/Stack/Elements" unique_id=1848816623 instance=ExtResource("relic")]
+custom_minimum_size = Vector2(58, 58)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 12
+theme_override_constants/icon_max_width = 23
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_tnno5")
+
+[node name="Element4" type="Button" parent="Shell/Space/Menu/Stack/Elements" unique_id=519292895 instance=ExtResource("relic")]
+custom_minimum_size = Vector2(58, 58)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 12
+theme_override_constants/icon_max_width = 23
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_tnno5")
+
+[node name="Choices" type="PanelContainer" parent="Shell/Space/Menu/Stack" unique_id=1288019784]
+size_flags_horizontal = 4
+layout_mode = 2
+
+[node name="Options" type="GridContainer" parent="Shell/Space/Menu/Stack/Choices" unique_id=1203867218]
+layout_mode = 2
+columns = 1
+theme_override_constants/h_separation = 15
+theme_override_constants/v_separation = 6
+
+[node name="Resume" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options"]
+custom_minimum_size = Vector2(342, 47)
+size_flags_horizontal = 4
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+visible = false
+text = "继续游戏"
+
+[node name="Solo" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options"]
+custom_minimum_size = Vector2(342, 59)
+size_flags_horizontal = 4
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 22
+text = "单人冒险"
+theme_type_variation = &"Primary"
+
+[node name="Coop" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options"]
+custom_minimum_size = Vector2(342, 59)
+size_flags_horizontal = 4
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 22
+text = "双人合作"
+
+[node name="Codex" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options"]
+custom_minimum_size = Vector2(342, 47)
+size_flags_horizontal = 4
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "游戏图鉴"
+
+[node name="Settings" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options"]
+custom_minimum_size = Vector2(342, 59)
+size_flags_horizontal = 4
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 22
+text = "游戏设置"
+
+[node name="Credits" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options"]
+custom_minimum_size = Vector2(342, 47)
+size_flags_horizontal = 4
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "制作人员及素材"
+
+[node name="Exit" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options"]
+custom_minimum_size = Vector2(342, 47)
+size_flags_horizontal = 4
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "退出游戏"
+
+[node name="Developer" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options"]
+custom_minimum_size = Vector2(342, 38)
+size_flags_horizontal = 4
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 16
+text = "开发工具"
+visible = false
+
+[node name="Campaign" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options" unique_id=1843945997]
+custom_minimum_size = Vector2(0, 63)
+size_flags_horizontal = 3
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_type_variation = &"Primary"
+theme_override_font_sizes/font_size = 20
+text = "本地双人 · 24 关远征"
+
+[node name="Lan" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options" unique_id=194320238]
+custom_minimum_size = Vector2(0, 63)
+size_flags_horizontal = 3
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+text = "局域网联机"
+
+[node name="Training" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options" unique_id=1978177829]
+custom_minimum_size = Vector2(0, 63)
+size_flags_horizontal = 3
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 16
+text = "练习 · 跨盘连锁"
+
+[node name="EnhancementTraining" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options" unique_id=1724954352]
+custom_minimum_size = Vector2(0, 63)
+size_flags_horizontal = 3
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 16
+text = "练习 · 强化连锁"
+
+[node name="Lab" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options"]
+visible = false
+custom_minimum_size = Vector2(0, 63)
+size_flags_horizontal = 3
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 16
+text = "构筑实验室"
+
+[node name="Back" type="Button" parent="Shell/Space/Menu/Stack/Choices/Options"]
+custom_minimum_size = Vector2(342, 38)
+size_flags_horizontal = 4
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 16
+text = "返回"
+visible = false
+
+[node name="Help" type="Label" parent="Shell/Space/Menu/Stack" unique_id=114149890]
+theme_type_variation = &"Caption"
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.48, 0.332, 0.196, 1)
+text = "双盘同步交换，独立构筑，共同击败守关者。"
+horizontal_alignment = 1
+
+[node name="Language" type="Button" parent="Shell/Space/Menu/Stack"]
+custom_minimum_size = Vector2(180, 36)
+size_flags_horizontal = 4
+text = "简体中文  /  English"
+auto_translate_mode = 2
+
+[node name="ConfirmOverwrite" type="ConfirmationDialog" parent="."]
+title = "覆盖存档"
+dialog_text = "新的远征会覆盖当前进度。"
+ok_button_text = "覆盖存档"
+cancel_button_text = "取消"
+
+[node name="SaveError" type="AcceptDialog" parent="."]
+title = "双生棋盘"
+
+[node name="BuildLab" parent="Shell/Space" instance=ExtResource("build_lab")]
+layout_mode = 2
+
+[node name="Network" type="CenterContainer" parent="Shell/Space" unique_id=231883655]
+visible = false
+layout_mode = 2
+
+[node name="Card" type="PanelContainer" parent="Shell/Space/Network" unique_id=1724645211]
+custom_minimum_size = Vector2(578, 0)
+layout_mode = 2
+
+[node name="Stack" type="VBoxContainer" parent="Shell/Space/Network/Card" unique_id=892290056]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="Shell/Space/Network/Card/Stack" unique_id=200170180]
+layout_mode = 2
+theme_override_font_sizes/font_size = 33
+text = "局域网联机"
+
+[node name="Hint" type="Label" parent="Shell/Space/Network/Card/Stack" unique_id=1908724296]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.38, 0.25, 0.155, 1)
+text = "一位创建房间，另一位输入主机地址加入。"
+
+[node name="Fields" type="HBoxContainer" parent="Shell/Space/Network/Card/Stack" unique_id=709798402]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Address" type="LineEdit" parent="Shell/Space/Network/Card/Stack/Fields" unique_id=1360569116]
+custom_minimum_size = Vector2(0, 43)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "127.0.0.1"
+placeholder_text = "主机 IP"
+
+[node name="Port" type="LineEdit" parent="Shell/Space/Network/Card/Stack/Fields" unique_id=229854578]
+custom_minimum_size = Vector2(115, 43)
+layout_mode = 2
+text = "43670"
+placeholder_text = "端口"
+max_length = 5
+
+[node name="Buttons" type="HBoxContainer" parent="Shell/Space/Network/Card/Stack" unique_id=388928776]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Host" type="Button" parent="Shell/Space/Network/Card/Stack/Buttons" unique_id=1777487271]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_type_variation = &"Primary"
+theme_override_font_sizes/font_size = 17
+text = "创建房间"
+
+[node name="Join" type="Button" parent="Shell/Space/Network/Card/Stack/Buttons" unique_id=239338701]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "加入房间"
+
+[node name="Status" type="Label" parent="Shell/Space/Network/Card/Stack" unique_id=40803666]
+custom_minimum_size = Vector2(0, 55)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.24, 0.37, 0.21, 1)
+autowrap_mode = 2
+
+[node name="Back" type="Button" parent="Shell/Space/Network/Card/Stack" unique_id=334572170]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 16
+text = "取消 / 返回"
+
+[node name="Routes" type="CenterContainer" parent="Shell/Space" unique_id=1774924973]
+visible = false
+layout_mode = 2
+
+[node name="Stack" type="VBoxContainer" parent="Shell/Space/Routes" unique_id=1789466937]
+custom_minimum_size = Vector2(1100, 0)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="Shell/Space/Routes/Stack" unique_id=1064505483]
+layout_mode = 2
+theme_type_variation = &"StoryTitle"
+theme_override_font_sizes/font_size = 40
+text = "选择冒险路线"
+horizontal_alignment = 1
+
+[node name="Hint" type="Label" parent="Shell/Space/Routes/Stack" unique_id=370743400]
+layout_mode = 2
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(0.40, 0.275, 0.15, 1)
+horizontal_alignment = 1
+
+[node name="Boss" type="Label" parent="Shell/Space/Routes/Stack" unique_id=505076625]
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.52, 0.26, 0.12, 1)
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Choices" type="HBoxContainer" parent="Shell/Space/Routes/Stack" unique_id=581351354]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="P0" type="PanelContainer" parent="Shell/Space/Routes/Stack/Choices" unique_id=2046660038 instance=ExtResource("route")]
+custom_minimum_size = Vector2(450, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+script = ExtResource("6_g5tro")
+
+[node name="P1" type="PanelContainer" parent="Shell/Space/Routes/Stack/Choices" unique_id=1776459823 instance=ExtResource("route")]
+custom_minimum_size = Vector2(450, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+script = ExtResource("6_g5tro")
+
+[node name="Confirm" type="Button" parent="Shell/Space/Routes/Stack"]
+visible = false
+custom_minimum_size = Vector2(352, 45)
+size_flags_horizontal = 4
+theme_type_variation = &"Primary"
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "确认路线，开始战斗"
+
+[node name="Market" type="CenterContainer" parent="Shell/Space" unique_id=1632182107]
+visible = false
+layout_mode = 2
+
+[node name="Stack" type="VBoxContainer" parent="Shell/Space/Market" unique_id=1288549032]
+custom_minimum_size = Vector2(1100, 0)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Shops" type="HBoxContainer" parent="Shell/Space/Market/Stack"]
+layout_mode = 2
+[node name="P0" parent="Shell/Space/Market/Stack/Shops" instance=ExtResource("shop")]
+layout_mode = 2
+[node name="P1" parent="Shell/Space/Market/Stack/Shops" instance=ExtResource("shop")]
+layout_mode = 2
+visible = false
+
+[node name="Outcome" type="CenterContainer" parent="Shell/Space" unique_id=1086311213]
+visible = false
+layout_mode = 2
+
+[node name="Content" type="PanelContainer" parent="Shell/Space/Outcome" unique_id=439559002 instance=ExtResource("result")]
+custom_minimum_size = Vector2(590, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+script = ExtResource("14_crak8")
+
+[node name="BattleView" parent="." instance=ExtResource("battle_view")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Feedback" type="AudioStreamPlayer" parent="." unique_id=595063207]
+volume_db = -15.0
+
+[node name="GameSession" type="Node" parent="." unique_id=991490712]
+script = ExtResource("session")
+game_configuration = ExtResource("configuration")
+
+[node name="LanSession" type="Node" parent="." unique_id=524239187]
+script = ExtResource("network")
+
+[node name="BuildButton" type="Button" parent="."]
+visible = false
+offset_left = 17.0
+offset_right = 150.0
+offset_top = 84.0
+offset_bottom = 121.0
+text = "查看构筑 · B"
+
+[node name="Cooperation" type="Label" parent="."]
+theme_type_variation = &"StoryTitle"
+theme_override_font_sizes/font_size = 19
+horizontal_alignment = 1
+mouse_filter = 2
+visible = false
+
+[node name="FieldGuide" parent="." instance=ExtResource("guide")]

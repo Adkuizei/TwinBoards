@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="TwinLabPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/lab_preset.gd" id="preset"]
+[ext_resource type="Script" path="res://scripts/data/lab_side.gd" id="side"]
+
+[sub_resource type="Resource" id="A"]
+script = ExtResource("side")
+relics = Array[String](["twin_stamp", "paired_oars", "glaze_compass", "kiln_for_two", "mirror_shard_chime"])
+imprints = Array[String](["fire_twin", "fire_twin", "fire_twin", "fire_twin", "fire_twin", "fire_twin", "fire_twin", "fire_twin", "metal_gold", "metal_gold"])
+items = Array[String](["prism", "bell"])
+enemy = 1
+hp = 6000
+skills = Array[String](["vine"])
+boss = "enhanced_ban"
+
+[sub_resource type="Resource" id="B"]
+script = ExtResource("side")
+relics = Array[String](["blast_stamp", "water_echo", "chain_echo", "counterbeat_ratchet", "blue_glass_eye"])
+imprints = Array[String](["water_bomb", "water_bomb", "water_bomb", "water_bomb", "water_bomb", "water_bomb", "water_bomb", "water_bomb"])
+items = Array[String](["hammer"])
+enemy = 3
+hp = 6000
+skills = Array[String](["rock", "freeze"])
+boss = "delay"
+
+[resource]
+resource_name = "满槽双生 × 爆破回响"
+script = ExtResource("preset")
+seed = 7379
+steps = 8
+side_a = SubResource("A")
+side_b = SubResource("B")

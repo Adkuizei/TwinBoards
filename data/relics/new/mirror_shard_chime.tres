@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "mirror_shard_chime"
+display_name = "镜屑风铃"
+description = "每次结算中，本盘第一次染色影响队友时，自己的加算倍率 +0.35。"
+rarity = "rare"
+parameters = {
+"tags": ["跨盘", "染色", "倍率"]
+}
+rules = Array[Dictionary]([
+{
+"on": "cross",
+"op": "add",
+"amount": 0.35,
+"when": {"cross_kind": "dye", "direction": "out"},
+"limit": 1,
+"limit_scope": "turn"
+}
+])

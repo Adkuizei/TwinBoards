@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "frozen_quay_manifest"
+display_name = "冻港交割单"
+description = "每战首次使用破碎之锤后，返还 2 金币；如背包有空槽，另获一枚元素种子。"
+rarity = "epic"
+parameters = {
+"tags": ["消耗品", "金币"]
+}
+rules = Array[Dictionary]([
+{
+"on": "item_used",
+"op": "gold",
+"amount": 2,
+"when": {"item": "hammer"},
+"limit": 1,
+"limit_scope": "stage"
+},
+{
+"on": "item_used",
+"op": "award_item",
+"amount": 1,
+"when": {"item": "hammer"},
+"limit": 1,
+"limit_scope": "stage",
+"item": "seed"
+}
+])

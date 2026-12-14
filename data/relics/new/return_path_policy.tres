@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "return_path_policy"
+display_name = "归途保契"
+description = "用尽共享步数仍获胜时，额外获得 3 金币。每局前两次这样的胜利若有道具空槽，再获一口共鸣之钟。"
+rarity = "legendary"
+parameters = {
+"tags": ["消耗品", "共享步数", "结算"]
+}
+rules = Array[Dictionary]([
+{
+"on": "stage_clear",
+"op": "gold",
+"amount": 3,
+"when": {"steps_max": 0},
+"limit": 1,
+"limit_scope": "stage"
+},
+{
+"on": "stage_clear",
+"op": "award_item",
+"amount": 1,
+"when": {"steps_max": 0},
+"limit": 2,
+"limit_scope": "run",
+"item": "bell"
+}
+])

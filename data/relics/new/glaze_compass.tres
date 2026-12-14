@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "glaze_compass"
+display_name = "陶釉罗盘"
+description = "每次结算首次自然土三连后，本盘对应格染成本盘守关者的克制元素。"
+rarity = "common"
+parameters = {
+"tags": ["土", "克制", "连锁"]
+}
+rules = Array[Dictionary]([
+{
+"on": "wave",
+"op": "dye",
+"amount": 0,
+"when": {"run_exact": 3, "element": 4},
+"select": "origin",
+"count": 1,
+"limit": 1,
+"limit_scope": "turn",
+"element": "counter"
+}
+])

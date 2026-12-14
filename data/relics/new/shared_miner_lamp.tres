@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "shared_miner_lamp"
+display_name = "共栖矿灯"
+description = "破坏本盘障碍时，队友对应位置附近最多两枚方块的基础伤害各 +5。每次结算至多两次。"
+rarity = "epic"
+parameters = {
+"tags": ["障碍", "跨盘", "成长"]
+}
+rules = Array[Dictionary]([
+{
+"on": "obstacle",
+"op": "grow",
+"amount": 5,
+"when": {"broken": true},
+"select": "neighbors",
+"count": 2,
+"limit": 2,
+"limit_scope": "turn",
+"radius": 1,
+"target": "ally"
+}
+])

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "transplanted_palm"
+display_name = "移花掌"
+description = "每次结算第一次跨盘染色后，在队友盘上选最多 2 枚普通方块赋予生长。"
+rarity = "epic"
+parameters = {
+"tags": ["跨盘", "染色", "生长"]
+}
+rules = Array[Dictionary]([
+{
+"on": "cross",
+"op": "stamp",
+"amount": 0,
+"when": {"cross_kind": "dye", "direction": "out"},
+"select": "random",
+"count": 2,
+"limit": 1,
+"limit_scope": "turn",
+"property": "growth",
+"target": "ally"
+}
+])

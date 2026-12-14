@@ -1,0 +1,50 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/catalog.gd" id="table"]
+
+[ext_resource type="Script" path="res://scripts/data/catalog_entry.gd" id="entry"]
+
+[sub_resource type="Resource" id="1"]
+resource_name = "铜铃魁"
+script = ExtResource("entry")
+id = "metal"
+display_name = "铜铃魁"
+description = ""
+parameters = {"element": 0}
+
+[sub_resource type="Resource" id="2"]
+resource_name = "青苔灵"
+script = ExtResource("entry")
+id = "wood"
+display_name = "青苔灵"
+description = ""
+parameters = {"element": 1}
+
+[sub_resource type="Resource" id="3"]
+resource_name = "潮汐狸"
+script = ExtResource("entry")
+id = "water"
+display_name = "潮汐狸"
+description = ""
+parameters = {"element": 2}
+
+[sub_resource type="Resource" id="4"]
+resource_name = "焰尾兽"
+script = ExtResource("entry")
+id = "fire"
+display_name = "焰尾兽"
+description = ""
+parameters = {"element": 3}
+
+[sub_resource type="Resource" id="5"]
+resource_name = "岩壳龟"
+script = ExtResource("entry")
+id = "earth"
+display_name = "岩壳龟"
+description = ""
+parameters = {"element": 4}
+
+[resource]
+resource_name = "敌人外观与元素"
+script = ExtResource("table")
+entries = Array[ExtResource("entry")]([SubResource("1"), SubResource("2"), SubResource("3"), SubResource("4"), SubResource("5")])

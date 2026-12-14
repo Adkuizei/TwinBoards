@@ -1,0 +1,331 @@
+[gd_resource type="Resource" script_class="TwinArtLibrary" load_steps=147 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/art_library.gd" id="library"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/elements/metal.png" id="art_001"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/elements/wood.png" id="art_002"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/elements/water.png" id="art_003"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/elements/fire.png" id="art_004"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/elements/earth.png" id="art_005"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancements/sharp.png" id="art_006"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancements/growth.png" id="art_007"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancements/bomb.png" id="art_008"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancements/twin.png" id="art_009"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancements/mirror.png" id="art_010"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancements/gold.png" id="art_011"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancements/echo.png" id="art_012"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancements/infection.png" id="art_013"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/obstacles/freeze.png" id="art_014"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/obstacles/rock.png" id="art_015"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/obstacles/vine.png" id="art_016"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/obstacles/curse.png" id="art_017"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/obstacles/seal.png" id="art_018"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/obstacles/fog.png" id="art_019"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enemies/metal.png" id="art_020"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enemies/wood.png" id="art_021"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enemies/water.png" id="art_022"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enemies/fire.png" id="art_023"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enemies/earth.png" id="art_024"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/bosses/chapter_01.png" id="art_025"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/bosses/chapter_02.png" id="art_026"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/bosses/chapter_03.png" id="art_027"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/bosses/chapter_04.png" id="art_028"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/bosses/chapter_05.png" id="art_029"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/bosses/chapter_06.png" id="art_030"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/backgrounds/chapter_01.png" id="art_031"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/backgrounds/chapter_02.png" id="art_032"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/backgrounds/chapter_03.png" id="art_033"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/backgrounds/chapter_04.png" id="art_034"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/backgrounds/chapter_05.png" id="art_035"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/backgrounds/chapter_06.png" id="art_036"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/metal_stamp.png" id="art_037"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/triad.png" id="art_038"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/four_signs.png" id="art_039"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/chain_echo.png" id="art_040"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/twin_sun.png" id="art_041"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/twin_star.png" id="art_042"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/adversity_moon.png" id="art_043"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/fire_water.png" id="art_044"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/water_echo.png" id="art_045"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/twin_stamp.png" id="art_046"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/blast_stamp.png" id="art_047"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/wood_root.png" id="art_048"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/gold_seed.png" id="art_049"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/element_aid.png" id="art_050"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/amber_bead.png" id="art_051"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/ash_bellows.png" id="art_052"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/blue_glass_eye.png" id="art_053"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/borrowed_saw.png" id="art_054"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/brass_demarcation.png" id="art_055"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/brass_tuning_fork.png" id="art_056"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/campfire_ladle.png" id="art_057"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/chip_pouch.png" id="art_058"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/counterbeat_ratchet.png" id="art_059"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/distillation_wheel.png" id="art_060"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/earth_tide_rubbing.png" id="art_061"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/ferric_balance.png" id="art_062"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/fire_tariff_seal.png" id="art_063"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/frost_suture.png" id="art_064"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/frozen_quay_manifest.png" id="art_065"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/gilded_resonator.png" id="art_066"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/gilt_coinscale.png" id="art_067"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/glaze_compass.png" id="art_068"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/growth_ruler.png" id="art_069"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/harmony_weights.png" id="art_070"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/indigo_reservoir.png" id="art_071"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/kiln_for_two.png" id="art_072"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/last_light_token.png" id="art_073"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/lead_apron.png" id="art_074"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/lowlight_lens.png" id="art_075"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/market_corridor_pass.png" id="art_076"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/mirror_shard_chime.png" id="art_077"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/molten_lockpick.png" id="art_078"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/mountain_rain_rope.png" id="art_079"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/mycelial_disk.png" id="art_080"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/night_road_iou.png" id="art_081"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/paired_oars.png" id="art_082"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/pegboard_of_two.png" id="art_083"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/pocket_ledger.png" id="art_084"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/rain_gauge.png" id="art_085"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/return_path_policy.png" id="art_086"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/riverbed_marker.png" id="art_087"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/salt_furnace_scales.png" id="art_088"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/sealed_emerald_inlay.png" id="art_089"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/secondhand_drawer.png" id="art_090"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/shared_miner_lamp.png" id="art_091"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/skybreak_screen.png" id="art_092"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/spare_hammer_receipt.png" id="art_093"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/thawing_mallet.png" id="art_094"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/thunder_net.png" id="art_095"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/tideforged_lodestone.png" id="art_096"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/transplanted_palm.png" id="art_097"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/unpolished_charm.png" id="art_098"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/windtower_handshake.png" id="art_099"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/relics/woodgrain_graft.png" id="art_100"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/consumables/hammer.png" id="art_101"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/consumables/dye.png" id="art_102"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/consumables/compass.png" id="art_103"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/consumables/prism.png" id="art_104"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/consumables/bell.png" id="art_105"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/consumables/shuffle_die.png" id="art_106"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/ui/board_wood.png" id="art_107"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/ui/counter.png" id="art_108"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/ui/slot_normal.png" id="art_109"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/ui/slot_selected.png" id="art_110"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/ui/cell_inset.png" id="art_111"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/ui/hp_track.png" id="art_112"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/ui/hp_fill.png" id="art_113"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/ui/chapter_plaque.png" id="art_114"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/ui/tooltip.png" id="art_115"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/ui/relic_panel.png" id="art_116"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/attacks/metal.png" id="art_117"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/attacks/wood.png" id="art_118"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/attacks/water.png" id="art_119"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/attacks/fire.png" id="art_120"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/attacks/earth.png" id="art_121"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/attacks/impact.png" id="art_122"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancement_fx/sharp.png" id="art_123"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancement_fx/growth.png" id="art_124"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancement_fx/bomb.png" id="art_125"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancement_fx/twin.png" id="art_126"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancement_fx/mirror.png" id="art_127"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancement_fx/gold.png" id="art_128"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancement_fx/echo.png" id="art_129"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancement_fx/infection.png" id="art_130"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/obstacle_fx/freeze.png" id="art_131"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/obstacle_fx/rock.png" id="art_132"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/obstacle_fx/vine.png" id="art_133"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/obstacle_fx/curse.png" id="art_134"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/obstacle_fx/seal.png" id="art_135"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/obstacle_fx/fog.png" id="art_136"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/animation/0.png" id="art_137"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/animation/1.png" id="art_138"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/animation/2.png" id="art_139"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/animation/3.png" id="art_140"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/animation/4.png" id="art_141"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/animation/5.png" id="art_142"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/animation/6.png" id="art_143"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/animation/7.png" id="art_144"]
+
+[sub_resource type="SpriteFrames" id="blast"]
+animations = [{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("art_137")},
+{"duration": 1.0, "texture": ExtResource("art_138")},
+{"duration": 1.0, "texture": ExtResource("art_139")},
+{"duration": 1.0, "texture": ExtResource("art_140")},
+{"duration": 1.0, "texture": ExtResource("art_141")},
+{"duration": 1.0, "texture": ExtResource("art_142")},
+{"duration": 1.0, "texture": ExtResource("art_143")},
+{"duration": 1.0, "texture": ExtResource("art_144")}
+],
+"loop": false,
+"name": &"blast",
+"speed": 24.0
+}]
+
+[resource]
+resource_name = "双生棋盘正式美术 v1"
+script = ExtResource("library")
+elements = Dictionary[String, Texture2D]({
+"metal": ExtResource("art_001"),
+"wood": ExtResource("art_002"),
+"water": ExtResource("art_003"),
+"fire": ExtResource("art_004"),
+"earth": ExtResource("art_005")
+})
+enhancements = Dictionary[String, Texture2D]({
+"sharp": ExtResource("art_006"),
+"growth": ExtResource("art_007"),
+"bomb": ExtResource("art_008"),
+"twin": ExtResource("art_009"),
+"mirror": ExtResource("art_010"),
+"gold": ExtResource("art_011"),
+"echo": ExtResource("art_012"),
+"infection": ExtResource("art_013")
+})
+obstacles = Dictionary[String, Texture2D]({
+"freeze": ExtResource("art_014"),
+"rock": ExtResource("art_015"),
+"vine": ExtResource("art_016"),
+"curse": ExtResource("art_017"),
+"seal": ExtResource("art_018"),
+"fog": ExtResource("art_019")
+})
+enemies = Dictionary[String, Texture2D]({
+"metal": ExtResource("art_020"),
+"wood": ExtResource("art_021"),
+"water": ExtResource("art_022"),
+"fire": ExtResource("art_023"),
+"earth": ExtResource("art_024")
+})
+bosses = Dictionary[int, Texture2D]({
+1: ExtResource("art_025"),
+2: ExtResource("art_026"),
+3: ExtResource("art_027"),
+4: ExtResource("art_028"),
+5: ExtResource("art_029"),
+6: ExtResource("art_030")
+})
+backgrounds = Dictionary[int, Texture2D]({
+1: ExtResource("art_031"),
+2: ExtResource("art_032"),
+3: ExtResource("art_033"),
+4: ExtResource("art_034"),
+5: ExtResource("art_035"),
+6: ExtResource("art_036")
+})
+relics = Dictionary[String, Texture2D]({
+"metal_stamp": ExtResource("art_037"),
+"triad": ExtResource("art_038"),
+"four_signs": ExtResource("art_039"),
+"chain_echo": ExtResource("art_040"),
+"twin_sun": ExtResource("art_041"),
+"twin_star": ExtResource("art_042"),
+"adversity_moon": ExtResource("art_043"),
+"fire_water": ExtResource("art_044"),
+"water_echo": ExtResource("art_045"),
+"twin_stamp": ExtResource("art_046"),
+"blast_stamp": ExtResource("art_047"),
+"wood_root": ExtResource("art_048"),
+"gold_seed": ExtResource("art_049"),
+"element_aid": ExtResource("art_050"),
+"amber_bead": ExtResource("art_051"),
+"ash_bellows": ExtResource("art_052"),
+"blue_glass_eye": ExtResource("art_053"),
+"borrowed_saw": ExtResource("art_054"),
+"brass_demarcation": ExtResource("art_055"),
+"brass_tuning_fork": ExtResource("art_056"),
+"campfire_ladle": ExtResource("art_057"),
+"chip_pouch": ExtResource("art_058"),
+"counterbeat_ratchet": ExtResource("art_059"),
+"distillation_wheel": ExtResource("art_060"),
+"earth_tide_rubbing": ExtResource("art_061"),
+"ferric_balance": ExtResource("art_062"),
+"fire_tariff_seal": ExtResource("art_063"),
+"frost_suture": ExtResource("art_064"),
+"frozen_quay_manifest": ExtResource("art_065"),
+"gilded_resonator": ExtResource("art_066"),
+"gilt_coinscale": ExtResource("art_067"),
+"glaze_compass": ExtResource("art_068"),
+"growth_ruler": ExtResource("art_069"),
+"harmony_weights": ExtResource("art_070"),
+"indigo_reservoir": ExtResource("art_071"),
+"kiln_for_two": ExtResource("art_072"),
+"last_light_token": ExtResource("art_073"),
+"lead_apron": ExtResource("art_074"),
+"lowlight_lens": ExtResource("art_075"),
+"market_corridor_pass": ExtResource("art_076"),
+"mirror_shard_chime": ExtResource("art_077"),
+"molten_lockpick": ExtResource("art_078"),
+"mountain_rain_rope": ExtResource("art_079"),
+"mycelial_disk": ExtResource("art_080"),
+"night_road_iou": ExtResource("art_081"),
+"paired_oars": ExtResource("art_082"),
+"pegboard_of_two": ExtResource("art_083"),
+"pocket_ledger": ExtResource("art_084"),
+"rain_gauge": ExtResource("art_085"),
+"return_path_policy": ExtResource("art_086"),
+"riverbed_marker": ExtResource("art_087"),
+"salt_furnace_scales": ExtResource("art_088"),
+"sealed_emerald_inlay": ExtResource("art_089"),
+"secondhand_drawer": ExtResource("art_090"),
+"shared_miner_lamp": ExtResource("art_091"),
+"skybreak_screen": ExtResource("art_092"),
+"spare_hammer_receipt": ExtResource("art_093"),
+"thawing_mallet": ExtResource("art_094"),
+"thunder_net": ExtResource("art_095"),
+"tideforged_lodestone": ExtResource("art_096"),
+"transplanted_palm": ExtResource("art_097"),
+"unpolished_charm": ExtResource("art_098"),
+"windtower_handshake": ExtResource("art_099"),
+"woodgrain_graft": ExtResource("art_100")
+})
+consumables = Dictionary[String, Texture2D]({
+"hammer": ExtResource("art_101"),
+"dye": ExtResource("art_102"),
+"compass": ExtResource("art_103"),
+"prism": ExtResource("art_104"),
+"bell": ExtResource("art_105"),
+"chaos_dice": ExtResource("art_106"),
+"twin_dice": ExtResource("art_106"),
+"seed": ExtResource("art_007")
+})
+ui = Dictionary[String, Texture2D]({
+"board_wood": ExtResource("art_107"),
+"counter": ExtResource("art_108"),
+"slot_normal": ExtResource("art_109"),
+"slot_selected": ExtResource("art_110"),
+"cell_inset": ExtResource("art_111"),
+"hp_track": ExtResource("art_112"),
+"hp_fill": ExtResource("art_113"),
+"chapter_plaque": ExtResource("art_114"),
+"tooltip": ExtResource("art_115"),
+"relic_panel": ExtResource("art_116")
+})
+attacks = Dictionary[String, Texture2D]({
+"metal": ExtResource("art_117"),
+"wood": ExtResource("art_118"),
+"water": ExtResource("art_119"),
+"fire": ExtResource("art_120"),
+"earth": ExtResource("art_121"),
+"impact": ExtResource("art_122")
+})
+enhancement_fx = Dictionary[String, Texture2D]({
+"sharp": ExtResource("art_123"),
+"growth": ExtResource("art_124"),
+"bomb": ExtResource("art_125"),
+"twin": ExtResource("art_126"),
+"mirror": ExtResource("art_127"),
+"gold": ExtResource("art_128"),
+"echo": ExtResource("art_129"),
+"infection": ExtResource("art_130")
+})
+obstacle_fx = Dictionary[String, Texture2D]({
+"freeze": ExtResource("art_131"),
+"rock": ExtResource("art_132"),
+"vine": ExtResource("art_133"),
+"curse": ExtResource("art_134"),
+"seal": ExtResource("art_135"),
+"fog": ExtResource("art_136")
+})
+blast_frames = SubResource("blast")

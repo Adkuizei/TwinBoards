@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "brass_tuning_fork"
+display_name = "铜音叉"
+description = "金系回响生成权重 +14。金回响方块比平常多结算一次自身基础伤害。"
+rarity = "common"
+parameters = {
+"tags": ["金", "回响", "生成池"]
+}
+rules = Array[Dictionary]([
+{
+"on": "pool",
+"op": "enhancement_weight",
+"amount": 14,
+"when": {},
+"element": 0,
+"property": "echo"
+},
+{
+"on": "enhancement",
+"op": "enhancement_params",
+"amount": 0,
+"when": {"element": 0, "property": "echo"},
+"params_add": {"repeats": 1}
+}
+])

@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "paired_oars"
+display_name = "双桨轮"
+description = "每次结算首次跨盘强制消除时，把队友盘随机至多两枚方块染成其克制元素；首次跨盘染色时，自己的遗物基础伤害 +18。"
+rarity = "legendary"
+parameters = {
+"tags": ["跨盘", "强制消除", "克制"]
+}
+rules = Array[Dictionary]([
+{
+"on": "cross",
+"op": "dye",
+"amount": 0,
+"when": {"cross_kind": "force", "direction": "out"},
+"select": "random",
+"count": 2,
+"limit": 1,
+"limit_scope": "turn",
+"element": "counter",
+"target": "ally"
+},
+{
+"on": "cross",
+"op": "base",
+"amount": 18,
+"when": {"cross_kind": "dye", "direction": "out"},
+"limit": 1,
+"limit_scope": "turn"
+}
+])

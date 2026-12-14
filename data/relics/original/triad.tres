@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "三才"
+script = ExtResource("relic")
+id = "triad"
+display_name = "三才"
+description = "每次滑动首次自然三连使加算倍率 +0.3。"
+rarity = "common"
+is_legacy = true
+parameters = {"trigger": "wave", "condition": {"run_exact": 3}, "target": "self", "effect": "add", "amount": 0.3, "limit": 1}

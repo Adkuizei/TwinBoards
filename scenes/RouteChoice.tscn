@@ -1,0 +1,91 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/route_choice.gd" id="script"]
+
+[node name="RouteChoice" type="PanelContainer" unique_id=1873294721]
+custom_minimum_size = Vector2(450, 0)
+size_flags_horizontal = 3
+script = ExtResource("script")
+
+[node name="Stack" type="VBoxContainer" parent="." unique_id=1369581298]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Player" type="Label" parent="Stack" unique_id=355399411]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.19, 0.36, 0.24, 1)
+text = "玩家 A"
+
+[node name="Option0" type="Button" parent="Stack" unique_id=291426351]
+custom_minimum_size = Vector2(0, 83)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "前往"
+alignment = 0
+expand_icon = true
+
+[node name="Option1" type="Button" parent="Stack" unique_id=542771427]
+custom_minimum_size = Vector2(0, 83)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "前往"
+alignment = 0
+expand_icon = true
+
+[node name="Opening" type="VBoxContainer" parent="Stack" unique_id=672200609]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="Divider" type="HSeparator" parent="Stack/Opening" unique_id=1438660841]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Stack/Opening" unique_id=1256574938]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.42, 0.29, 0.17, 1)
+text = "开局遗物 · 免费装备一件"
+
+[node name="Choices" type="HBoxContainer" parent="Stack/Opening" unique_id=52374081]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="Relic0" type="Button" parent="Stack/Opening/Choices" unique_id=1394214228]
+custom_minimum_size = Vector2(0, 37)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 15
+theme_override_constants/icon_max_width = 18
+clip_text = true
+expand_icon = true
+
+[node name="Relic1" type="Button" parent="Stack/Opening/Choices" unique_id=635955499]
+custom_minimum_size = Vector2(0, 37)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 15
+theme_override_constants/icon_max_width = 18
+clip_text = true
+expand_icon = true
+
+[node name="Relic2" type="Button" parent="Stack/Opening/Choices" unique_id=1329928283]
+custom_minimum_size = Vector2(0, 37)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 15
+theme_override_constants/icon_max_width = 18
+clip_text = true
+expand_icon = true
+
+[node name="Wait" type="Label" parent="Stack" unique_id=2031425554]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.42, 0.29, 0.17, 1)
+text = "请选择一条路线"

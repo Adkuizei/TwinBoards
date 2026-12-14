@@ -1,0 +1,57 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/player_hud.gd" id="script"]
+
+[ext_resource type="PackedScene" path="res://scenes/MonsterTarget.tscn" id="target"]
+
+[ext_resource type="PackedScene" path="res://scenes/RelicSlot.tscn" id="relic"]
+
+[node name="PlayerHUD" type="VBoxContainer"]
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+script = ExtResource("script")
+
+[node name="Heading" type="HBoxContainer" parent="."]
+theme_override_constants/separation = 8
+
+[node name="Name" type="Label" parent="Heading"]
+size_flags_horizontal = 3
+text = "玩家 A"
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.4392, 0.9137, 0.8588, 1)
+
+[node name="Coins" type="Label" parent="Heading"]
+text = "金币 0"
+mouse_filter = 1
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.9569, 0.8078, 0.4627, 1)
+
+[node name="Upgrades" type="Label" parent="Heading"]
+visible = false
+mouse_filter = 1
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.4392, 0.9137, 0.8588, 1)
+
+[node name="ItemElement" type="OptionButton" parent="Heading"]
+visible = false
+theme_override_font_sizes/font_size = 13
+
+[node name="Items" type="MenuButton" parent="Heading"]
+visible = false
+theme_override_font_sizes/font_size = 13
+text = "消耗品 0/3"
+
+[node name="Target" instance=ExtResource("target") parent="."]
+
+[node name="Relics" type="HBoxContainer" parent="."]
+theme_override_constants/separation = 5
+
+[node name="Slot0" instance=ExtResource("relic") parent="Relics"]
+
+[node name="Slot1" instance=ExtResource("relic") parent="Relics"]
+
+[node name="Slot2" instance=ExtResource("relic") parent="Relics"]
+
+[node name="Slot3" instance=ExtResource("relic") parent="Relics"]
+
+[node name="Slot4" instance=ExtResource("relic") parent="Relics"]

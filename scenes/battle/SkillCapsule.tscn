@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[sub_resource type="StyleBoxFlat" id="pill"]
+bg_color = Color(1,0.929,0.8,1)
+border_width_left = 3
+border_width_top = 3
+border_width_bottom = 3
+border_width_right = 3
+border_color = Color(0.376,0.224,0.122,1)
+corner_radius_top_left = 21
+corner_radius_top_right = 21
+corner_radius_bottom_left = 21
+corner_radius_bottom_right = 21
+
+[node name="SkillCapsule" type="PanelContainer"]
+custom_minimum_size = Vector2(78, 43)
+theme_override_styles/panel = SubResource("pill")
+
+[node name="Row" type="HBoxContainer" parent="."]
+alignment = 1
+mouse_filter = 2
+
+[node name="Icon" type="TextureRect" parent="Row"]
+custom_minimum_size = Vector2(31, 30)
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Count" type="Label" parent="Row"]
+text = "2"
+theme_override_font_sizes/font_size = 24
+mouse_filter = 2

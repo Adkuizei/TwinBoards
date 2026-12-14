@@ -1,0 +1,74 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/catalog.gd" id="table"]
+
+[ext_resource type="Script" path="res://scripts/data/catalog_entry.gd" id="entry"]
+
+[sub_resource type="Resource" id="1"]
+resource_name = "混沌骰子"
+script = ExtResource("entry")
+id = "chaos_dice"
+display_name = "混沌骰子"
+description = "打乱自己棋盘上的可移动方块。"
+parameters = {"price": 3, "target": "none"}
+
+[sub_resource type="Resource" id="2"]
+resource_name = "双生骰子"
+script = ExtResource("entry")
+id = "twin_dice"
+display_name = "双生骰子"
+description = "打乱双方棋盘上的可移动方块。"
+parameters = {"price": 5, "target": "none"}
+
+[sub_resource type="Resource" id="3"]
+resource_name = "元素染料"
+script = ExtResource("entry")
+id = "dye"
+display_name = "元素染料"
+description = "把自己选中的方块染成指定元素。"
+parameters = {"price": 4, "target": "cell"}
+
+[sub_resource type="Resource" id="4"]
+resource_name = "破碎之锤"
+script = ExtResource("entry")
+id = "hammer"
+display_name = "破碎之锤"
+description = "破坏选中的障碍。没有障碍时，消除所选方块。"
+parameters = {"price": 4, "target": "cell", "break_all_layers": true, "obstacle_damage": 1}
+
+[sub_resource type="Resource" id="5"]
+resource_name = "空间罗盘"
+script = ExtResource("entry")
+id = "compass"
+display_name = "空间罗盘"
+description = "交换自己棋盘上任意两个未锁定的格子。"
+parameters = {"price": 5, "target": "pair"}
+
+[sub_resource type="Resource" id="6"]
+resource_name = "元素种子"
+script = ExtResource("entry")
+id = "seed"
+display_name = "元素种子"
+description = "赋予选中的普通方块生长强化。"
+parameters = {"price": 3, "target": "cell", "property": "growth"}
+
+[sub_resource type="Resource" id="7"]
+resource_name = "镜像棱镜"
+script = ExtResource("entry")
+id = "prism"
+display_name = "镜像棱镜"
+description = "把自己选中方块的元素复制到队友同坐标。"
+parameters = {"price": 4, "target": "cell"}
+
+[sub_resource type="Resource" id="8"]
+resource_name = "共鸣之钟"
+script = ExtResource("entry")
+id = "bell"
+display_name = "共鸣之钟"
+description = "追加 1 个共享步数。追加步数不用于通关奖励。"
+parameters = {"price": 6, "target": "none", "extra_steps": 1}
+
+[resource]
+resource_name = "消耗品"
+script = ExtResource("table")
+entries = Array[ExtResource("entry")]([SubResource("1"), SubResource("2"), SubResource("3"), SubResource("4"), SubResource("5"), SubResource("6"), SubResource("7"), SubResource("8")])

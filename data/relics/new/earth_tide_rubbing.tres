@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "earth_tide_rubbing"
+display_name = "土潮拓印"
+description = "土方块生成权重乘以 1.4。每次结算首次自然土五连及以上时，自己的加算倍率另加 0.55。"
+rarity = "rare"
+parameters = {
+"tags": ["土", "生成池", "连锁"]
+}
+rules = Array[Dictionary]([
+{
+"on": "pool",
+"op": "element_weight",
+"amount": 1.4,
+"when": {},
+"element": 4
+},
+{
+"on": "wave",
+"op": "add",
+"amount": 0.55,
+"when": {"run_min": 5, "element": 4},
+"limit": 1,
+"limit_scope": "turn"
+}
+])

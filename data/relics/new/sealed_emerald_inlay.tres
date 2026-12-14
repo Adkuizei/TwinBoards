@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "sealed_emerald_inlay"
+display_name = "翡翠解印匣"
+description = "每次结算首次消除克制守关者的方块时，解除队友至多一处封印；若本盘同波移除至少 6 枚，再给队友 16 点遗物基础伤害。"
+rarity = "epic"
+parameters = {
+"tags": ["封印", "克制", "跨盘"]
+}
+rules = Array[Dictionary]([
+{
+"on": "tile",
+"op": "cleanse",
+"amount": 0,
+"when": {"weakness": true},
+"select": "random",
+"count": 1,
+"limit": 1,
+"limit_scope": "turn",
+"property": "seal",
+"target": "ally"
+},
+{
+"on": "wave",
+"op": "base",
+"amount": 16,
+"when": {"own_min": 6},
+"limit": 1,
+"limit_scope": "turn",
+"target": "ally"
+}
+])

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "mycelial_disk"
+display_name = "菌丝唱盘"
+description = "木系感染生成权重 +20。单枚木感染最多感染 2 格，单次结算传播上限 3 次。"
+rarity = "epic"
+parameters = {
+"tags": ["木", "感染", "生成池"]
+}
+rules = Array[Dictionary]([
+{
+"on": "pool",
+"op": "enhancement_weight",
+"amount": 20,
+"when": {},
+"element": 1,
+"property": "infection"
+},
+{
+"on": "enhancement",
+"op": "enhancement_params",
+"amount": 0,
+"when": {"element": 1, "property": "infection"},
+"params": {"target_limit": 2, "turn_limit": 3}
+}
+])

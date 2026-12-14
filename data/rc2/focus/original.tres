@@ -1,0 +1,38 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_catalog.gd" id="catalog"]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic_script"]
+
+[ext_resource type="Resource" path="res://data/relics/original/metal_stamp.tres" id="metal_stamp"]
+
+[ext_resource type="Resource" path="res://data/relics/original/triad.tres" id="triad"]
+
+[ext_resource type="Resource" path="res://data/relics/original/four_signs.tres" id="four_signs"]
+
+[ext_resource type="Resource" path="res://data/relics/original/chain_echo.tres" id="chain_echo"]
+
+[ext_resource type="Resource" path="res://data/relics/original/twin_sun.tres" id="twin_sun"]
+
+[ext_resource type="Resource" path="res://data/relics/original/twin_star.tres" id="twin_star"]
+
+[ext_resource type="Resource" path="res://data/relics/original/adversity_moon.tres" id="adversity_moon"]
+
+[ext_resource type="Resource" path="res://data/relics/original/fire_water.tres" id="fire_water"]
+
+[ext_resource type="Resource" path="res://data/relics/original/water_echo.tres" id="water_echo"]
+
+[ext_resource type="Resource" path="res://data/relics/original/twin_stamp.tres" id="twin_stamp"]
+
+[ext_resource type="Resource" path="res://data/relics/original/blast_stamp.tres" id="blast_stamp"]
+
+[ext_resource type="Resource" path="res://data/relics/original/wood_root.tres" id="wood_root"]
+
+[ext_resource type="Resource" path="res://data/rc2/focus/gold_seed.tres" id="gold_seed"]
+
+[ext_resource type="Resource" path="res://data/relics/original/element_aid.tres" id="element_aid"]
+
+[resource]
+resource_name = "原有 14 件遗物"
+script = ExtResource("catalog")
+entries = Array[ExtResource("relic_script")]([ExtResource("metal_stamp"), ExtResource("triad"), ExtResource("four_signs"), ExtResource("chain_echo"), ExtResource("twin_sun"), ExtResource("twin_star"), ExtResource("adversity_moon"), ExtResource("fire_water"), ExtResource("water_echo"), ExtResource("twin_stamp"), ExtResource("blast_stamp"), ExtResource("wood_root"), ExtResource("gold_seed"), ExtResource("element_aid")])

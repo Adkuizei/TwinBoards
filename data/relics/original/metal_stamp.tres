@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "金纹刻印"
+script = ExtResource("relic")
+id = "metal_stamp"
+display_name = "金纹刻印"
+description = "金方块基础伤害 +5，金系锋锐生成权重 +20，锋锐金方块的锋锐加成再 +3。"
+rarity = "common"
+is_legacy = true
+parameters = {"trigger": "tile", "condition": {"element": 0}, "target": "self", "effect": "tile_bonus", "amount": 5, "limit": 0, "pool_mods": [{"element": 0, "property": "sharp", "amount": 20.0}], "enhancement_effects": [{"property": "sharp", "element": 0, "params_add": {"damage_bonus": 3}}]}

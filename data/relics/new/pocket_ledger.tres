@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "pocket_ledger"
+display_name = "袖珍账簿"
+description = "购买消耗品后返还 1 金币。每间商店最多返还 2 金币。"
+rarity = "rare"
+parameters = {
+"tags": ["商店", "消耗品", "金币"]
+}
+rules = Array[Dictionary]([
+{
+"on": "shop_buy",
+"op": "gold",
+"amount": 1,
+"when": {"kind": "item"},
+"limit": 2,
+"limit_scope": "stage"
+}
+])

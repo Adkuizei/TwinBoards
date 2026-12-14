@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "growth_ruler"
+display_name = "生长标尺"
+description = "土系生长生成权重 +18。土生长的强化范围扩大到上下左右走不超过 2 格。"
+rarity = "rare"
+parameters = {
+"tags": ["土", "生长", "生成池"]
+}
+rules = Array[Dictionary]([
+{
+"on": "pool",
+"op": "enhancement_weight",
+"amount": 18,
+"when": {},
+"element": 4,
+"property": "growth"
+},
+{
+"on": "enhancement",
+"op": "enhancement_params",
+"amount": 0,
+"when": {"element": 4, "property": "growth"},
+"params": {"radius": 2, "include_diagonal": false}
+}
+])

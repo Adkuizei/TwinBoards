@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "逆境之月"
+script = ExtResource("relic")
+id = "adversity_moon"
+display_name = "逆境之月"
+description = "首波仅队友消除时蓄力，自己下次消除时获得 25 遗物基础伤害。"
+rarity = "common"
+is_legacy = true
+parameters = {"trigger": "wave", "condition": {"charge_on_ally_only": true}, "target": "self", "effect": "charge", "amount": 25, "limit": 0}

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "水之回音"
+script = ExtResource("relic")
+id = "water_echo"
+display_name = "水之回音"
+description = "每步首次自然水消除后，把队友的对应首格染成火。水系镜像生成权重 +20。"
+rarity = "common"
+is_legacy = true
+parameters = {"trigger": "wave", "condition": {"run_min": 3, "element": 2}, "target": "ally", "effect": "dye", "amount": 3, "config_key": "water_echo_element", "limit": 1, "pool_mods": [{"element": 2, "property": "mirror", "amount": 20.0}]}

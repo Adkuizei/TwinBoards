@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "counterbeat_ratchet"
+display_name = "错拍棘轮"
+description = "第 3 波起，前 4 枚回响方块的基础伤害乘以 1.25。木系回响生成权重 +12。"
+rarity = "epic"
+parameters = {
+"tags": ["回响", "连锁", "强化"]
+}
+rules = Array[Dictionary]([
+{
+"on": "tile",
+"op": "tile_multiply",
+"amount": 1.25,
+"when": {"property": "echo", "wave_min": 3},
+"limit": 4,
+"limit_scope": "turn"
+},
+{
+"on": "pool",
+"op": "enhancement_weight",
+"amount": 12,
+"when": {},
+"element": 1,
+"property": "echo"
+}
+])

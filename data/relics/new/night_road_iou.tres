@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "night_road_iou"
+display_name = "夜路借据"
+description = "首领战开始时，若拥有至少 2 金币，花费 2 金币获得 1 步共享追加步数。"
+rarity = "rare"
+parameters = {
+"tags": ["首领", "共享步数", "取舍"]
+}
+rules = Array[Dictionary]([
+{
+"on": "stage_start",
+"op": "gold",
+"amount": -2,
+"when": {"boss": true, "gold_min": 2},
+"limit": 1,
+"limit_scope": "stage"
+},
+{
+"on": "stage_start",
+"op": "steps",
+"amount": 1,
+"when": {"boss": true, "gold_min": 2},
+"limit": 1,
+"limit_scope": "stage"
+}
+])

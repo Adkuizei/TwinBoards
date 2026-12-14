@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "ferric_balance"
+display_name = "磁石秤"
+description = "每次结算前 3 枚克制当前守关者的锋锐方块，基础伤害乘以 1.2。"
+rarity = "common"
+parameters = {
+"tags": ["克制", "锋锐"]
+}
+rules = Array[Dictionary]([
+{
+"on": "tile",
+"op": "tile_multiply",
+"amount": 1.2,
+"when": {"property": "sharp", "weakness": true},
+"limit": 3,
+"limit_scope": "turn"
+}
+])

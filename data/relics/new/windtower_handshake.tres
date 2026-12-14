@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "windtower_handshake"
+display_name = "对塔风绳"
+description = "双方同波有同坐标消除时，为队友对应一枚普通方块赋予回响。每次结算一次。"
+rarity = "rare"
+parameters = {
+"tags": ["同坐标", "跨盘", "回响"]
+}
+rules = Array[Dictionary]([
+{
+"on": "wave",
+"op": "stamp",
+"amount": 0,
+"when": {"overlap": true},
+"select": "origin",
+"count": 1,
+"limit": 1,
+"limit_scope": "turn",
+"property": "echo",
+"target": "ally"
+}
+])

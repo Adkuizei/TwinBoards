@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "distillation_wheel"
+display_name = "万象积轮"
+description = "消除克制守关者的方块时，永久增加该元素 1 点生成基础伤害。每局至多累积 5 次。"
+rarity = "legendary"
+parameters = {
+"tags": ["克制", "永久生成池"]
+}
+rules = Array[Dictionary]([
+{
+"on": "tile",
+"op": "permanent_pool",
+"amount": 0,
+"when": {"weakness": true},
+"limit": 5,
+"limit_scope": "run",
+"element": "source",
+"damage_delta": 1
+}
+])

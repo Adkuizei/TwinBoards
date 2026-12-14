@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "火水桥"
+script = ExtResource("relic")
+id = "fire_water"
+display_name = "火水桥"
+description = "每步首次火四连及以上后，把队友的对应首格染成水。"
+rarity = "rare"
+is_legacy = true
+parameters = {"trigger": "wave", "condition": {"run_min": 4, "element": 3}, "target": "ally", "effect": "dye", "amount": 2, "limit": 1}

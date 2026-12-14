@@ -1,0 +1,100 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/result_screen.gd" id="script"]
+
+[ext_resource type="PackedScene" path="res://scenes/RewardStrip.tscn" id="reward"]
+
+[node name="ResultScreen" type="PanelContainer"]
+custom_minimum_size = Vector2(590, 0)
+size_flags_horizontal = 4
+script = ExtResource("script")
+
+[node name="Stack" type="VBoxContainer" parent="."]
+theme_override_constants/separation = 16
+
+[node name="Heading" type="Label" parent="Stack"]
+horizontal_alignment = 1
+text = "远征完成"
+theme_override_font_sizes/font_size = 44
+theme_override_colors/font_color = Color(0.19, 0.36, 0.24, 1)
+
+[node name="Highlights" type="VBoxContainer" parent="Stack"]
+visible = false
+theme_override_constants/separation = 14
+
+[node name="Record" type="Label" parent="Stack/Highlights"]
+theme_override_font_sizes/font_size = 23
+horizontal_alignment = 1
+
+[node name="Teams" type="HBoxContainer" parent="Stack/Highlights"]
+alignment = 1
+theme_override_constants/separation = 28
+
+[node name="A" type="VBoxContainer" parent="Stack/Highlights/Teams"]
+size_flags_horizontal = 3
+theme_override_constants/separation = 9
+
+[node name="Peak" type="Label" parent="Stack/Highlights/Teams/A"]
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 20
+
+[node name="Icons" type="HBoxContainer" parent="Stack/Highlights/Teams/A"]
+alignment = 1
+theme_override_constants/separation = 10
+
+[node name="Tally" parent="Stack/Highlights/Teams/A" instance=ExtResource("reward")]
+
+[node name="B" type="VBoxContainer" parent="Stack/Highlights/Teams"]
+size_flags_horizontal = 3
+theme_override_constants/separation = 9
+
+[node name="Peak" type="Label" parent="Stack/Highlights/Teams/B"]
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 20
+
+[node name="Icons" type="HBoxContainer" parent="Stack/Highlights/Teams/B"]
+alignment = 1
+theme_override_constants/separation = 10
+
+[node name="Tally" parent="Stack/Highlights/Teams/B" instance=ExtResource("reward")]
+
+[node name="More" type="Button" parent="Stack"]
+visible = false
+size_flags_horizontal = 4
+toggle_mode = true
+text = "展开战报"
+
+[node name="Details" type="Label" parent="Stack"]
+horizontal_alignment = 1
+text = "双方已达标"
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.36, 0.24, 0.14, 1)
+
+[node name="Rewards" type="HBoxContainer" parent="Stack"]
+visible = false
+theme_override_constants/separation = 16
+
+[node name="A" type="Label" parent="Stack/Rewards"]
+size_flags_horizontal = 3
+autowrap_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.19, 0.36, 0.24, 1)
+
+[node name="B" type="Label" parent="Stack/Rewards"]
+size_flags_horizontal = 3
+autowrap_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.4, 0.27, 0.48, 1)
+
+[node name="Again" type="Button" parent="Stack"]
+custom_minimum_size = Vector2(0, 48)
+theme_type_variation = &"Primary"
+text = "开始新一局"
+theme_override_font_sizes/font_size = 19
+mouse_default_cursor_shape = 2
+
+[node name="Home" type="Button" parent="Stack"]
+custom_minimum_size = Vector2(0, 44)
+text = "返回主菜单"
+theme_override_font_sizes/font_size = 16
+mouse_default_cursor_shape = 2

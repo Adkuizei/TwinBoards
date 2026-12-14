@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "mountain_rain_rope"
+display_name = "山雨结绳"
+description = "若本次结算双方均造成伤害，自己的伤害 ×1.22；否则自己的伤害 ×0.8。"
+rarity = "epic"
+parameters = {
+"tags": ["协作", "结算", "取舍"]
+}
+rules = Array[Dictionary]([
+{
+"on": "settle",
+"op": "multiply",
+"amount": 1.22,
+"when": {"both": true},
+"limit": 1,
+"limit_scope": "turn"
+},
+{
+"on": "settle",
+"op": "multiply",
+"amount": 0.8,
+"when": {"both": false},
+"limit": 1,
+"limit_scope": "turn"
+}
+])

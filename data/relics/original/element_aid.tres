@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "五行援助"
+script = ExtResource("relic")
+id = "element_aid"
+display_name = "五行援助"
+description = "每步首次自然消除后，把队友的对应首格染成其目标的克制元素。"
+rarity = "rare"
+is_legacy = true
+parameters = {"trigger": "wave", "condition": {"run_min": 3}, "target": "ally", "effect": "dye_counter", "amount": 0, "limit": 1}

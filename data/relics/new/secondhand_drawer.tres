@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "secondhand_drawer"
+display_name = "旧货抽屉"
+description = "每间商店第一次出售遗物时，除通常的退款外，再获得 1 金币。"
+rarity = "common"
+parameters = {
+"tags": ["商店", "金币"]
+}
+rules = Array[Dictionary]([
+{
+"on": "shop_sell",
+"op": "gold",
+"amount": 1,
+"when": {"kind": "relic"},
+"limit": 1,
+"limit_scope": "stage"
+}
+])

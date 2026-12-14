@@ -1,0 +1,60 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/battle/dual_battle.gd" id="dual"]
+[ext_resource type="PackedScene" path="res://scenes/battle/Enemy.tscn" id="foe"]
+[ext_resource type="PackedScene" path="res://scenes/battle/BattleLeftRail.tscn" id="pack"]
+[ext_resource type="PackedScene" path="res://scenes/battle/BattleRightRail.tscn" id="belt"]
+[ext_resource type="PackedScene" path="res://scenes/battle/BattleEffects.tscn" id="fx"]
+[ext_resource type="Theme" path="res://scenes/GameTheme.tres" id="theme"]
+
+[node name="DualBattle" type="Control"]
+offset_right = 1360.0
+offset_bottom = 850.0
+mouse_filter = 2
+theme = ExtResource("theme")
+script = ExtResource("dual")
+
+[node name="Steps" parent="." instance=ExtResource("pack")]
+mouse_filter = 2
+
+[node name="Tools" type="VBoxContainer" parent="."]
+theme_override_constants/separation = 6
+
+[node name="Leave" type="Button" parent="Tools"]
+text = "主菜单"
+
+[node name="Record" type="Button" parent="Tools"]
+text = "战斗记录"
+
+[node name="Settings" type="Button" parent="Tools"]
+text = "游戏设置"
+
+[node name="EnemyA" parent="." instance=ExtResource("foe")]
+
+[node name="NameA" type="Label" parent="."]
+theme_type_variation = &"StoryTitle"
+theme_override_font_sizes/font_size = 25
+theme_override_colors/font_color = Color(0.13,0.34,0.27,1)
+horizontal_alignment = 1
+text = "棋盘 A"
+
+[node name="PackA" parent="." instance=ExtResource("pack")]
+
+[node name="ItemsA" parent="." instance=ExtResource("belt")]
+slot_size = Vector2(98, 98)
+
+[node name="EnemyB" parent="." instance=ExtResource("foe")]
+
+[node name="NameB" type="Label" parent="."]
+theme_type_variation = &"StoryTitle"
+theme_override_font_sizes/font_size = 25
+theme_override_colors/font_color = Color(0.39,0.23,0.49,1)
+horizontal_alignment = 1
+text = "棋盘 B"
+
+[node name="PackB" parent="." instance=ExtResource("pack")]
+
+[node name="ItemsB" parent="." instance=ExtResource("belt")]
+slot_size = Vector2(98, 98)
+
+[node name="EffectsB" parent="." instance=ExtResource("fx")]

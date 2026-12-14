@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "gilded_resonator"
+display_name = "黄金引熔槽"
+description = "黄金方块额外获得 2 金币，但黄金方块的基础伤害乘以 0.75。金系黄金生成权重 +10。"
+rarity = "epic"
+parameters = {
+"tags": ["黄金", "经济", "取舍"]
+}
+rules = Array[Dictionary]([
+{
+"on": "enhancement",
+"op": "enhancement_params",
+"amount": 0,
+"when": {"property": "gold"},
+"params_add": {"gold": 2}
+},
+{
+"on": "tile",
+"op": "tile_multiply",
+"amount": 0.75,
+"when": {"property": "gold"}
+},
+{
+"on": "pool",
+"op": "enhancement_weight",
+"amount": 10,
+"when": {},
+"element": 0,
+"property": "gold"
+}
+])

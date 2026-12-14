@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/reward_strip.gd" id="roll"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancements/gold.png" id="coin"]
+
+[node name="RewardStrip" type="HBoxContainer"]
+theme_override_constants/separation = 9
+alignment = 1
+script = ExtResource("roll")
+
+[node name="Icon" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(29, 29)
+texture = ExtResource("coin")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Breakdown" type="Label" parent="."]
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.48,0.26,0.1,1)
+
+[node name="Balance" type="Label" parent="."]
+custom_minimum_size = Vector2(62, 0)
+horizontal_alignment = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.24,0.39,0.21,1)

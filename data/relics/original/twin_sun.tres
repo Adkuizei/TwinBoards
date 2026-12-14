@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "双生太阳"
+script = ExtResource("relic")
+id = "twin_sun"
+display_name = "双生太阳"
+description = "双方首波均有自然消除时，使自己的乘算倍率 ×1.25。"
+rarity = "rare"
+is_legacy = true
+parameters = {"trigger": "wave", "condition": {"first_both_natural": true}, "target": "self", "effect": "multiply", "amount": 1.25, "limit": 1}

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "indigo_reservoir"
+display_name = "蓝染蓄水瓶"
+description = "每次结算至少达到第 3 波时，永久增加自身 5 点水系镜像生成权重。每局最多发放 5 次。"
+rarity = "rare"
+parameters = {
+"tags": ["水", "连锁", "永久生成池"]
+}
+rules = Array[Dictionary]([
+{
+"on": "settle",
+"op": "permanent_pool",
+"amount": 5,
+"when": {"wave_min": 3},
+"limit": 5,
+"limit_scope": "run",
+"element": 2,
+"property": "mirror"
+}
+])

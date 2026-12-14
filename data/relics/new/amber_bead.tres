@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "amber_bead"
+display_name = "琥珀缀珠"
+description = "每次结算首次消除带强化的木方块时，额外获得 1 金币。"
+rarity = "common"
+parameters = {
+"tags": ["木", "强化", "金币"]
+}
+rules = Array[Dictionary]([
+{
+"on": "tile",
+"op": "gold",
+"amount": 1,
+"when": {"element": 1, "enhanced": true},
+"limit": 1,
+"limit_scope": "turn"
+}
+])

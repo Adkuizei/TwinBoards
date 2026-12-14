@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "brass_demarcation"
+display_name = "黄铜界钉"
+description = "新生成金方块的基础伤害 +1。每局前 3 次进入首领战，如背包有空槽，获得一枚空间罗盘。"
+rarity = "epic"
+parameters = {
+"tags": ["首领", "消耗品", "金"]
+}
+rules = Array[Dictionary]([
+{
+"on": "pool",
+"op": "element_damage",
+"amount": 1,
+"when": {},
+"element": 0
+},
+{
+"on": "stage_start",
+"op": "award_item",
+"amount": 1,
+"when": {"boss": true},
+"limit": 3,
+"limit_scope": "run",
+"item": "compass"
+}
+])

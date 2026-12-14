@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "thawing_mallet"
+display_name = "融冰木槌"
+description = "每次结算首次打破本盘冰冻后，增加该位置方块 5 点基础伤害。"
+rarity = "common"
+parameters = {
+"tags": ["冰冻", "成长"]
+}
+rules = Array[Dictionary]([
+{
+"on": "obstacle",
+"op": "grow",
+"amount": 5,
+"when": {"obstacle": "freeze", "broken": true},
+"select": "origin",
+"count": 1,
+"limit": 1,
+"limit_scope": "turn"
+}
+])

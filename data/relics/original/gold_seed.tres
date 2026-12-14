@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "黄金种子"
+script = ExtResource("relic")
+id = "gold_seed"
+display_name = "黄金种子"
+description = "自身所有元素各增加 25 点黄金强化生成权重。消除黄金方块获得额外金币。"
+rarity = "common"
+is_legacy = true
+parameters = {"trigger": "pool", "condition": {}, "target": "self", "effect": "special", "amount": 25.0, "property": "gold", "limit": 0}

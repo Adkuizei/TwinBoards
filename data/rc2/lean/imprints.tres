@@ -1,0 +1,42 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/catalog.gd" id="table"]
+
+[ext_resource type="Script" path="res://scripts/data/catalog_entry.gd" id="entry"]
+
+[sub_resource type="Resource" id="1"]
+resource_name = "火之双生印"
+script = ExtResource("entry")
+id = "fire_twin"
+display_name = "火之双生印"
+description = "补充火方块时，更容易生成双生。"
+parameters = {"price": 5, "element": 3, "property": "twin", "amount": 30.0}
+
+[sub_resource type="Resource" id="2"]
+resource_name = "木之生长印"
+script = ExtResource("entry")
+id = "wood_growth"
+display_name = "木之生长印"
+description = "补充木方块时，更容易生成生长。"
+parameters = {"price": 4, "element": 1, "property": "growth", "amount": 30.0}
+
+[sub_resource type="Resource" id="3"]
+resource_name = "水之爆破印"
+script = ExtResource("entry")
+id = "water_bomb"
+display_name = "水之爆破印"
+description = "补充水方块时，更容易生成爆破。"
+parameters = {"price": 5, "element": 2, "property": "bomb", "amount": 20.0}
+
+[sub_resource type="Resource" id="4"]
+resource_name = "金之黄金印"
+script = ExtResource("entry")
+id = "metal_gold"
+display_name = "金之黄金印"
+description = "补充金方块时，更容易生成黄金。"
+parameters = {"price": 4, "element": 0, "property": "gold", "amount": 4.0}
+
+[resource]
+resource_name = "生成池印记"
+script = ExtResource("table")
+entries = Array[ExtResource("entry")]([SubResource("1"), SubResource("2"), SubResource("3"), SubResource("4")])

@@ -1,0 +1,109 @@
+[gd_resource type="Resource" load_steps=53 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_catalog.gd" id="catalog"]
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic_script"]
+[ext_resource type="Resource" path="res://data/relics/new/ash_bellows.tres" id="ash_bellows"]
+[ext_resource type="Resource" path="res://data/relics/new/rain_gauge.tres" id="rain_gauge"]
+[ext_resource type="Resource" path="res://data/relics/new/amber_bead.tres" id="amber_bead"]
+[ext_resource type="Resource" path="res://data/relics/new/chip_pouch.tres" id="chip_pouch"]
+[ext_resource type="Resource" path="res://data/relics/new/lead_apron.tres" id="lead_apron"]
+[ext_resource type="Resource" path="res://data/relics/new/last_light_token.tres" id="last_light_token"]
+[ext_resource type="Resource" path="res://data/relics/new/salt_furnace_scales.tres" id="salt_furnace_scales"]
+[ext_resource type="Resource" path="res://data/relics/new/brass_tuning_fork.tres" id="brass_tuning_fork"]
+[ext_resource type="Resource" path="res://data/relics/new/unpolished_charm.tres" id="unpolished_charm"]
+[ext_resource type="Resource" path="res://data/relics/new/borrowed_saw.tres" id="borrowed_saw"]
+[ext_resource type="Resource" path="res://data/relics/new/ferric_balance.tres" id="ferric_balance"]
+[ext_resource type="Resource" path="res://data/relics/new/secondhand_drawer.tres" id="secondhand_drawer"]
+[ext_resource type="Resource" path="res://data/relics/new/thawing_mallet.tres" id="thawing_mallet"]
+[ext_resource type="Resource" path="res://data/relics/new/glaze_compass.tres" id="glaze_compass"]
+[ext_resource type="Resource" path="res://data/relics/new/blue_glass_eye.tres" id="blue_glass_eye"]
+[ext_resource type="Resource" path="res://data/relics/new/campfire_ladle.tres" id="campfire_ladle"]
+[ext_resource type="Resource" path="res://data/relics/new/pegboard_of_two.tres" id="pegboard_of_two"]
+[ext_resource type="Resource" path="res://data/relics/new/mirror_shard_chime.tres" id="mirror_shard_chime"]
+[ext_resource type="Resource" path="res://data/relics/new/frost_suture.tres" id="frost_suture"]
+[ext_resource type="Resource" path="res://data/relics/new/gilt_coinscale.tres" id="gilt_coinscale"]
+[ext_resource type="Resource" path="res://data/relics/new/woodgrain_graft.tres" id="woodgrain_graft"]
+[ext_resource type="Resource" path="res://data/relics/new/riverbed_marker.tres" id="riverbed_marker"]
+[ext_resource type="Resource" path="res://data/relics/new/molten_lockpick.tres" id="molten_lockpick"]
+[ext_resource type="Resource" path="res://data/relics/new/lowlight_lens.tres" id="lowlight_lens"]
+[ext_resource type="Resource" path="res://data/relics/new/night_road_iou.tres" id="night_road_iou"]
+[ext_resource type="Resource" path="res://data/relics/new/harmony_weights.tres" id="harmony_weights"]
+[ext_resource type="Resource" path="res://data/relics/new/pocket_ledger.tres" id="pocket_ledger"]
+[ext_resource type="Resource" path="res://data/relics/new/market_corridor_pass.tres" id="market_corridor_pass"]
+[ext_resource type="Resource" path="res://data/relics/new/earth_tide_rubbing.tres" id="earth_tide_rubbing"]
+[ext_resource type="Resource" path="res://data/relics/new/growth_ruler.tres" id="growth_ruler"]
+[ext_resource type="Resource" path="res://data/relics/new/windtower_handshake.tres" id="windtower_handshake"]
+[ext_resource type="Resource" path="res://data/relics/new/indigo_reservoir.tres" id="indigo_reservoir"]
+[ext_resource type="Resource" path="res://data/relics/new/transplanted_palm.tres" id="transplanted_palm"]
+[ext_resource type="Resource" path="res://data/relics/new/counterbeat_ratchet.tres" id="counterbeat_ratchet"]
+[ext_resource type="Resource" path="res://data/relics/new/thunder_net.tres" id="thunder_net"]
+[ext_resource type="Resource" path="res://data/relics/new/spare_hammer_receipt.tres" id="spare_hammer_receipt"]
+[ext_resource type="Resource" path="res://data/relics/new/shared_miner_lamp.tres" id="shared_miner_lamp"]
+[ext_resource type="Resource" path="res://data/relics/new/mycelial_disk.tres" id="mycelial_disk"]
+[ext_resource type="Resource" path="res://data/relics/new/fire_tariff_seal.tres" id="fire_tariff_seal"]
+[ext_resource type="Resource" path="res://data/relics/new/mountain_rain_rope.tres" id="mountain_rain_rope"]
+[ext_resource type="Resource" path="res://data/relics/new/frozen_quay_manifest.tres" id="frozen_quay_manifest"]
+[ext_resource type="Resource" path="res://data/relics/new/gilded_resonator.tres" id="gilded_resonator"]
+[ext_resource type="Resource" path="res://data/relics/new/brass_demarcation.tres" id="brass_demarcation"]
+[ext_resource type="Resource" path="res://data/relics/new/sealed_emerald_inlay.tres" id="sealed_emerald_inlay"]
+[ext_resource type="Resource" path="res://data/relics/new/paired_oars.tres" id="paired_oars"]
+[ext_resource type="Resource" path="res://data/relics/new/skybreak_screen.tres" id="skybreak_screen"]
+[ext_resource type="Resource" path="res://data/relics/new/distillation_wheel.tres" id="distillation_wheel"]
+[ext_resource type="Resource" path="res://data/relics/new/return_path_policy.tres" id="return_path_policy"]
+[ext_resource type="Resource" path="res://data/relics/new/kiln_for_two.tres" id="kiln_for_two"]
+[ext_resource type="Resource" path="res://data/relics/new/tideforged_lodestone.tres" id="tideforged_lodestone"]
+
+[resource]
+script = ExtResource("catalog")
+entries = Array[ExtResource("relic_script")]([
+ExtResource("ash_bellows"),
+ExtResource("rain_gauge"),
+ExtResource("amber_bead"),
+ExtResource("chip_pouch"),
+ExtResource("lead_apron"),
+ExtResource("last_light_token"),
+ExtResource("salt_furnace_scales"),
+ExtResource("brass_tuning_fork"),
+ExtResource("unpolished_charm"),
+ExtResource("borrowed_saw"),
+ExtResource("ferric_balance"),
+ExtResource("secondhand_drawer"),
+ExtResource("thawing_mallet"),
+ExtResource("glaze_compass"),
+ExtResource("blue_glass_eye"),
+ExtResource("campfire_ladle"),
+ExtResource("pegboard_of_two"),
+ExtResource("mirror_shard_chime"),
+ExtResource("frost_suture"),
+ExtResource("gilt_coinscale"),
+ExtResource("woodgrain_graft"),
+ExtResource("riverbed_marker"),
+ExtResource("molten_lockpick"),
+ExtResource("lowlight_lens"),
+ExtResource("night_road_iou"),
+ExtResource("harmony_weights"),
+ExtResource("pocket_ledger"),
+ExtResource("market_corridor_pass"),
+ExtResource("earth_tide_rubbing"),
+ExtResource("growth_ruler"),
+ExtResource("windtower_handshake"),
+ExtResource("indigo_reservoir"),
+ExtResource("transplanted_palm"),
+ExtResource("counterbeat_ratchet"),
+ExtResource("thunder_net"),
+ExtResource("spare_hammer_receipt"),
+ExtResource("shared_miner_lamp"),
+ExtResource("mycelial_disk"),
+ExtResource("fire_tariff_seal"),
+ExtResource("mountain_rain_rope"),
+ExtResource("frozen_quay_manifest"),
+ExtResource("gilded_resonator"),
+ExtResource("brass_demarcation"),
+ExtResource("sealed_emerald_inlay"),
+ExtResource("paired_oars"),
+ExtResource("skybreak_screen"),
+ExtResource("distillation_wheel"),
+ExtResource("return_path_policy"),
+ExtResource("kiln_for_two"),
+ExtResource("tideforged_lodestone")
+])

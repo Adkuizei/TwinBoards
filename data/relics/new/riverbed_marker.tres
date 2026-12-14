@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "riverbed_marker"
+display_name = "河床锚标"
+description = "每次结算前 2 枚克制守关者的强化水方块，各增加 9 点基础伤害，随后为自身对应普通方块赋予锋锐。"
+rarity = "rare"
+parameters = {
+"tags": ["水", "克制", "强化"]
+}
+rules = Array[Dictionary]([
+{
+"on": "tile",
+"op": "tile_add",
+"amount": 9,
+"when": {"element": 2, "weakness": true, "enhanced": true},
+"limit": 2,
+"limit_scope": "turn"
+},
+{
+"on": "tile",
+"op": "stamp",
+"amount": 0,
+"when": {"element": 2, "weakness": true, "enhanced": true},
+"select": "origin",
+"count": 1,
+"limit": 2,
+"limit_scope": "turn",
+"property": "sharp"
+}
+])

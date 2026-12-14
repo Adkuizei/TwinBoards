@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "kiln_for_two"
+display_name = "共战窑炉"
+description = "本盘生长额外增加 2 点伤害。每次结算中，当本盘首次受到队友染色时，为本盘至多 2 枚普通方块赋予生长。"
+rarity = "legendary"
+parameters = {
+"tags": ["跨盘", "染色", "生长"]
+}
+rules = Array[Dictionary]([
+{
+"on": "enhancement",
+"op": "enhancement_params",
+"amount": 0,
+"when": {"property": "growth"},
+"params_add": {"damage_bonus": 2}
+},
+{
+"on": "cross",
+"op": "stamp",
+"amount": 0,
+"when": {"cross_kind": "dye", "direction": "in"},
+"select": "random",
+"count": 2,
+"limit": 1,
+"limit_scope": "turn",
+"property": "growth"
+}
+])

@@ -1,0 +1,92 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/game_configuration.gd" id="config"]
+
+[ext_resource type="Script" path="res://scripts/data/encounter_definition.gd" id="encounter_script"]
+
+[ext_resource type="Resource" path="res://data/quick.tres" id="quick_settings"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/settings.tres" id="expedition_settings"]
+
+[ext_resource type="Resource" path="res://data/elements.tres" id="elements"]
+
+[ext_resource type="Resource" path="res://data/enhancements.tres" id="enhancements"]
+
+[ext_resource type="Resource" path="res://data/imprints.tres" id="imprints"]
+
+[ext_resource type="Resource" path="res://data/enemies.tres" id="enemies"]
+
+[ext_resource type="Resource" path="res://data/enemy_skills.tres" id="enemy_skills"]
+
+[ext_resource type="Resource" path="res://data/bosses.tres" id="bosses"]
+
+[ext_resource type="Resource" path="res://data/consumables.tres" id="consumables"]
+
+[ext_resource type="Resource" path="res://data/relics/original.tres" id="original_relics"]
+
+[ext_resource type="Resource" path="res://data/relics/expanded.tres" id="expanded_relics"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/01.tres" id="encounter_01"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/02.tres" id="encounter_02"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/03.tres" id="encounter_03"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/04.tres" id="encounter_04"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/05.tres" id="encounter_05"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/06.tres" id="encounter_06"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/07.tres" id="encounter_07"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/08.tres" id="encounter_08"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/09.tres" id="encounter_09"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/10.tres" id="encounter_10"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/11.tres" id="encounter_11"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/12.tres" id="encounter_12"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/13.tres" id="encounter_13"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/14.tres" id="encounter_14"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/15.tres" id="encounter_15"]
+
+[ext_resource type="Resource" path="res://data/encounters/16.tres" id="encounter_16"]
+
+[ext_resource type="Resource" path="res://data/rc2/soft/17.tres" id="encounter_17"]
+
+[ext_resource type="Resource" path="res://data/encounters/18.tres" id="encounter_18"]
+
+[ext_resource type="Resource" path="res://data/encounters/19.tres" id="encounter_19"]
+
+[ext_resource type="Resource" path="res://data/encounters/20.tres" id="encounter_20"]
+
+[ext_resource type="Resource" path="res://data/encounters/21.tres" id="encounter_21"]
+
+[ext_resource type="Resource" path="res://data/encounters/22.tres" id="encounter_22"]
+
+[ext_resource type="Resource" path="res://data/encounters/23.tres" id="encounter_23"]
+
+[ext_resource type="Resource" path="res://data/encounters/24.tres" id="encounter_24"]
+
+[resource]
+resource_name = "RC2 · soft"
+script = ExtResource("config")
+quick_settings = ExtResource("quick_settings")
+expedition_settings = ExtResource("expedition_settings")
+elements = ExtResource("elements")
+enhancements = ExtResource("enhancements")
+imprints = ExtResource("imprints")
+enemies = ExtResource("enemies")
+enemy_skills = ExtResource("enemy_skills")
+bosses = ExtResource("bosses")
+consumables = ExtResource("consumables")
+original_relics = ExtResource("original_relics")
+expanded_relics = ExtResource("expanded_relics")
+encounters = Array[ExtResource("encounter_script")]([ExtResource("encounter_01"), ExtResource("encounter_02"), ExtResource("encounter_03"), ExtResource("encounter_04"), ExtResource("encounter_05"), ExtResource("encounter_06"), ExtResource("encounter_07"), ExtResource("encounter_08"), ExtResource("encounter_09"), ExtResource("encounter_10"), ExtResource("encounter_11"), ExtResource("encounter_12"), ExtResource("encounter_13"), ExtResource("encounter_14"), ExtResource("encounter_15"), ExtResource("encounter_16"), ExtResource("encounter_17"), ExtResource("encounter_18"), ExtResource("encounter_19"), ExtResource("encounter_20"), ExtResource("encounter_21"), ExtResource("encounter_22"), ExtResource("encounter_23"), ExtResource("encounter_24")])
+boss_order = Array[String](["element_wall", "delay", "resonance", "chaos", "enhanced_ban", "basic_ban", "adaptive", "compression"])

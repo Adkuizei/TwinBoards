@@ -1,0 +1,74 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/catalog.gd" id="table"]
+
+[ext_resource type="Script" path="res://scripts/data/catalog_entry.gd" id="entry"]
+
+[sub_resource type="Resource" id="1"]
+resource_name = "冰冻"
+script = ExtResource("entry")
+id = "freeze"
+display_name = "冰冻"
+description = "固定方块，禁止交换和下落。直接或相邻消除可打碎冰层。"
+parameters = {"every": 2, "count": 2, "duration": 3, "health": 1}
+
+[sub_resource type="Resource" id="2"]
+resource_name = "岩石"
+script = ExtResource("entry")
+id = "rock"
+display_name = "岩石"
+description = "生成阻隔匹配和下落的岩石，附近消除可削弱它。"
+parameters = {"every": 3, "count": 2, "duration": 0, "health": 2}
+
+[sub_resource type="Resource" id="3"]
+resource_name = "藤蔓"
+script = ExtResource("entry")
+id = "vine"
+display_name = "藤蔓"
+description = "占据格子，并沿相邻格生长。附近消除可清理。"
+parameters = {"every": 3, "count": 1, "duration": 0, "health": 1, "spread_every": 2, "spread_cap": 5}
+
+[sub_resource type="Resource" id="4"]
+resource_name = "诅咒"
+script = ExtResource("entry")
+id = "curse"
+display_name = "诅咒"
+description = "降低目标方块的基础伤害。"
+parameters = {"every": 2, "count": 3, "duration": 3, "amount": 4}
+
+[sub_resource type="Resource" id="5"]
+resource_name = "封印"
+script = ExtResource("entry")
+id = "seal"
+display_name = "封印"
+description = "封印期间，消除方块只结算其普通基础伤害。"
+parameters = {"every": 2, "count": 3, "duration": 3}
+
+[sub_resource type="Resource" id="6"]
+resource_name = "染色"
+script = ExtResource("entry")
+id = "dye"
+display_name = "染色"
+description = "改变目标方块的元素，产生的匹配会正常结算。"
+parameters = {"every": 3, "count": 3, "duration": 0}
+
+[sub_resource type="Resource" id="7"]
+resource_name = "混乱"
+script = ExtResource("entry")
+id = "confusion"
+display_name = "混乱"
+description = "打乱局部可移动方块，保留其基础伤害和强化。"
+parameters = {"every": 3, "count": 1, "duration": 0, "radius": 1}
+
+[sub_resource type="Resource" id="8"]
+resource_name = "迷雾"
+script = ExtResource("entry")
+id = "fog"
+display_name = "迷雾"
+description = "暂时隐藏目标格的元素，仍可照常操作。"
+parameters = {"every": 2, "count": 4, "duration": 2}
+
+[resource]
+resource_name = "敌人技能"
+script = ExtResource("table")
+entries = Array[ExtResource("entry")]([SubResource("1"), SubResource("2"), SubResource("3"), SubResource("4"), SubResource("5"), SubResource("6"), SubResource("7"), SubResource("8")])

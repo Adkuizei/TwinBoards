@@ -1,0 +1,74 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/catalog.gd" id="table"]
+
+[ext_resource type="Script" path="res://scripts/data/catalog_entry.gd" id="entry"]
+
+[sub_resource type="Resource" id="1"]
+resource_name = "锋锐"
+script = ExtResource("entry")
+id = "sharp"
+display_name = "锋锐"
+description = "提高本方块的基础伤害"
+parameters = {"symbol": "锋", "params": {"damage_bonus": 8}}
+
+[sub_resource type="Resource" id="2"]
+resource_name = "生长"
+script = ExtResource("entry")
+id = "growth"
+display_name = "生长"
+description = "下落后，提高附近方块的基础伤害"
+parameters = {"symbol": "生", "params": {"damage_bonus": 3, "radius": 1, "include_diagonal": true, "target": "self"}}
+
+[sub_resource type="Resource" id="3"]
+resource_name = "爆破"
+script = ExtResource("entry")
+id = "bomb"
+display_name = "爆破"
+description = "下落后，消除附近方块"
+parameters = {"symbol": "爆", "params": {"radius": 1, "include_diagonal": true, "target": "self"}}
+
+[sub_resource type="Resource" id="4"]
+resource_name = "双生"
+script = ExtResource("entry")
+id = "twin"
+display_name = "双生"
+description = "下落后，消除队友棋盘的同坐标方块"
+parameters = {"symbol": "双", "params": {"target": "ally"}}
+
+[sub_resource type="Resource" id="5"]
+resource_name = "镜像"
+script = ExtResource("entry")
+id = "mirror"
+display_name = "镜像"
+description = "下落后，将队友棋盘的同坐标方块染成指定元素"
+parameters = {"symbol": "镜", "params": {"target": "ally", "element": 2}}
+
+[sub_resource type="Resource" id="6"]
+resource_name = "黄金"
+script = ExtResource("entry")
+id = "gold"
+display_name = "黄金"
+description = "消除时获得额外金币"
+parameters = {"symbol": "钱", "params": {"gold": 3}}
+
+[sub_resource type="Resource" id="7"]
+resource_name = "回响"
+script = ExtResource("entry")
+id = "echo"
+display_name = "回响"
+description = "消除时重复结算本方块的基础伤害"
+parameters = {"symbol": "响", "params": {"repeats": 1}}
+
+[sub_resource type="Resource" id="8"]
+resource_name = "感染"
+script = ExtResource("entry")
+id = "infection"
+display_name = "感染"
+description = "下落后，把感染传播给附近的普通方块"
+parameters = {"symbol": "染", "params": {"radius": 1, "include_diagonal": false, "target": "self", "target_limit": 1, "turn_limit": 2}}
+
+[resource]
+resource_name = "方块强化"
+script = ExtResource("table")
+entries = Array[ExtResource("entry")]([SubResource("1"), SubResource("2"), SubResource("3"), SubResource("4"), SubResource("5"), SubResource("6"), SubResource("7"), SubResource("8")])

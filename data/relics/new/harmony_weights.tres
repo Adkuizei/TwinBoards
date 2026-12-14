@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "harmony_weights"
+display_name = "并肩砝码"
+description = "结算时若双方均造成伤害，队友本次伤害乘以 1.12。"
+rarity = "rare"
+parameters = {
+"tags": ["协作", "结算", "倍率"]
+}
+rules = Array[Dictionary]([
+{
+"on": "settle",
+"op": "multiply",
+"amount": 1.12,
+"when": {"both": true},
+"limit": 1,
+"limit_scope": "turn",
+"target": "ally"
+}
+])

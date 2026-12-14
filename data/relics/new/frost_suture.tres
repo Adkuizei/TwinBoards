@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "frost_suture"
+display_name = "霜缝针"
+description = "面对冰冻技能时，每次结算首次移除至少 4 枚本盘方块，额外削去本盘一处冰冻 1 层。"
+rarity = "rare"
+parameters = {
+"tags": ["冰冻", "障碍"]
+}
+rules = Array[Dictionary]([
+{
+"on": "wave",
+"op": "obstacle_hit",
+"amount": 1,
+"when": {"own_min": 4, "skill": "freeze"},
+"select": "random",
+"count": 1,
+"limit": 1,
+"limit_scope": "turn",
+"property": "freeze"
+}
+])

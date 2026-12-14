@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "skybreak_screen"
+display_name = "裂幕护航旗"
+description = "首领战中，每次结算首次在本盘移除至少 4 枚方块时，解除队友至多 2 处封印；首次移除至少 7 枚时，再削去队友至多两处障碍各 1 层。"
+rarity = "legendary"
+parameters = {
+"tags": ["首领", "跨盘", "障碍"]
+}
+rules = Array[Dictionary]([
+{
+"on": "wave",
+"op": "cleanse",
+"amount": 0,
+"when": {"boss": true, "own_min": 4},
+"select": "random",
+"count": 2,
+"limit": 1,
+"limit_scope": "turn",
+"property": "seal",
+"target": "ally"
+},
+{
+"on": "wave",
+"op": "obstacle_hit",
+"amount": 1,
+"when": {"boss": true, "own_min": 7},
+"select": "random",
+"count": 2,
+"limit": 1,
+"limit_scope": "turn",
+"target": "ally"
+}
+])

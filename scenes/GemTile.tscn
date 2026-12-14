@@ -1,0 +1,158 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/gem_tile.gd" id="script"]
+
+[sub_resource type="StyleBoxEmpty" id="clear"]
+
+[sub_resource type="StyleBoxEmpty" id="badge"]
+
+[node name="GemTile" type="Button"]
+custom_minimum_size = Vector2(34, 34)
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("clear")
+theme_override_styles/hover = SubResource("clear")
+theme_override_styles/pressed = SubResource("clear")
+theme_override_styles/disabled = SubResource("clear")
+theme_override_styles/focus = SubResource("clear")
+script = ExtResource("script")
+
+[node name="InsetFallback" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Inset" type="TextureRect" parent="."]
+modulate = Color(1.25, 1.26, 1.23, 0.42)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Clip" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Motion" type="Control" parent="Clip"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Visual" type="Control" parent="Clip/Motion"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Artwork" type="TextureRect" parent="Clip/Motion/Visual"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = -3.0
+offset_bottom = -3.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Symbol" type="Label" parent="Clip/Motion/Visual"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 21
+
+[node name="TileOverlays" type="Control" parent="Clip/Motion/Visual"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Badge" type="Panel" parent="Clip/Motion/Visual"]
+visible = false
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -23.0
+offset_top = -23.0
+offset_right = -1.0
+offset_bottom = -1.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("badge")
+
+[node name="Icon" type="TextureRect" parent="Clip/Motion/Visual/Badge"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = -1.0
+offset_bottom = -1.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Letter" type="Label" parent="Clip/Motion/Visual/Badge"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 10
+
+[node name="CellOverlays" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Frame" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Obstacle" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchor_right = 1.0
+offset_left = 3.0
+offset_top = -2.0
+offset_right = -2.0
+mouse_filter = 2
+clip_text = true
+theme_override_font_sizes/font_size = 10
+theme_override_constants/outline_size = 4
+theme_override_colors/font_outline_color = Color(0.18, 0.075, 0.055, 1)
+
+[node name="Burst" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5

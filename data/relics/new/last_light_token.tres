@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "last_light_token"
+display_name = "余火路筹"
+description = "若获胜时可用共享步数不超过 2，结算额外获得 2 金币。"
+rarity = "common"
+parameters = {
+"tags": ["金币", "结算"]
+}
+rules = Array[Dictionary]([
+{
+"on": "stage_clear",
+"op": "gold",
+"amount": 2,
+"when": {"steps_max": 2},
+"limit": 1,
+"limit_scope": "stage"
+}
+])

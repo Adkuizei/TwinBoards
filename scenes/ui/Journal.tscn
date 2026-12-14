@@ -1,0 +1,14 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://scenes/ui/Modal.tscn" id="base"]
+[node name="Journal" instance=ExtResource("base")]
+preferred_size = Vector2(666,560)
+
+[node name="Pages" type="VBoxContainer" parent="Page"]
+
+[node name="History" type="RichTextLabel" parent="Page/Pages"]
+size_flags_vertical = 3
+theme_override_colors/default_color = Color(0.28, 0.17, 0.11, 1)
+theme_override_font_sizes/normal_font_size = 17
+
+[node name="Close" type="Button" parent="Page/Pages"]
+text = "回到棋盘"

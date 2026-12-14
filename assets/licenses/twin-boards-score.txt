@@ -1,0 +1,13 @@
+Twin Boards / 双生棋盘 — synthesized audio, Phase 11
+Scope: the 19 WAV files under assets/score/ only.
+Source: tools/score.py (original composition and sample synthesis for this game).
+No third-party music, samples, soundfonts, loops or MIDI data are embedded.
+
+These audio files are provided under the Creative Commons Zero 1.0 Universal
+dedication (CC0 1.0). Copying, redistribution, modification and use in games
+are permitted without attribution.
+https://creativecommons.org/publicdomain/zero/1.0/
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+This notice does not change the licenses of the game code, artwork, fonts or
+other sound files. See ASSET_CREDITS.md for the other assets.

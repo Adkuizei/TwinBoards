@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "pegboard_of_two"
+display_name = "双孔榫板"
+description = "队友的跨盘强制消除效果首次指向本盘时，作用处附近最多 2 枚本盘方块的基础伤害各 +4。"
+rarity = "rare"
+parameters = {
+"tags": ["跨盘", "双生", "成长"]
+}
+rules = Array[Dictionary]([
+{
+"on": "cross",
+"op": "grow",
+"amount": 4,
+"when": {"cross_kind": "force", "direction": "in"},
+"select": "neighbors",
+"count": 2,
+"limit": 1,
+"limit_scope": "turn",
+"radius": 1
+}
+])

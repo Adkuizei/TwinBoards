@@ -1,0 +1,15 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/battle_presentation_config.gd" id="profile"]
+
+[resource]
+resource_name = "战斗表现"
+script = ExtResource("profile")
+tier_starts = Array[int]([3, 6, 10])
+tier_speeds = Array[float]([1.0, 1.25, 1.6, 2.35])
+clear_prepare = 0.06
+clear_shrink = 0.09
+attack_time = 0.22
+max_particles_per_wave = 20
+max_live_nodes = 44
+max_effect_marks = 9

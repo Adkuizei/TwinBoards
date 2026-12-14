@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "fire_tariff_seal"
+display_name = "税火封蜡"
+description = "火生成权重 ×1.35，水生成权重 ×0.8。获胜结算时金币至少 12，额外获得 3 金币。"
+rarity = "epic"
+parameters = {
+"tags": ["火", "水", "金币", "取舍"]
+}
+rules = Array[Dictionary]([
+{
+"on": "pool",
+"op": "element_weight",
+"amount": 1.35,
+"when": {},
+"element": 3
+},
+{
+"on": "pool",
+"op": "element_weight",
+"amount": 0.8,
+"when": {},
+"element": 2
+},
+{
+"on": "stage_clear",
+"op": "gold",
+"amount": 3,
+"when": {"gold_min": 12},
+"limit": 1,
+"limit_scope": "stage"
+}
+])

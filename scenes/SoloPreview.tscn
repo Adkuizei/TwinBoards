@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/UIPreview.tscn" id="base"]
+
+[node name="SoloPreview" instance=ExtResource("base")]
+dual_board = true

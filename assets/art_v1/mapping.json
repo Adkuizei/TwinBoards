@@ -1,0 +1,2044 @@
+{
+	"version": "art-v1-2026-12-06",
+	"source_manifest": "res://art_source/twinboard-art-v1/ASSET_MANIFEST.json",
+	"checked_sha256": 24,
+	"checked_visible_alpha_regions": 139,
+	"source_or_reference_differences": [],
+	"texture_mapping": [
+		{
+			"category": "elements",
+			"id": "metal",
+			"source": "art/elements.png",
+			"asset_key": "metal",
+			"display_name": "金",
+			"region_px": [
+				0.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/elements/metal.png"
+		},
+		{
+			"category": "elements",
+			"id": "wood",
+			"source": "art/elements.png",
+			"asset_key": "wood",
+			"display_name": "木",
+			"region_px": [
+				512.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/elements/wood.png"
+		},
+		{
+			"category": "elements",
+			"id": "water",
+			"source": "art/elements.png",
+			"asset_key": "water",
+			"display_name": "水",
+			"region_px": [
+				1024.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/elements/water.png"
+		},
+		{
+			"category": "elements",
+			"id": "fire",
+			"source": "art/elements.png",
+			"asset_key": "fire",
+			"display_name": "火",
+			"region_px": [
+				0.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/elements/fire.png"
+		},
+		{
+			"category": "elements",
+			"id": "earth",
+			"source": "art/elements.png",
+			"asset_key": "earth",
+			"display_name": "土",
+			"region_px": [
+				512.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/elements/earth.png"
+		},
+		{
+			"category": "enhancements",
+			"id": "sharp",
+			"source": "art/enhancement_badges.png",
+			"asset_key": "sharpness",
+			"display_name": "锋锐",
+			"region_px": [
+				0.0,
+				0.0,
+				444.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/enhancements/sharp.png"
+		},
+		{
+			"category": "enhancements",
+			"id": "growth",
+			"source": "art/enhancement_badges.png",
+			"asset_key": "growth",
+			"display_name": "生长",
+			"region_px": [
+				444.0,
+				0.0,
+				443.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/enhancements/growth.png"
+		},
+		{
+			"category": "enhancements",
+			"id": "bomb",
+			"source": "art/enhancement_badges.png",
+			"asset_key": "blast",
+			"display_name": "爆破",
+			"region_px": [
+				887.0,
+				0.0,
+				443.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/enhancements/bomb.png"
+		},
+		{
+			"category": "enhancements",
+			"id": "twin",
+			"source": "art/enhancement_badges.png",
+			"asset_key": "twin",
+			"display_name": "双生",
+			"region_px": [
+				1330.0,
+				0.0,
+				444.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/enhancements/twin.png"
+		},
+		{
+			"category": "enhancements",
+			"id": "mirror",
+			"source": "art/enhancement_badges.png",
+			"asset_key": "mirror",
+			"display_name": "镜像",
+			"region_px": [
+				0.0,
+				444.0,
+				444.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/enhancements/mirror.png"
+		},
+		{
+			"category": "enhancements",
+			"id": "gold",
+			"source": "art/enhancement_badges.png",
+			"asset_key": "golden",
+			"display_name": "黄金",
+			"region_px": [
+				444.0,
+				444.0,
+				443.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/enhancements/gold.png"
+		},
+		{
+			"category": "enhancements",
+			"id": "echo",
+			"source": "art/enhancement_badges.png",
+			"asset_key": "echo",
+			"display_name": "回响",
+			"region_px": [
+				887.0,
+				444.0,
+				443.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/enhancements/echo.png"
+		},
+		{
+			"category": "enhancements",
+			"id": "infection",
+			"source": "art/enhancement_badges.png",
+			"asset_key": "infection",
+			"display_name": "感染",
+			"region_px": [
+				1330.0,
+				444.0,
+				444.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/enhancements/infection.png"
+		},
+		{
+			"category": "obstacles",
+			"id": "freeze",
+			"source": "art/obstacle_overlays.png",
+			"asset_key": "ice",
+			"display_name": "冰冻",
+			"region_px": [
+				0.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/obstacles/freeze.png"
+		},
+		{
+			"category": "obstacles",
+			"id": "rock",
+			"source": "art/obstacle_overlays.png",
+			"asset_key": "rock",
+			"display_name": "岩石",
+			"region_px": [
+				512.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/obstacles/rock.png"
+		},
+		{
+			"category": "obstacles",
+			"id": "vine",
+			"source": "art/obstacle_overlays.png",
+			"asset_key": "vine",
+			"display_name": "藤蔓",
+			"region_px": [
+				1024.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/obstacles/vine.png"
+		},
+		{
+			"category": "obstacles",
+			"id": "curse",
+			"source": "art/obstacle_overlays.png",
+			"asset_key": "curse",
+			"display_name": "诅咒",
+			"region_px": [
+				0.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/obstacles/curse.png"
+		},
+		{
+			"category": "obstacles",
+			"id": "seal",
+			"source": "art/obstacle_overlays.png",
+			"asset_key": "seal",
+			"display_name": "封印",
+			"region_px": [
+				512.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/obstacles/seal.png"
+		},
+		{
+			"category": "obstacles",
+			"id": "fog",
+			"source": "art/obstacle_overlays.png",
+			"asset_key": "fog",
+			"display_name": "迷雾",
+			"region_px": [
+				1024.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/obstacles/fog.png"
+		},
+		{
+			"category": "ui",
+			"id": "board_wood",
+			"source": "art/board_wood.png",
+			"asset_key": "board_wood",
+			"display_name": "",
+			"region_px": [
+				0.0,
+				0.0,
+				1254.0,
+				1254.0
+			],
+			"runtime": "res://assets/art_v1/ui/board_wood.png"
+		},
+		{
+			"category": "ui",
+			"id": "counter",
+			"source": "art/cream_ui.png",
+			"asset_key": "counter",
+			"display_name": "计数牌",
+			"region_px": [
+				0.0,
+				0.0,
+				420.0,
+				416.0
+			],
+			"runtime": "res://assets/art_v1/ui/counter.png"
+		},
+		{
+			"category": "ui",
+			"id": "slot_normal",
+			"source": "art/cream_ui.png",
+			"asset_key": "slot_normal",
+			"display_name": "普通槽位",
+			"region_px": [
+				420.0,
+				0.0,
+				421.0,
+				416.0
+			],
+			"runtime": "res://assets/art_v1/ui/slot_normal.png"
+		},
+		{
+			"category": "ui",
+			"id": "slot_selected",
+			"source": "art/cream_ui.png",
+			"asset_key": "slot_selected",
+			"display_name": "选中槽位",
+			"region_px": [
+				841.0,
+				0.0,
+				420.0,
+				416.0
+			],
+			"runtime": "res://assets/art_v1/ui/slot_selected.png"
+		},
+		{
+			"category": "ui",
+			"id": "cell_inset",
+			"source": "art/cream_ui.png",
+			"asset_key": "cell_inset",
+			"display_name": "棋格底槽",
+			"region_px": [
+				0.0,
+				416.0,
+				420.0,
+				413.0
+			],
+			"runtime": "res://assets/art_v1/ui/cell_inset.png"
+		},
+		{
+			"category": "ui",
+			"id": "hp_track",
+			"source": "art/cream_ui.png",
+			"asset_key": "hp_track",
+			"display_name": "血条底",
+			"region_px": [
+				420.0,
+				416.0,
+				421.0,
+				413.0
+			],
+			"runtime": "res://assets/art_v1/ui/hp_track.png"
+		},
+		{
+			"category": "ui",
+			"id": "hp_fill",
+			"source": "art/cream_ui.png",
+			"asset_key": "hp_fill",
+			"display_name": "血条填充",
+			"region_px": [
+				841.0,
+				416.0,
+				420.0,
+				413.0
+			],
+			"runtime": "res://assets/art_v1/ui/hp_fill.png"
+		},
+		{
+			"category": "ui",
+			"id": "chapter_plaque",
+			"source": "art/cream_ui.png",
+			"asset_key": "chapter_plaque",
+			"display_name": "章节木牌",
+			"region_px": [
+				0.0,
+				829.0,
+				420.0,
+				418.0
+			],
+			"runtime": "res://assets/art_v1/ui/chapter_plaque.png"
+		},
+		{
+			"category": "ui",
+			"id": "tooltip",
+			"source": "art/cream_ui.png",
+			"asset_key": "tooltip",
+			"display_name": "提示面板",
+			"region_px": [
+				420.0,
+				829.0,
+				420.0,
+				418.0
+			],
+			"runtime": "res://assets/art_v1/ui/tooltip.png"
+		},
+		{
+			"category": "ui",
+			"id": "relic_panel",
+			"source": "art/cream_ui.png",
+			"asset_key": "relic_panel",
+			"display_name": "遗物面板",
+			"region_px": [
+				840.0,
+				829.0,
+				421.0,
+				418.0
+			],
+			"runtime": "res://assets/art_v1/ui/relic_panel.png"
+		},
+		{
+			"category": "enemies",
+			"id": "metal",
+			"source": "art/monsters.png",
+			"asset_key": "metal",
+			"display_name": "金鳞兽",
+			"region_px": [
+				0.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/enemies/metal.png"
+		},
+		{
+			"category": "enemies",
+			"id": "wood",
+			"source": "art/monsters.png",
+			"asset_key": "wood",
+			"display_name": "木芽灵",
+			"region_px": [
+				512.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/enemies/wood.png"
+		},
+		{
+			"category": "enemies",
+			"id": "water",
+			"source": "art/monsters.png",
+			"asset_key": "water",
+			"display_name": "冰尾狐",
+			"region_px": [
+				1024.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/enemies/water.png"
+		},
+		{
+			"category": "enemies",
+			"id": "fire",
+			"source": "art/monsters.png",
+			"asset_key": "fire",
+			"display_name": "焰尾兽",
+			"region_px": [
+				0.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/enemies/fire.png"
+		},
+		{
+			"category": "enemies",
+			"id": "earth",
+			"source": "art/monsters.png",
+			"asset_key": "earth",
+			"display_name": "磐石灵",
+			"region_px": [
+				512.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/enemies/earth.png"
+		},
+		{
+			"category": "bosses",
+			"id": 1,
+			"source": "art/bosses.png",
+			"asset_key": "chapter_01",
+			"display_name": "金钟玄龟",
+			"region_px": [
+				0.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/bosses/chapter_01.png"
+		},
+		{
+			"category": "bosses",
+			"id": 2,
+			"source": "art/bosses.png",
+			"asset_key": "chapter_02",
+			"display_name": "森林灵鹿",
+			"region_px": [
+				512.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/bosses/chapter_02.png"
+		},
+		{
+			"category": "bosses",
+			"id": 3,
+			"source": "art/bosses.png",
+			"asset_key": "chapter_03",
+			"display_name": "冰冠雪鸮",
+			"region_px": [
+				1024.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/bosses/chapter_03.png"
+		},
+		{
+			"category": "bosses",
+			"id": 4,
+			"source": "art/bosses.png",
+			"asset_key": "chapter_04",
+			"display_name": "赤焰幼龙",
+			"region_px": [
+				0.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/bosses/chapter_04.png"
+		},
+		{
+			"category": "bosses",
+			"id": 5,
+			"source": "art/bosses.png",
+			"asset_key": "chapter_05",
+			"display_name": "磐山巨猪",
+			"region_px": [
+				512.0,
+				512.0,
+				507.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/bosses/chapter_05.png"
+		},
+		{
+			"category": "bosses",
+			"id": 6,
+			"source": "art/bosses.png",
+			"asset_key": "chapter_06",
+			"display_name": "日月双生兔",
+			"region_px": [
+				1019.0,
+				512.0,
+				517.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/bosses/chapter_06.png"
+		},
+		{
+			"category": "consumables",
+			"id": "hammer",
+			"source": "art/consumables.png",
+			"asset_key": "hammer",
+			"display_name": "木锤",
+			"region_px": [
+				0.0,
+				0.0,
+				444.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/consumables/hammer.png"
+		},
+		{
+			"category": "consumables",
+			"id": "dye",
+			"source": "art/consumables.png",
+			"asset_key": "dye",
+			"display_name": "染料",
+			"region_px": [
+				444.0,
+				0.0,
+				443.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/consumables/dye.png"
+		},
+		{
+			"category": "consumables",
+			"id": "compass",
+			"source": "art/consumables.png",
+			"asset_key": "compass",
+			"display_name": "罗盘",
+			"region_px": [
+				887.0,
+				0.0,
+				443.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/consumables/compass.png"
+		},
+		{
+			"category": "consumables",
+			"id": "prism",
+			"source": "art/consumables.png",
+			"asset_key": "prism",
+			"display_name": "棱镜",
+			"region_px": [
+				1330.0,
+				0.0,
+				444.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/consumables/prism.png"
+		},
+		{
+			"category": "consumables",
+			"id": "bell",
+			"source": "art/consumables.png",
+			"asset_key": "bell",
+			"display_name": "共鸣之钟",
+			"region_px": [
+				0.0,
+				444.0,
+				444.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/consumables/bell.png"
+		},
+		{
+			"category": "consumables",
+			"id": "chaos_dice",
+			"source": "art/consumables.png",
+			"asset_key": "shuffle_die",
+			"display_name": "重排骰子",
+			"region_px": [
+				444.0,
+				444.0,
+				443.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/consumables/shuffle_die.png"
+		},
+		{
+			"category": "consumables",
+			"id": "twin_dice",
+			"source": "art/consumables.png",
+			"asset_key": "shuffle_die",
+			"display_name": "重排骰子",
+			"region_px": [
+				444.0,
+				444.0,
+				443.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/consumables/shuffle_die.png"
+		},
+		{
+			"category": "relics",
+			"id": "metal_stamp",
+			"source": "art/relics_original.png",
+			"asset_key": "gold_seal",
+			"display_name": "金纹刻印",
+			"region_px": [
+				0.0,
+				0.0,
+				314.0,
+				314.0
+			],
+			"runtime": "res://assets/art_v1/relics/metal_stamp.png"
+		},
+		{
+			"category": "relics",
+			"id": "triad",
+			"source": "art/relics_original.png",
+			"asset_key": "three_talents",
+			"display_name": "三才",
+			"region_px": [
+				314.0,
+				0.0,
+				313.0,
+				314.0
+			],
+			"runtime": "res://assets/art_v1/relics/triad.png"
+		},
+		{
+			"category": "relics",
+			"id": "four_signs",
+			"source": "art/relics_original.png",
+			"asset_key": "four_images",
+			"display_name": "四象",
+			"region_px": [
+				627.0,
+				0.0,
+				313.0,
+				314.0
+			],
+			"runtime": "res://assets/art_v1/relics/four_signs.png"
+		},
+		{
+			"category": "relics",
+			"id": "chain_echo",
+			"source": "art/relics_original.png",
+			"asset_key": "chain_echo",
+			"display_name": "连锁回声",
+			"region_px": [
+				940.0,
+				0.0,
+				314.0,
+				314.0
+			],
+			"runtime": "res://assets/art_v1/relics/chain_echo.png"
+		},
+		{
+			"category": "relics",
+			"id": "twin_sun",
+			"source": "art/relics_original.png",
+			"asset_key": "twin_suns",
+			"display_name": "双生太阳",
+			"region_px": [
+				0.0,
+				314.0,
+				314.0,
+				313.0
+			],
+			"runtime": "res://assets/art_v1/relics/twin_sun.png"
+		},
+		{
+			"category": "relics",
+			"id": "twin_star",
+			"source": "art/relics_original.png",
+			"asset_key": "twin_stars",
+			"display_name": "双星",
+			"region_px": [
+				314.0,
+				314.0,
+				313.0,
+				313.0
+			],
+			"runtime": "res://assets/art_v1/relics/twin_star.png"
+		},
+		{
+			"category": "relics",
+			"id": "adversity_moon",
+			"source": "art/relics_original.png",
+			"asset_key": "adversity_moon",
+			"display_name": "逆境之月",
+			"region_px": [
+				627.0,
+				314.0,
+				313.0,
+				313.0
+			],
+			"runtime": "res://assets/art_v1/relics/adversity_moon.png"
+		},
+		{
+			"category": "relics",
+			"id": "fire_water",
+			"source": "art/relics_original.png",
+			"asset_key": "fire_water_bridge",
+			"display_name": "火水桥",
+			"region_px": [
+				940.0,
+				314.0,
+				314.0,
+				313.0
+			],
+			"runtime": "res://assets/art_v1/relics/fire_water.png"
+		},
+		{
+			"category": "relics",
+			"id": "water_echo",
+			"source": "art/relics_original.png",
+			"asset_key": "water_echo",
+			"display_name": "水之回音",
+			"region_px": [
+				0.0,
+				627.0,
+				314.0,
+				313.0
+			],
+			"runtime": "res://assets/art_v1/relics/water_echo.png"
+		},
+		{
+			"category": "relics",
+			"id": "twin_stamp",
+			"source": "art/relics_original.png",
+			"asset_key": "twin_seal",
+			"display_name": "双生刻印",
+			"region_px": [
+				314.0,
+				627.0,
+				313.0,
+				313.0
+			],
+			"runtime": "res://assets/art_v1/relics/twin_stamp.png"
+		},
+		{
+			"category": "relics",
+			"id": "blast_stamp",
+			"source": "art/relics_original.png",
+			"asset_key": "blast_seal",
+			"display_name": "爆破刻印",
+			"region_px": [
+				627.0,
+				627.0,
+				313.0,
+				313.0
+			],
+			"runtime": "res://assets/art_v1/relics/blast_stamp.png"
+		},
+		{
+			"category": "relics",
+			"id": "wood_root",
+			"source": "art/relics_original.png",
+			"asset_key": "wood_root",
+			"display_name": "木之根",
+			"region_px": [
+				940.0,
+				627.0,
+				314.0,
+				313.0
+			],
+			"runtime": "res://assets/art_v1/relics/wood_root.png"
+		},
+		{
+			"category": "relics",
+			"id": "gold_seed",
+			"source": "art/relics_original.png",
+			"asset_key": "golden_seed",
+			"display_name": "黄金种子",
+			"region_px": [
+				0.0,
+				940.0,
+				314.0,
+				314.0
+			],
+			"runtime": "res://assets/art_v1/relics/gold_seed.png"
+		},
+		{
+			"category": "relics",
+			"id": "element_aid",
+			"source": "art/relics_original.png",
+			"asset_key": "five_element_aid",
+			"display_name": "五行援助",
+			"region_px": [
+				314.0,
+				940.0,
+				313.0,
+				314.0
+			],
+			"runtime": "res://assets/art_v1/relics/element_aid.png"
+		},
+		{
+			"category": "relics",
+			"id": "amber_bead",
+			"source": "art/relics_a.png",
+			"asset_key": "amber_bead",
+			"display_name": "琥珀缀珠",
+			"region_px": [
+				0.0,
+				0.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/amber_bead.png"
+		},
+		{
+			"category": "relics",
+			"id": "ash_bellows",
+			"source": "art/relics_a.png",
+			"asset_key": "ash_bellows",
+			"display_name": "灰烬风箱",
+			"region_px": [
+				362.0,
+				0.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/ash_bellows.png"
+		},
+		{
+			"category": "relics",
+			"id": "blue_glass_eye",
+			"source": "art/relics_a.png",
+			"asset_key": "blue_glass_eye",
+			"display_name": "蓝玻瞳",
+			"region_px": [
+				724.0,
+				0.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/blue_glass_eye.png"
+		},
+		{
+			"category": "relics",
+			"id": "borrowed_saw",
+			"source": "art/relics_a.png",
+			"asset_key": "borrowed_saw",
+			"display_name": "借锯",
+			"region_px": [
+				1086.0,
+				0.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/borrowed_saw.png"
+		},
+		{
+			"category": "relics",
+			"id": "brass_demarcation",
+			"source": "art/relics_a.png",
+			"asset_key": "brass_demarcation",
+			"display_name": "黄铜界钉",
+			"region_px": [
+				0.0,
+				362.0,
+				362.0,
+				361.0
+			],
+			"runtime": "res://assets/art_v1/relics/brass_demarcation.png"
+		},
+		{
+			"category": "relics",
+			"id": "brass_tuning_fork",
+			"source": "art/relics_a.png",
+			"asset_key": "brass_tuning_fork",
+			"display_name": "铜音叉",
+			"region_px": [
+				362.0,
+				362.0,
+				362.0,
+				361.0
+			],
+			"runtime": "res://assets/art_v1/relics/brass_tuning_fork.png"
+		},
+		{
+			"category": "relics",
+			"id": "campfire_ladle",
+			"source": "art/relics_a.png",
+			"asset_key": "campfire_ladle",
+			"display_name": "同火长勺",
+			"region_px": [
+				724.0,
+				362.0,
+				362.0,
+				361.0
+			],
+			"runtime": "res://assets/art_v1/relics/campfire_ladle.png"
+		},
+		{
+			"category": "relics",
+			"id": "chip_pouch",
+			"source": "art/relics_a.png",
+			"asset_key": "chip_pouch",
+			"display_name": "矿屑袋",
+			"region_px": [
+				1086.0,
+				362.0,
+				362.0,
+				361.0
+			],
+			"runtime": "res://assets/art_v1/relics/chip_pouch.png"
+		},
+		{
+			"category": "relics",
+			"id": "counterbeat_ratchet",
+			"source": "art/relics_a.png",
+			"asset_key": "counterbeat_ratchet",
+			"display_name": "错拍棘轮",
+			"region_px": [
+				0.0,
+				723.0,
+				362.0,
+				363.0
+			],
+			"runtime": "res://assets/art_v1/relics/counterbeat_ratchet.png"
+		},
+		{
+			"category": "relics",
+			"id": "distillation_wheel",
+			"source": "art/relics_a.png",
+			"asset_key": "distillation_wheel",
+			"display_name": "万象积轮",
+			"region_px": [
+				362.0,
+				723.0,
+				362.0,
+				363.0
+			],
+			"runtime": "res://assets/art_v1/relics/distillation_wheel.png"
+		},
+		{
+			"category": "relics",
+			"id": "earth_tide_rubbing",
+			"source": "art/relics_a.png",
+			"asset_key": "earth_tide_rubbing",
+			"display_name": "土潮拓印",
+			"region_px": [
+				724.0,
+				723.0,
+				346.0,
+				363.0
+			],
+			"runtime": "res://assets/art_v1/relics/earth_tide_rubbing.png"
+		},
+		{
+			"category": "relics",
+			"id": "ferric_balance",
+			"source": "art/relics_a.png",
+			"asset_key": "ferric_balance",
+			"display_name": "磁石秤",
+			"region_px": [
+				1070.0,
+				723.0,
+				378.0,
+				363.0
+			],
+			"runtime": "res://assets/art_v1/relics/ferric_balance.png"
+		},
+		{
+			"category": "relics",
+			"id": "fire_tariff_seal",
+			"source": "art/relics_b.png",
+			"asset_key": "fire_tariff_seal",
+			"display_name": "税火封蜡",
+			"region_px": [
+				0.0,
+				0.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/fire_tariff_seal.png"
+		},
+		{
+			"category": "relics",
+			"id": "frost_suture",
+			"source": "art/relics_b.png",
+			"asset_key": "frost_suture",
+			"display_name": "霜缝针",
+			"region_px": [
+				362.0,
+				0.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/frost_suture.png"
+		},
+		{
+			"category": "relics",
+			"id": "frozen_quay_manifest",
+			"source": "art/relics_b.png",
+			"asset_key": "frozen_quay_manifest",
+			"display_name": "冻港交割单",
+			"region_px": [
+				724.0,
+				0.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/frozen_quay_manifest.png"
+		},
+		{
+			"category": "relics",
+			"id": "gilded_resonator",
+			"source": "art/relics_b.png",
+			"asset_key": "gilded_resonator",
+			"display_name": "黄金引熔槽",
+			"region_px": [
+				1086.0,
+				0.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/gilded_resonator.png"
+		},
+		{
+			"category": "relics",
+			"id": "gilt_coinscale",
+			"source": "art/relics_b.png",
+			"asset_key": "gilt_coinscale",
+			"display_name": "镀金鹰秤",
+			"region_px": [
+				0.0,
+				362.0,
+				373.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/gilt_coinscale.png"
+		},
+		{
+			"category": "relics",
+			"id": "glaze_compass",
+			"source": "art/relics_b.png",
+			"asset_key": "glaze_compass",
+			"display_name": "陶釉罗盘",
+			"region_px": [
+				373.0,
+				362.0,
+				351.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/glaze_compass.png"
+		},
+		{
+			"category": "relics",
+			"id": "growth_ruler",
+			"source": "art/relics_b.png",
+			"asset_key": "growth_ruler",
+			"display_name": "生长标尺",
+			"region_px": [
+				724.0,
+				362.0,
+				360.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/growth_ruler.png"
+		},
+		{
+			"category": "relics",
+			"id": "harmony_weights",
+			"source": "art/relics_b.png",
+			"asset_key": "harmony_weights",
+			"display_name": "并肩砝码",
+			"region_px": [
+				1084.0,
+				362.0,
+				364.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/harmony_weights.png"
+		},
+		{
+			"category": "relics",
+			"id": "indigo_reservoir",
+			"source": "art/relics_b.png",
+			"asset_key": "indigo_reservoir",
+			"display_name": "蓝染蓄水瓶",
+			"region_px": [
+				0.0,
+				724.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/indigo_reservoir.png"
+		},
+		{
+			"category": "relics",
+			"id": "kiln_for_two",
+			"source": "art/relics_b.png",
+			"asset_key": "kiln_for_two",
+			"display_name": "共战窑炉",
+			"region_px": [
+				362.0,
+				724.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/kiln_for_two.png"
+		},
+		{
+			"category": "relics",
+			"id": "last_light_token",
+			"source": "art/relics_b.png",
+			"asset_key": "last_light_token",
+			"display_name": "余火路筹",
+			"region_px": [
+				724.0,
+				724.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/last_light_token.png"
+		},
+		{
+			"category": "relics",
+			"id": "lead_apron",
+			"source": "art/relics_b.png",
+			"asset_key": "lead_apron",
+			"display_name": "铅皮围裙",
+			"region_px": [
+				1086.0,
+				724.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/lead_apron.png"
+		},
+		{
+			"category": "relics",
+			"id": "lowlight_lens",
+			"source": "art/relics_c.png",
+			"asset_key": "lowlight_lens",
+			"display_name": "暗光镜片",
+			"region_px": [
+				0.0,
+				0.0,
+				362.0,
+				363.0
+			],
+			"runtime": "res://assets/art_v1/relics/lowlight_lens.png"
+		},
+		{
+			"category": "relics",
+			"id": "market_corridor_pass",
+			"source": "art/relics_c.png",
+			"asset_key": "market_corridor_pass",
+			"display_name": "街巷换筹",
+			"region_px": [
+				362.0,
+				0.0,
+				362.0,
+				363.0
+			],
+			"runtime": "res://assets/art_v1/relics/market_corridor_pass.png"
+		},
+		{
+			"category": "relics",
+			"id": "mirror_shard_chime",
+			"source": "art/relics_c.png",
+			"asset_key": "mirror_shard_chime",
+			"display_name": "镜屑风铃",
+			"region_px": [
+				724.0,
+				0.0,
+				362.0,
+				363.0
+			],
+			"runtime": "res://assets/art_v1/relics/mirror_shard_chime.png"
+		},
+		{
+			"category": "relics",
+			"id": "molten_lockpick",
+			"source": "art/relics_c.png",
+			"asset_key": "molten_lockpick",
+			"display_name": "熔隙钥",
+			"region_px": [
+				1086.0,
+				0.0,
+				362.0,
+				363.0
+			],
+			"runtime": "res://assets/art_v1/relics/molten_lockpick.png"
+		},
+		{
+			"category": "relics",
+			"id": "mountain_rain_rope",
+			"source": "art/relics_c.png",
+			"asset_key": "mountain_rain_rope",
+			"display_name": "山雨结绳",
+			"region_px": [
+				0.0,
+				363.0,
+				362.0,
+				361.0
+			],
+			"runtime": "res://assets/art_v1/relics/mountain_rain_rope.png"
+		},
+		{
+			"category": "relics",
+			"id": "mycelial_disk",
+			"source": "art/relics_c.png",
+			"asset_key": "mycelial_disk",
+			"display_name": "菌丝唱盘",
+			"region_px": [
+				362.0,
+				363.0,
+				362.0,
+				361.0
+			],
+			"runtime": "res://assets/art_v1/relics/mycelial_disk.png"
+		},
+		{
+			"category": "relics",
+			"id": "night_road_iou",
+			"source": "art/relics_c.png",
+			"asset_key": "night_road_iou",
+			"display_name": "夜路借据",
+			"region_px": [
+				724.0,
+				363.0,
+				362.0,
+				361.0
+			],
+			"runtime": "res://assets/art_v1/relics/night_road_iou.png"
+		},
+		{
+			"category": "relics",
+			"id": "paired_oars",
+			"source": "art/relics_c.png",
+			"asset_key": "paired_oars",
+			"display_name": "双桨轮",
+			"region_px": [
+				1086.0,
+				363.0,
+				362.0,
+				361.0
+			],
+			"runtime": "res://assets/art_v1/relics/paired_oars.png"
+		},
+		{
+			"category": "relics",
+			"id": "pegboard_of_two",
+			"source": "art/relics_c.png",
+			"asset_key": "pegboard_of_two",
+			"display_name": "双孔榫板",
+			"region_px": [
+				0.0,
+				724.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/pegboard_of_two.png"
+		},
+		{
+			"category": "relics",
+			"id": "pocket_ledger",
+			"source": "art/relics_c.png",
+			"asset_key": "pocket_ledger",
+			"display_name": "袖珍账簿",
+			"region_px": [
+				362.0,
+				724.0,
+				362.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/pocket_ledger.png"
+		},
+		{
+			"category": "relics",
+			"id": "rain_gauge",
+			"source": "art/relics_c.png",
+			"asset_key": "rain_gauge",
+			"display_name": "积雨量杯",
+			"region_px": [
+				724.0,
+				724.0,
+				360.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/rain_gauge.png"
+		},
+		{
+			"category": "relics",
+			"id": "return_path_policy",
+			"source": "art/relics_c.png",
+			"asset_key": "return_path_policy",
+			"display_name": "归途保契",
+			"region_px": [
+				1084.0,
+				724.0,
+				364.0,
+				362.0
+			],
+			"runtime": "res://assets/art_v1/relics/return_path_policy.png"
+		},
+		{
+			"category": "relics",
+			"id": "riverbed_marker",
+			"source": "art/relics_d.png",
+			"asset_key": "riverbed_marker",
+			"display_name": "河床锚标",
+			"region_px": [
+				0.0,
+				0.0,
+				314.0,
+				316.0
+			],
+			"runtime": "res://assets/art_v1/relics/riverbed_marker.png"
+		},
+		{
+			"category": "relics",
+			"id": "salt_furnace_scales",
+			"source": "art/relics_d.png",
+			"asset_key": "salt_furnace_scales",
+			"display_name": "盐炉秤",
+			"region_px": [
+				314.0,
+				0.0,
+				313.0,
+				316.0
+			],
+			"runtime": "res://assets/art_v1/relics/salt_furnace_scales.png"
+		},
+		{
+			"category": "relics",
+			"id": "sealed_emerald_inlay",
+			"source": "art/relics_d.png",
+			"asset_key": "sealed_emerald_inlay",
+			"display_name": "翡翠解印匣",
+			"region_px": [
+				627.0,
+				0.0,
+				313.0,
+				316.0
+			],
+			"runtime": "res://assets/art_v1/relics/sealed_emerald_inlay.png"
+		},
+		{
+			"category": "relics",
+			"id": "secondhand_drawer",
+			"source": "art/relics_d.png",
+			"asset_key": "secondhand_drawer",
+			"display_name": "旧货抽屉",
+			"region_px": [
+				940.0,
+				0.0,
+				314.0,
+				316.0
+			],
+			"runtime": "res://assets/art_v1/relics/secondhand_drawer.png"
+		},
+		{
+			"category": "relics",
+			"id": "shared_miner_lamp",
+			"source": "art/relics_d.png",
+			"asset_key": "shared_miner_lamp",
+			"display_name": "共栖矿灯",
+			"region_px": [
+				0.0,
+				316.0,
+				314.0,
+				311.0
+			],
+			"runtime": "res://assets/art_v1/relics/shared_miner_lamp.png"
+		},
+		{
+			"category": "relics",
+			"id": "skybreak_screen",
+			"source": "art/relics_d.png",
+			"asset_key": "skybreak_screen",
+			"display_name": "裂幕护航旗",
+			"region_px": [
+				314.0,
+				316.0,
+				313.0,
+				311.0
+			],
+			"runtime": "res://assets/art_v1/relics/skybreak_screen.png"
+		},
+		{
+			"category": "relics",
+			"id": "spare_hammer_receipt",
+			"source": "art/relics_d.png",
+			"asset_key": "spare_hammer_receipt",
+			"display_name": "备锤提单",
+			"region_px": [
+				627.0,
+				316.0,
+				313.0,
+				311.0
+			],
+			"runtime": "res://assets/art_v1/relics/spare_hammer_receipt.png"
+		},
+		{
+			"category": "relics",
+			"id": "thawing_mallet",
+			"source": "art/relics_d.png",
+			"asset_key": "thawing_mallet",
+			"display_name": "融冰木槌",
+			"region_px": [
+				940.0,
+				316.0,
+				314.0,
+				311.0
+			],
+			"runtime": "res://assets/art_v1/relics/thawing_mallet.png"
+		},
+		{
+			"category": "relics",
+			"id": "thunder_net",
+			"source": "art/relics_d.png",
+			"asset_key": "thunder_net",
+			"display_name": "落雷经网",
+			"region_px": [
+				0.0,
+				627.0,
+				314.0,
+				313.0
+			],
+			"runtime": "res://assets/art_v1/relics/thunder_net.png"
+		},
+		{
+			"category": "relics",
+			"id": "tideforged_lodestone",
+			"source": "art/relics_d.png",
+			"asset_key": "tideforged_lodestone",
+			"display_name": "收潮引力盘",
+			"region_px": [
+				314.0,
+				627.0,
+				313.0,
+				313.0
+			],
+			"runtime": "res://assets/art_v1/relics/tideforged_lodestone.png"
+		},
+		{
+			"category": "relics",
+			"id": "transplanted_palm",
+			"source": "art/relics_d.png",
+			"asset_key": "transplanted_palm",
+			"display_name": "移花掌",
+			"region_px": [
+				627.0,
+				627.0,
+				313.0,
+				313.0
+			],
+			"runtime": "res://assets/art_v1/relics/transplanted_palm.png"
+		},
+		{
+			"category": "relics",
+			"id": "unpolished_charm",
+			"source": "art/relics_d.png",
+			"asset_key": "unpolished_charm",
+			"display_name": "素刃扣",
+			"region_px": [
+				940.0,
+				627.0,
+				314.0,
+				313.0
+			],
+			"runtime": "res://assets/art_v1/relics/unpolished_charm.png"
+		},
+		{
+			"category": "relics",
+			"id": "windtower_handshake",
+			"source": "art/relics_d.png",
+			"asset_key": "windtower_handshake",
+			"display_name": "对塔风绳",
+			"region_px": [
+				0.0,
+				940.0,
+				314.0,
+				314.0
+			],
+			"runtime": "res://assets/art_v1/relics/windtower_handshake.png"
+		},
+		{
+			"category": "relics",
+			"id": "woodgrain_graft",
+			"source": "art/relics_d.png",
+			"asset_key": "woodgrain_graft",
+			"display_name": "木纹接穗",
+			"region_px": [
+				314.0,
+				940.0,
+				313.0,
+				314.0
+			],
+			"runtime": "res://assets/art_v1/relics/woodgrain_graft.png"
+		},
+		{
+			"category": "backgrounds",
+			"id": 1,
+			"source": "art/chapter_01_background.png",
+			"asset_key": "chapter_01_background",
+			"display_name": "金铃之森",
+			"region_px": [
+				0.0,
+				0.0,
+				1672.0,
+				941.0
+			],
+			"runtime": "res://assets/art_v1/backgrounds/chapter_01.png"
+		},
+		{
+			"category": "backgrounds",
+			"id": 2,
+			"source": "art/chapter_02_background.png",
+			"asset_key": "chapter_02_background",
+			"display_name": "青芽密林",
+			"region_px": [
+				0.0,
+				0.0,
+				1672.0,
+				941.0
+			],
+			"runtime": "res://assets/art_v1/backgrounds/chapter_02.png"
+		},
+		{
+			"category": "backgrounds",
+			"id": 3,
+			"source": "art/chapter_03_background.png",
+			"asset_key": "chapter_03_background",
+			"display_name": "霜雪冰湖",
+			"region_px": [
+				0.0,
+				0.0,
+				1672.0,
+				941.0
+			],
+			"runtime": "res://assets/art_v1/backgrounds/chapter_03.png"
+		},
+		{
+			"category": "backgrounds",
+			"id": 4,
+			"source": "art/chapter_04_background.png",
+			"asset_key": "chapter_04_background",
+			"display_name": "赤焰山谷",
+			"region_px": [
+				0.0,
+				0.0,
+				1672.0,
+				941.0
+			],
+			"runtime": "res://assets/art_v1/backgrounds/chapter_04.png"
+		},
+		{
+			"category": "backgrounds",
+			"id": 5,
+			"source": "art/chapter_05_background.png",
+			"asset_key": "chapter_05_background",
+			"display_name": "磐石遗迹",
+			"region_px": [
+				0.0,
+				0.0,
+				1672.0,
+				941.0
+			],
+			"runtime": "res://assets/art_v1/backgrounds/chapter_05.png"
+		},
+		{
+			"category": "backgrounds",
+			"id": 6,
+			"source": "art/chapter_06_background.png",
+			"asset_key": "chapter_06_background",
+			"display_name": "日月原野",
+			"region_px": [
+				0.0,
+				0.0,
+				1672.0,
+				941.0
+			],
+			"runtime": "res://assets/art_v1/backgrounds/chapter_06.png"
+		},
+		{
+			"category": "attacks",
+			"id": "metal",
+			"source": "art/fx_element_attacks.png",
+			"asset_key": "metal",
+			"display_name": "金",
+			"region_px": [
+				0.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/attacks/metal.png"
+		},
+		{
+			"category": "attacks",
+			"id": "wood",
+			"source": "art/fx_element_attacks.png",
+			"asset_key": "wood",
+			"display_name": "木",
+			"region_px": [
+				512.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/attacks/wood.png"
+		},
+		{
+			"category": "attacks",
+			"id": "water",
+			"source": "art/fx_element_attacks.png",
+			"asset_key": "water",
+			"display_name": "水",
+			"region_px": [
+				1024.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/attacks/water.png"
+		},
+		{
+			"category": "attacks",
+			"id": "fire",
+			"source": "art/fx_element_attacks.png",
+			"asset_key": "fire",
+			"display_name": "火",
+			"region_px": [
+				0.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/attacks/fire.png"
+		},
+		{
+			"category": "attacks",
+			"id": "earth",
+			"source": "art/fx_element_attacks.png",
+			"asset_key": "earth",
+			"display_name": "土",
+			"region_px": [
+				512.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/attacks/earth.png"
+		},
+		{
+			"category": "attacks",
+			"id": "impact",
+			"source": "art/fx_element_attacks.png",
+			"asset_key": "impact",
+			"display_name": "通用受击",
+			"region_px": [
+				1024.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/attacks/impact.png"
+		},
+		{
+			"category": "enhancement_fx",
+			"id": "sharp",
+			"source": "art/fx_enhancement.png",
+			"asset_key": "sharpness",
+			"display_name": "锋锐",
+			"region_px": [
+				0.0,
+				0.0,
+				444.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/enhancement_fx/sharp.png"
+		},
+		{
+			"category": "enhancement_fx",
+			"id": "growth",
+			"source": "art/fx_enhancement.png",
+			"asset_key": "growth",
+			"display_name": "生长",
+			"region_px": [
+				444.0,
+				0.0,
+				443.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/enhancement_fx/growth.png"
+		},
+		{
+			"category": "enhancement_fx",
+			"id": "bomb",
+			"source": "art/fx_enhancement.png",
+			"asset_key": "blast",
+			"display_name": "爆破",
+			"region_px": [
+				887.0,
+				0.0,
+				443.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/enhancement_fx/bomb.png"
+		},
+		{
+			"category": "enhancement_fx",
+			"id": "twin",
+			"source": "art/fx_enhancement.png",
+			"asset_key": "twin",
+			"display_name": "双生",
+			"region_px": [
+				1330.0,
+				0.0,
+				444.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/enhancement_fx/twin.png"
+		},
+		{
+			"category": "enhancement_fx",
+			"id": "mirror",
+			"source": "art/fx_enhancement.png",
+			"asset_key": "mirror",
+			"display_name": "镜像",
+			"region_px": [
+				0.0,
+				444.0,
+				444.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/enhancement_fx/mirror.png"
+		},
+		{
+			"category": "enhancement_fx",
+			"id": "gold",
+			"source": "art/fx_enhancement.png",
+			"asset_key": "golden",
+			"display_name": "黄金",
+			"region_px": [
+				444.0,
+				444.0,
+				443.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/enhancement_fx/gold.png"
+		},
+		{
+			"category": "enhancement_fx",
+			"id": "echo",
+			"source": "art/fx_enhancement.png",
+			"asset_key": "echo",
+			"display_name": "回响",
+			"region_px": [
+				887.0,
+				444.0,
+				443.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/enhancement_fx/echo.png"
+		},
+		{
+			"category": "enhancement_fx",
+			"id": "infection",
+			"source": "art/fx_enhancement.png",
+			"asset_key": "infection",
+			"display_name": "感染",
+			"region_px": [
+				1330.0,
+				444.0,
+				444.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/enhancement_fx/infection.png"
+		},
+		{
+			"category": "obstacle_fx",
+			"id": "freeze",
+			"source": "art/fx_obstacle_break.png",
+			"asset_key": "ice",
+			"display_name": "冰冻",
+			"region_px": [
+				0.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/obstacle_fx/freeze.png"
+		},
+		{
+			"category": "obstacle_fx",
+			"id": "rock",
+			"source": "art/fx_obstacle_break.png",
+			"asset_key": "rock",
+			"display_name": "岩石",
+			"region_px": [
+				512.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/obstacle_fx/rock.png"
+		},
+		{
+			"category": "obstacle_fx",
+			"id": "vine",
+			"source": "art/fx_obstacle_break.png",
+			"asset_key": "vine",
+			"display_name": "藤蔓",
+			"region_px": [
+				1024.0,
+				0.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/obstacle_fx/vine.png"
+		},
+		{
+			"category": "obstacle_fx",
+			"id": "curse",
+			"source": "art/fx_obstacle_break.png",
+			"asset_key": "curse",
+			"display_name": "诅咒",
+			"region_px": [
+				0.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/obstacle_fx/curse.png"
+		},
+		{
+			"category": "obstacle_fx",
+			"id": "seal",
+			"source": "art/fx_obstacle_break.png",
+			"asset_key": "seal",
+			"display_name": "封印",
+			"region_px": [
+				512.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/obstacle_fx/seal.png"
+		},
+		{
+			"category": "obstacle_fx",
+			"id": "fog",
+			"source": "art/fx_obstacle_break.png",
+			"asset_key": "fog",
+			"display_name": "迷雾",
+			"region_px": [
+				1024.0,
+				512.0,
+				512.0,
+				512.0
+			],
+			"runtime": "res://assets/art_v1/obstacle_fx/fog.png"
+		},
+		{
+			"category": "animation",
+			"id": 0,
+			"source": "art/fx_blast_8frames.png",
+			"asset_key": "blast_frame_01",
+			"display_name": "",
+			"region_px": [
+				0.0,
+				0.0,
+				444.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/animation/0.png"
+		},
+		{
+			"category": "animation",
+			"id": 1,
+			"source": "art/fx_blast_8frames.png",
+			"asset_key": "blast_frame_02",
+			"display_name": "",
+			"region_px": [
+				444.0,
+				0.0,
+				443.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/animation/1.png"
+		},
+		{
+			"category": "animation",
+			"id": 2,
+			"source": "art/fx_blast_8frames.png",
+			"asset_key": "blast_frame_03",
+			"display_name": "",
+			"region_px": [
+				887.0,
+				0.0,
+				443.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/animation/2.png"
+		},
+		{
+			"category": "animation",
+			"id": 3,
+			"source": "art/fx_blast_8frames.png",
+			"asset_key": "blast_frame_04",
+			"display_name": "",
+			"region_px": [
+				1330.0,
+				0.0,
+				444.0,
+				444.0
+			],
+			"runtime": "res://assets/art_v1/animation/3.png"
+		},
+		{
+			"category": "animation",
+			"id": 4,
+			"source": "art/fx_blast_8frames.png",
+			"asset_key": "blast_frame_05",
+			"display_name": "",
+			"region_px": [
+				0.0,
+				444.0,
+				444.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/animation/4.png"
+		},
+		{
+			"category": "animation",
+			"id": 5,
+			"source": "art/fx_blast_8frames.png",
+			"asset_key": "blast_frame_06",
+			"display_name": "",
+			"region_px": [
+				444.0,
+				444.0,
+				443.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/animation/5.png"
+		},
+		{
+			"category": "animation",
+			"id": 6,
+			"source": "art/fx_blast_8frames.png",
+			"asset_key": "blast_frame_07",
+			"display_name": "",
+			"region_px": [
+				887.0,
+				444.0,
+				443.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/animation/6.png"
+		},
+		{
+			"category": "animation",
+			"id": 7,
+			"source": "art/fx_blast_8frames.png",
+			"asset_key": "blast_frame_08",
+			"display_name": "",
+			"region_px": [
+				1330.0,
+				444.0,
+				444.0,
+				443.0
+			],
+			"runtime": "res://assets/art_v1/animation/7.png"
+		},
+		{
+			"category": "consumables",
+			"id": "seed",
+			"reuse": "enhancements/growth"
+		}
+	]
+}

@@ -1,0 +1,50 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/catalog.gd" id="table"]
+
+[ext_resource type="Script" path="res://scripts/data/catalog_entry.gd" id="entry"]
+
+[sub_resource type="Resource" id="1"]
+resource_name = "金"
+script = ExtResource("entry")
+id = "metal"
+display_name = "金"
+description = ""
+parameters = {"symbol": "◆", "color": Color(0.972549, 0.8039216, 0.345098, 1.0), "counter": 3, "weight": 1.0}
+
+[sub_resource type="Resource" id="2"]
+resource_name = "木"
+script = ExtResource("entry")
+id = "wood"
+display_name = "木"
+description = ""
+parameters = {"symbol": "♣", "color": Color(0.4980392, 0.8627451, 0.545098, 1.0), "counter": 0, "weight": 1.0}
+
+[sub_resource type="Resource" id="3"]
+resource_name = "水"
+script = ExtResource("entry")
+id = "water"
+display_name = "水"
+description = ""
+parameters = {"symbol": "●", "color": Color(0.4117647, 0.7882353, 1.0, 1.0), "counter": 4, "weight": 1.0}
+
+[sub_resource type="Resource" id="4"]
+resource_name = "火"
+script = ExtResource("entry")
+id = "fire"
+display_name = "火"
+description = ""
+parameters = {"symbol": "▲", "color": Color(1.0, 0.5019608, 0.3607843, 1.0), "counter": 2, "weight": 1.0}
+
+[sub_resource type="Resource" id="5"]
+resource_name = "土"
+script = ExtResource("entry")
+id = "earth"
+display_name = "土"
+description = ""
+parameters = {"symbol": "■", "color": Color(0.8117647, 0.6196078, 0.5019608, 1.0), "counter": 1, "weight": 1.0}
+
+[resource]
+resource_name = "五行元素"
+script = ExtResource("table")
+entries = Array[ExtResource("entry")]([SubResource("1"), SubResource("2"), SubResource("3"), SubResource("4"), SubResource("5")])

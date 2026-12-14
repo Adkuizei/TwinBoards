@@ -1,0 +1,91 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/battle/presentation_options.gd" id="options"]
+[ext_resource type="Theme" path="res://scenes/GameTheme.tres" id="theme"]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/Modal.tscn" id="base"]
+
+[node name="PresentationOptions" instance=ExtResource("base")]
+script = ExtResource("options")
+preferred_size = Vector2(562,655)
+
+[node name="Box" type="VBoxContainer" parent="Page"]
+layout_mode = 2
+
+[node name="Scroll" type="ScrollContainer" parent="Page/Box"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Margin" type="MarginContainer" parent="Page/Box/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_bottom = 20
+
+[node name="Stack" type="VBoxContainer" parent="Page/Box/Scroll/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="Heading" type="Label" parent="Page/Box/Scroll/Margin/Stack"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "游戏设置"
+
+[node name="LanguageLabel" type="Label" parent="Page/Box/Scroll/Margin/Stack"]
+text = "游戏语言"
+
+[node name="Language" type="OptionButton" parent="Page/Box/Scroll/Margin/Stack"]
+
+[node name="ModeLabel" type="Label" parent="Page/Box/Scroll/Margin/Stack"]
+text = "窗口模式"
+
+[node name="Mode" type="OptionButton" parent="Page/Box/Scroll/Margin/Stack"]
+
+[node name="ResolutionLabel" type="Label" parent="Page/Box/Scroll/Margin/Stack"]
+text = "分辨率"
+
+[node name="Resolution" type="OptionButton" parent="Page/Box/Scroll/Margin/Stack"]
+
+[node name="MasterLabel" type="Label" parent="Page/Box/Scroll/Margin/Stack"]
+text = "主音量"
+
+[node name="Master" type="HSlider" parent="Page/Box/Scroll/Margin/Stack"]
+max_value = 1.0
+step = 0.01
+
+[node name="MusicLabel" type="Label" parent="Page/Box/Scroll/Margin/Stack"]
+text = "音乐音量"
+
+[node name="Music" type="HSlider" parent="Page/Box/Scroll/Margin/Stack"]
+max_value = 1.0
+step = 0.01
+
+[node name="AnimationLabel" type="Label" parent="Page/Box/Scroll/Margin/Stack"]
+text = "动画速度"
+
+[node name="Speed" type="OptionButton" parent="Page/Box/Scroll/Margin/Stack"]
+layout_mode = 2
+
+[node name="Reduced" type="CheckButton" parent="Page/Box/Scroll/Margin/Stack"]
+layout_mode = 2
+text = "减弱画面动态"
+
+[node name="Shake" type="CheckButton" parent="Page/Box/Scroll/Margin/Stack"]
+layout_mode = 2
+text = "受击抖动"
+
+[node name="AudioLabel" type="Label" parent="Page/Box/Scroll/Margin/Stack"]
+layout_mode = 2
+text = "音效音量"
+
+[node name="Volume" type="HSlider" parent="Page/Box/Scroll/Margin/Stack"]
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+
+[node name="Close" type="Button" parent="Page/Box"]
+layout_mode = 2
+text = "返回"

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "unpolished_charm"
+display_name = "素刃扣"
+description = "首波消除的前 5 枚普通方块各增加 2 点基础伤害。"
+rarity = "common"
+parameters = {
+"tags": ["普通方块", "首波"]
+}
+rules = Array[Dictionary]([
+{
+"on": "tile",
+"op": "tile_add",
+"amount": 2,
+"when": {"enhanced": false, "wave_max": 1},
+"limit": 5,
+"limit_scope": "turn"
+}
+])

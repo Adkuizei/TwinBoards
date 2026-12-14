@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "lowlight_lens"
+display_name = "暗光镜片"
+description = "面对迷雾技能时，每次结算首次移除至少 3 枚本盘方块，清除本盘最多 2 处迷雾，加算倍率 +0.2。"
+rarity = "rare"
+parameters = {
+"tags": ["迷雾", "障碍", "倍率"]
+}
+rules = Array[Dictionary]([
+{
+"on": "wave",
+"op": "cleanse",
+"amount": 0,
+"when": {"own_min": 3, "skill": "fog"},
+"select": "random",
+"count": 2,
+"limit": 1,
+"limit_scope": "turn",
+"property": "fog"
+},
+{
+"on": "wave",
+"op": "add",
+"amount": 0.2,
+"when": {"own_min": 3, "skill": "fog"},
+"limit": 1,
+"limit_scope": "turn"
+}
+])

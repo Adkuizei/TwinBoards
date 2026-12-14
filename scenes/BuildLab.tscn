@@ -1,0 +1,96 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/build_lab.gd" id="form"]
+[ext_resource type="Theme" path="res://scenes/GameTheme.tres" id="theme"]
+
+[node name="BuildLab" type="MarginContainer"]
+visible = false
+theme = ExtResource("theme")
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 12
+script = ExtResource("form")
+
+[node name="Stack" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Stack"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "构筑实验室"
+
+[node name="Header" type="HBoxContainer" parent="Stack"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SeedLabel" type="Label" parent="Stack/Header"]
+layout_mode = 2
+text = "随机种子"
+
+[node name="Seed" type="LineEdit" parent="Stack/Header"]
+custom_minimum_size = Vector2(202, 0)
+layout_mode = 2
+max_length = 20
+tooltip_text = "保存相同的配置和种子，可复现同一开局。"
+
+[node name="PresetLabel" type="Label" parent="Stack/Header"]
+layout_mode = 2
+text = "预设"
+
+[node name="Preset" type="OptionButton" parent="Stack/Header"]
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
+clip_text = true
+fit_to_longest_item = false
+
+[node name="StepsLabel" type="Label" parent="Stack/Header"]
+layout_mode = 2
+text = "基础共享步数"
+
+[node name="Steps" type="SpinBox" parent="Stack/Header"]
+custom_minimum_size = Vector2(98, 0)
+layout_mode = 2
+min_value = 1.0
+max_value = 200.0
+value = 8.0
+
+[node name="Scope" type="Label" parent="Stack/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.62, 0.72, 0.82, 1)
+text = "开发模式 · 本地单场 · 正式战斗结算"
+horizontal_alignment = 2
+
+[node name="Sides" type="HBoxContainer" parent="Stack"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="Status" type="Label" parent="Stack"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.66, 0.62, 1)
+autowrap_mode = 3
+
+[node name="Actions" type="HBoxContainer" parent="Stack"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Close" type="Button" parent="Stack/Actions"]
+layout_mode = 2
+text = "返回主菜单"
+
+[node name="Restore" type="Button" parent="Stack/Actions"]
+layout_mode = 2
+text = "恢复预设"
+
+[node name="Space" type="Control" parent="Stack/Actions"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="Start" type="Button" parent="Stack/Actions"]
+custom_minimum_size = Vector2(162, 0)
+layout_mode = 2
+text = "开始试打"

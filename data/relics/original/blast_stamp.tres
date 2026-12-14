@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "爆破刻印"
+script = ExtResource("relic")
+id = "blast_stamp"
+display_name = "爆破刻印"
+description = "每步首次自然四连及以上后，赋予自身对应首格爆破性质。"
+rarity = "rare"
+is_legacy = true
+parameters = {"trigger": "wave", "condition": {"run_min": 4}, "target": "self", "effect": "stamp", "amount": "bomb", "limit": 1}

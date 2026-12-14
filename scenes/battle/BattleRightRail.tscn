@@ -1,0 +1,84 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/battle/battle_right_rail.gd" id="rail"]
+
+[node name="BattleRightRail" type="VBoxContainer"]
+custom_minimum_size = Vector2(126, 0)
+mouse_filter = 1
+theme_override_constants/separation = 7
+script = ExtResource("rail")
+
+[node name="Items" type="VBoxContainer" parent="."]
+layout_mode = 2
+mouse_filter = 1
+theme_override_constants/separation = 12
+
+[node name="Slot0" type="Button" parent="Items"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_disabled_color = Color(0.59, 0.69, 0.63, 1)
+theme_override_colors/font_pressed_color = Color(0.74, 0.98, 0.85, 1)
+theme_override_constants/icon_max_width = 107
+theme_override_font_sizes/font_size = 14
+disabled = true
+toggle_mode = true
+alignment = 1
+icon_alignment = 1
+expand_icon = true
+clip_text = true
+
+[node name="Slot1" type="Button" parent="Items"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_disabled_color = Color(0.59, 0.69, 0.63, 1)
+theme_override_colors/font_pressed_color = Color(0.74, 0.98, 0.85, 1)
+theme_override_constants/icon_max_width = 107
+theme_override_font_sizes/font_size = 14
+disabled = true
+toggle_mode = true
+alignment = 1
+icon_alignment = 1
+expand_icon = true
+clip_text = true
+
+[node name="Slot2" type="Button" parent="Items"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_disabled_color = Color(0.59, 0.69, 0.63, 1)
+theme_override_colors/font_pressed_color = Color(0.74, 0.98, 0.85, 1)
+theme_override_constants/icon_max_width = 107
+theme_override_font_sizes/font_size = 14
+disabled = true
+toggle_mode = true
+alignment = 1
+icon_alignment = 1
+expand_icon = true
+clip_text = true
+
+[node name="Element" type="OptionButton" parent="."]
+visible = false
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 14
+theme_override_constants/icon_max_width = 18
+alignment = 0
+fit_to_longest_item = false
+clip_text = true
+
+[node name="Prompt" type="Label" parent="."]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.35, 0.22, 0.13, 1)
+theme_override_font_sizes/font_size = 14
+text = "点选一格"
+horizontal_alignment = 1
+
+[node name="Cancel" type="Button" parent="."]
+visible = false
+custom_minimum_size = Vector2(0, 27)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.36, 0.24, 0.15, 1)
+theme_override_font_sizes/font_size = 13
+text = "取消　Esc"

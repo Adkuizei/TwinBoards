@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="TwinLabPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/lab_preset.gd" id="preset"]
+[ext_resource type="Script" path="res://scripts/data/lab_side.gd" id="side"]
+
+[sub_resource type="Resource" id="A"]
+script = ExtResource("side")
+relics = Array[String](["wood_root", "growth_ruler", "woodgrain_graft", "mycelial_disk", "transplanted_palm"])
+imprints = Array[String](["wood_growth", "wood_growth", "wood_growth", "wood_growth", "wood_growth"])
+items = Array[String](["seed"])
+enemy = 4
+hp = 3500
+skills = Array[String](["curse"])
+boss = "adaptive"
+
+[sub_resource type="Resource" id="B"]
+script = ExtResource("side")
+relics = Array[String](["chain_echo", "indigo_reservoir", "counterbeat_ratchet", "mirror_shard_chime", "glaze_compass"])
+imprints = Array[String](["wood_growth", "wood_growth"])
+items = Array[String](["prism", "bell"])
+enemy = 0
+hp = 3500
+skills = Array[String](["seal"])
+boss = "resonance"
+special_weights = {3: {"echo": 40.0}}
+
+[resource]
+resource_name = "生长传染 × 镜像回响"
+script = ExtResource("preset")
+seed = 45931
+steps = 8
+side_a = SubResource("A")
+side_b = SubResource("B")

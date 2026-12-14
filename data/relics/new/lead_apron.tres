@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "lead_apron"
+display_name = "铅皮围裙"
+description = "每次结算首次击中却未破坏本盘岩石时，额外造成 12 点遗物基础伤害。"
+rarity = "common"
+parameters = {
+"tags": ["岩石", "基础伤害"]
+}
+rules = Array[Dictionary]([
+{
+"on": "obstacle",
+"op": "base",
+"amount": 12,
+"when": {"obstacle": "rock", "broken": false},
+"limit": 1,
+"limit_scope": "turn"
+}
+])

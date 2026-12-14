@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "tideforged_lodestone"
+display_name = "收潮引力盘"
+description = "每战首次使用镜像棱镜后，增加 1 步共享追加步数；每战前两次使用空间罗盘各返还 2 金币。"
+rarity = "legendary"
+parameters = {
+"tags": ["消耗品", "共享步数", "跨盘"]
+}
+rules = Array[Dictionary]([
+{
+"on": "item_used",
+"op": "steps",
+"amount": 1,
+"when": {"item": "prism"},
+"limit": 1,
+"limit_scope": "stage"
+},
+{
+"on": "item_used",
+"op": "gold",
+"amount": 2,
+"when": {"item": "compass"},
+"limit": 2,
+"limit_scope": "stage"
+}
+])

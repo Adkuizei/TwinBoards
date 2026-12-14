@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "blue_glass_eye"
+display_name = "蓝玻瞳"
+description = "水系镜像生成权重 +10。水镜像发动时将队友对应格染成土。"
+rarity = "common"
+parameters = {
+"tags": ["水", "镜像", "生成池"]
+}
+rules = Array[Dictionary]([
+{
+"on": "pool",
+"op": "enhancement_weight",
+"amount": 10,
+"when": {},
+"element": 2,
+"property": "mirror"
+},
+{
+"on": "enhancement",
+"op": "enhancement_params",
+"amount": 0,
+"when": {"element": 2, "property": "mirror"},
+"params": {"element": 4}
+}
+])

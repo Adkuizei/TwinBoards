@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "chip_pouch"
+display_name = "矿屑袋"
+description = "每破坏一处本盘障碍额外获得 1 金币。每战最多获得 3 金币。"
+rarity = "common"
+parameters = {
+"tags": ["障碍", "金币"]
+}
+rules = Array[Dictionary]([
+{
+"on": "obstacle",
+"op": "gold",
+"amount": 1,
+"when": {"broken": true},
+"limit": 3,
+"limit_scope": "stage"
+}
+])

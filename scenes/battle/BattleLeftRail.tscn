@@ -1,0 +1,135 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/battle/battle_left_rail.gd" id="rail"]
+[ext_resource type="PackedScene" path="res://scenes/RelicSlot.tscn" id="relic"]
+[ext_resource type="Texture2D" path="res://assets/art_v1/enhancements/gold.png" id="coin"]
+
+[ext_resource type="Script" path="res://scripts/ui/battle/step_icon.gd" id="boot"]
+
+[node name="BattleLeftRail" type="VBoxContainer"]
+custom_minimum_size = Vector2(139, 0)
+mouse_filter = 1
+theme_override_constants/separation = 12
+script = ExtResource("rail")
+
+[node name="StepPlate" type="PanelContainer" parent="."]
+custom_minimum_size = Vector2(226, 89)
+size_flags_horizontal = 4
+layout_mode = 2
+mouse_filter = 1
+
+[node name="StepValue" type="HBoxContainer" parent="StepPlate"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 19
+alignment = 1
+
+[node name="Boot" type="Control" parent="StepPlate/StepValue"]
+custom_minimum_size = Vector2(74, 64)
+mouse_filter = 2
+script = ExtResource("boot")
+
+[node name="Count" type="Label" parent="StepPlate/StepValue"]
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.33, 0.21, 0.125, 1)
+theme_override_font_sizes/font_size = 44
+text = "8"
+custom_minimum_size = Vector2(56, 0)
+horizontal_alignment = 1
+
+[node name="Bonus" type="Label" parent="StepPlate/StepValue"]
+visible = false
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.28, 0.4, 0.21, 1)
+theme_override_font_sizes/font_size = 21
+text = "+1"
+
+[node name="Wallet" type="PanelContainer" parent="."]
+custom_minimum_size = Vector2(226, 89)
+size_flags_horizontal = 4
+layout_mode = 2
+mouse_filter = 1
+
+[node name="Row" type="HBoxContainer" parent="Wallet"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Coin" type="TextureRect" parent="Wallet/Row"]
+custom_minimum_size = Vector2(61, 61)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("coin")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Coins" type="Label" parent="Wallet/Row"]
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.43, 0.28, 0.14, 1)
+theme_override_font_sizes/font_size = 41
+text = "0"
+
+[node name="RelicPanel" type="PanelContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Content" type="VBoxContainer" parent="RelicPanel"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="Relics" type="HFlowContainer" parent="RelicPanel/Content"]
+layout_mode = 2
+mouse_filter = 1
+alignment = 1
+theme_override_constants/v_separation = 12
+theme_override_constants/h_separation = 11
+
+[node name="Slot0" parent="RelicPanel/Content/Relics" instance=ExtResource("relic")]
+layout_mode = 2
+focus_mode = 0
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 0
+theme_override_constants/icon_max_width = 72
+
+[node name="Slot1" parent="RelicPanel/Content/Relics" instance=ExtResource("relic")]
+layout_mode = 2
+focus_mode = 0
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 0
+theme_override_constants/icon_max_width = 72
+
+[node name="Slot2" parent="RelicPanel/Content/Relics" instance=ExtResource("relic")]
+layout_mode = 2
+focus_mode = 0
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 0
+theme_override_constants/icon_max_width = 72
+
+[node name="Slot3" parent="RelicPanel/Content/Relics" instance=ExtResource("relic")]
+layout_mode = 2
+focus_mode = 0
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 0
+theme_override_constants/icon_max_width = 72
+
+[node name="Slot4" parent="RelicPanel/Content/Relics" instance=ExtResource("relic")]
+layout_mode = 2
+focus_mode = 0
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 0
+theme_override_constants/icon_max_width = 72
+
+[node name="Proc" type="Label" parent="."]
+visible = false
+theme_override_colors/font_color = Color(1, 0.92, 0.68, 1)
+theme_override_colors/font_outline_color = Color(0.3, 0.16, 0.09, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 18
+text_overrun_behavior = 3
+horizontal_alignment = 1
+mouse_filter = 2

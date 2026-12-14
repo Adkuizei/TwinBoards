@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "salt_furnace_scales"
+display_name = "盐炉秤"
+description = "水方块基础伤害 +3，火方块基础伤害 −2。只影响之后生成的方块。"
+rarity = "common"
+parameters = {
+"tags": ["水", "火", "取舍"]
+}
+rules = Array[Dictionary]([
+{
+"on": "pool",
+"op": "element_damage",
+"amount": 3,
+"when": {},
+"element": 2
+},
+{
+"on": "pool",
+"op": "element_damage",
+"amount": -2,
+"when": {},
+"element": 3
+}
+])

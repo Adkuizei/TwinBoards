@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "woodgrain_graft"
+display_name = "木纹接穗"
+description = "每次结算首次自然木四连及以上后，为队友对应一枚普通方块赋予生长。"
+rarity = "rare"
+parameters = {
+"tags": ["木", "生长", "跨盘"]
+}
+rules = Array[Dictionary]([
+{
+"on": "wave",
+"op": "stamp",
+"amount": 0,
+"when": {"run_min": 4, "element": 1},
+"select": "origin",
+"count": 1,
+"limit": 1,
+"limit_scope": "turn",
+"property": "growth",
+"target": "ally"
+}
+])

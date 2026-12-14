@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="TwinRelicDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="definition"]
+
+[resource]
+script = ExtResource("definition")
+id = "borrowed_saw"
+display_name = "借锯"
+description = "双方同波消除且队友移除至少 5 枚方块时，本盘消除处附近最多 2 枚方块的基础伤害各 +2。每次结算一次。"
+rarity = "common"
+parameters = {
+"tags": ["协作", "成长"]
+}
+rules = Array[Dictionary]([
+{
+"on": "wave",
+"op": "grow",
+"amount": 2,
+"when": {"both": true, "ally_min": 5},
+"select": "neighbors",
+"count": 2,
+"limit": 1,
+"limit_scope": "turn",
+"radius": 1
+}
+])

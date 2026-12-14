@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/relic_definition.gd" id="relic"]
+
+[resource]
+resource_name = "四象"
+script = ExtResource("relic")
+id = "four_signs"
+display_name = "四象"
+description = "每次滑动首次自然四连及以上使加算倍率 +0.7。"
+rarity = "rare"
+is_legacy = true
+parameters = {"trigger": "wave", "condition": {"run_min": 4}, "target": "self", "effect": "add", "amount": 0.7, "limit": 1}
