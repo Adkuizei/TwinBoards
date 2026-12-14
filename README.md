@@ -3,6 +3,8 @@
 **One move. Two boards. Endless combos.**
 A dual-board match-3 roguelite featuring solo strategy and cooperative play.
 
+[Download on itch.io](https://adamnnn.itch.io/twin-boards) · [Portfolio / 作品集](PORTFOLIO.md)
+
 [简体中文](README.zh-CN.md) · [Design](GAME_DESIGN.md) · [Architecture](ARCHITECTURE.md) · [Verification](TEST_REPORT.md)
 
 ![Two ten-by-ten boards facing different guardians in the first battle](https://raw.githubusercontent.com/Adkuizei/TwinBoards/main/docs/images/battle.png)

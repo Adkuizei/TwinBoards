@@ -2,6 +2,8 @@
 
 **一步双盘，连锁无尽。** 一款可以独自推演、也可以两人合作的双棋盘三消 Roguelite。
 
+[在 itch.io 免费下载](https://adamnnn.itch.io/twin-boards) · [Portfolio / 作品集](PORTFOLIO.md)
+
 [English](README.md) · [玩法设计](GAME_DESIGN.md) · [技术架构](ARCHITECTURE.md) · [测试记录](TEST_REPORT.md)
 
 ![第一场实机战斗，两盘共享八步](https://raw.githubusercontent.com/Adkuizei/TwinBoards/main/docs/images/battle-zh.png)
