@@ -5,7 +5,7 @@ A dual-board match-3 roguelite featuring solo strategy and cooperative play.
 
 [简体中文](README.zh-CN.md) · [Design](GAME_DESIGN.md) · [Architecture](ARCHITECTURE.md) · [Verification](TEST_REPORT.md)
 
-![Two ten-by-ten boards facing different guardians in the first battle](docs/images/battle.png)
+![Two ten-by-ten boards facing different guardians in the first battle](https://raw.githubusercontent.com/Adkuizei/TwinBoards/main/docs/images/battle.png)
 
 ## Which board needs the next move?
 
@@ -21,7 +21,7 @@ Choose a different path for each side. Buy imprints to change future drops and c
 
 Face **24 battles across six chapters**. Each chapter ends with a boss. The field guide lists all **64 relics, eight enhancements and eight consumables** from the start.
 
-![Bazaar with a stocked test inventory](docs/images/shop.png)
+![Bazaar with a stocked test inventory](https://raw.githubusercontent.com/Adkuizei/TwinBoards/main/docs/images/shop.png)
 
 ## Playing on Windows
 

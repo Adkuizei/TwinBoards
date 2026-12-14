@@ -4,7 +4,7 @@
 
 [English](README.md) · [玩法设计](GAME_DESIGN.md) · [技术架构](ARCHITECTURE.md) · [测试记录](TEST_REPORT.md)
 
-![第一场实机战斗，两盘共享八步](docs/images/battle-zh.png)
+![第一场实机战斗，两盘共享八步](https://raw.githubusercontent.com/Adkuizei/TwinBoards/main/docs/images/battle-zh.png)
 
 ## 这一手留给哪边？
 
@@ -26,13 +26,13 @@
 | V / Tab | 单人双盘与专注切换 / 在允许观察时切换棋盘 |
 | B / Esc / F8 | 查看构筑 / 取消瞄准 / 设置 |
 
-![跨盘连锁的实机瞬间，来自实验室固定配装](docs/images/relay.png)
+![跨盘连锁的实机瞬间，来自实验室固定配装](https://raw.githubusercontent.com/Adkuizei/TwinBoards/main/docs/images/relay.png)
 
 ## 旅途商店
 
 把遗物拖到五个装备位之一或下方背包，替换下来的遗物会回到背包。消耗品可在三个槽位之间移动。把强化印拖进印记区，查看本局生成概率变化。选中物品后先看回收报价，再拖往收购托盘。点击铃铛刷新。也可先点击物品，再点击目标位置，Esc 取消。单人用 A/B 切换两套独立钱包和背包，最后一次确认共同出发。
 
-![商店实机，使用预置背包](docs/images/shop-zh.png)
+![商店实机，使用预置背包](https://raw.githubusercontent.com/Adkuizei/TwinBoards/main/docs/images/shop-zh.png)
 
 ## 工程入口
 
